@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>抗量子概念看板</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f6f4; --card:#fff; --text:#1a1a1a; --muted:#666; --border:#e5e5e0; --accent:#2563eb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#121212; --card:#1c1c1c; --text:#f2f2f2; --muted:#aaa; --border:#333; --accent:#6b9fff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui,sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:1.5rem; margin:0 0 8px; }
+  .sub { color:var(--muted); margin-bottom:20px; }
+  .note { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 14px; margin-bottom:20px; }
+  h2 { font-size:1.1rem; margin:28px 0 10px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:600; }
+  tr:last-child td { border-bottom:none; }
+  .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:999px; background:var(--border); }
+  a { color:var(--accent); }
+  ul { padding-left:1.2em; }
+  .filters { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+  button { border:1px solid var(--border); background:var(--card); color:var(--text); border-radius:999px; padding:6px 12px; cursor:pointer; }
+  button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>抗量子概念看板</h1>
+  <p class="sub">最后扫描：2026-12-08 16:05（香港时间）· 个人追踪笔记，非投资建议</p>
+  <div class="note">标签说明：纯叙事＝蹭热度；半真＝可选签名/实验；真技术＝默认或开发网级；机构动作＝交易所/大厂；路线图＝公开时间表。NSA 等声明写明「不构成即时且广泛的威胁」。</div>
+
+  <h2>公开节点</h2>
+  <ul>
+    <li>Zcash Bonsai 测试网：约 2026-12-09</li>
+    <li>ETH pq-devnet-2：目标 2026-12-08（待确认）</li>
+    <li>BNB Chain PQ 测试网：约 2027-01</li>
+    <li>Bitcoin BIP 草案：目标 2027-01 月底前</li>
+    <li>Chrome / Edge：2027-03-15 起不再信任 ECDSA P-256 CA</li>
+    <li>Solana：约 2027-03-31</li>
+  </ul>
+
+  <h2>项目与标的</h2>
+  <div class="filters" id="filters"></div>
+  <table>
+    <thead><tr><th>名称</th><th>类型</th><th>性质</th><th>市场</th><th>近况</th><th>日期</th></tr></thead>
+    <tbody id="tbody"></tbody>
+  </table>
+
+  <h2>怎么读</h2>
+  <ul>
+    <li>真技术与机构动作优先于纯叙事；涨幅不等于落地。</li>
+    <li>勿填私钥/助记词；警惕假审计与同名站。</li>
+    <li>股票栏是相关概念，不等于币圈主网已抗量子。</li>
+  </ul>
+</main>
+<script>
+const rows = [
+  ["Bitcoin PQ (SHRINCS+P-521)","加密","真技术","Bitcoin","自愿后量子输出；BIP 草案目标约 2027/1 月底","2026-12-08","https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"],
+  ["Ethereum pq-devnet-2","加密","真技术","Ethereum","leanXMSS 开发网目标窗口","2026-12-08","https://notes.ethereum.org/@ethpandaops/pq-devnet-2"],
+  ["Zcash Bonsai","加密","真技术","Zcash","约 12/9 公开测试网","2026-12-08","https://z.cash"],
+  ["QRL","加密","真技术","QRL","默认 XMSS","2026-12-08","https://www.theqrl.org"],
+  ["Tidecoin","加密","真技术","Tidecoin","默认 Falcon；流动性薄","2026-12-08","https://tidecoin.org"],
+  ["Abelian","加密","真技术","Abelian","默认抗量子小链","2026-12-08","https://www.abelian.info"],
+  ["Nervos CKB","加密","半真","CKB","可选 SPHINCS+ 锁脚本","2026-12-07","https://www.nervos.org"],
+  ["Algorand","加密","半真","ALGO","可选 Falcon","2026-12-07","https://algorand.co"],
+  ["Starknet / STRK","加密","路线图","Starknet","抗量子 L1 计划约 2027 Q1","2026-12-07","https://www.starknet.io"],
+  ["Quantus / QTC","加密","纯叙事","QTC","概念币；需自核流动性","2026-12-07",""],
+  ["QANplatform / QANX","加密","纯叙事","QANX","量子叙事代币","2026-12-07","https://qanplatform.com"],
+  ["QNTM (EQC-20)","玩法","纯叙事","ETH 铭文","已挖完；索引器记账","2026-12-08","https://eqc20.com"],
+  ["Espresso / PQSB","玩法","半真","Bitcoin","主网实验性 PQ 交易标签","2026-12-08",""],
+  ["Schrödinger Cats","玩法","半真","BTC 铭文","PQSB 题材打新","2026-12-08",""],
+  ["QuantomGrid","玩法","半真","BTC 铭文","格子选号 mint","2026-12-08","https://quantomgrid.com"],
+  ["QuantumPepe","玩法","半真","Solana","meme + 哈希金库","2026-12-08",""],
+  ["qubit.solar","玩法","半真","Solana","发币附 PQ 签名封印","2026-12-08","https://qubit.solar"],
+  ["pqs.money","玩法","半真","Solana","来源证明发射台","2026-12-08","https://pqs.money"],
+  ["pqc.market","玩法","半真","Solana","PQ 题材发射站点","2026-12-08","https://pqc.market"],
+  ["QuantAgent (Flap)","玩法","半真","BSC","发币带 PQ 签名叙事","2026-12-08","https://quantagentpad.fun"],
+  ["币安冷钱包迁移","加密","机构动作","交易所","迁未暴露公钥地址 + 基金","2026-12-08","https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a"],
+  ["OKX 后量子基金","加密","机构动作","交易所","共建基金表态","2026-12-08",""],
+  ["Coinbase Code Red","加密","机构动作","交易所","内部动员报道","2026-12-08",""],
+  ["BTQ Technologies","股票","真技术","NASDAQ:BTQ","Bitcoin Quantum 审计；约 2027 Q1","2026-12-07","https://seekingalpha.com/news/4679906-btq-technologies-completes-security-audit-of-bitcoin-quantum-targets-q1-2027-mainnet-launch"],
+  ["Cloudflare (NET)","股票","路线图","NYSE:NET","全面 PQC 目标提前到 2027","2026-12-03","https://blog.cloudflare.com/project-quantum-leap/"],
+  ["IBM","股票","路线图","NYSE:IBM","企业 PQC 迁移活动","2026-12-07","https://newsroom.ibm.com/2026-12-07-ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography"],
+  ["IonQ / Rigetti / D-Wave","股票","纯叙事","美股","量子计算硬件 ≠ PQC","2026-12-08",""],
+];
+let filter = "全部";
+const filters = ["全部","加密","玩法","股票"];
+const box = document.getElementById("filters");
+filters.forEach(f => {
+  const b = document.createElement("button");
+  b.textContent = f;
+  b.className = f===filter ? "active" : "";
+  b.onclick = () => { filter = f; render(); };
+  box.appendChild(b);
+});
+function render(){
+  [...box.children].forEach((b,i)=>{ b.className = filters[i]===filter?"active":""; });
+  const tb = document.getElementById("tbody");
+  tb.innerHTML = "";
+  rows.filter(r => filter==="全部" || r[1]===filter).forEach(r => {
+    const tr = document.createElement("tr");
+    const name = r[6] ? `<a href="${r[6]}" target="_blank" rel="noopener">${r[0]}</a>` : r[0];
+    tr.innerHTML = `<td>${name}</td><td>${r[1]}</td><td><span class="tag">${r[2]}</span></td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td>`;
+    tb.appendChild(tr);
+  });
+}
+render();
+</script>
+</body>
+</html>
