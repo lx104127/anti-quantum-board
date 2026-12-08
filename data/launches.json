@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T20:50:00+08:00",
+  "updated_at": "2026-12-08T21:25:00+08:00",
   "updated_at_label": "2026-12-08（香港时间）",
   "as_of": "2026-12-08",
-  "disclaimer": "公开日历摘录，非投资建议。写出来的是发售价和来源标注的募集目标或上限，不是二级市场现价，也不证明已经募满。标成待核的链或状态，页面没有改成更确定的说法。打新可以归零；假网站和假合约很多，不要填写私钥或助记词。",
+  "disclaimer": "公开页面摘录，非投资建议。IDO / IEO 写的是发售价和日历上的募集目标或上限，不是二级现价，也不证明已经募满。铭文、NFT、公平发射和概念链没有统一售价的，标成未标明，或只引用项目页原文，不换算成美元现价。标成待核的字段没有改成更确定的说法。这些玩法可以归零；假网站和假合约很多，自称抗量子也不等于审计过。不要填写私钥或助记词。",
   "items": [
     {
       "id": "gardenly",
@@ -25,7 +25,10 @@
       "links": {
         "web": "https://gardenly-app.com",
         "pad": "https://metadao.com/companies/gardenly"
-      }
+      },
+      "category": "IDO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "townsquare",
@@ -48,7 +51,10 @@
       "links": {
         "web": "https://www.townsq.xyz",
         "pad": "https://app.legion.cc"
-      }
+      },
+      "category": "IDO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "xpay",
@@ -72,7 +78,10 @@
         "web": "https://x-pay.llc",
         "pad": "https://sales.x-pay.llc",
         "extra": "https://coincheckup.com/token-sales"
-      }
+      },
+      "category": "ICO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "tsb",
@@ -94,7 +103,10 @@
       "source": "https://www.coincarp.com/currencies/treasure-ship-bitcoin/project-info/",
       "links": {
         "extra": "https://coincheckup.com/token-sale/treasure-ship-bitcoin"
-      }
+      },
+      "category": "IEO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "kairos",
@@ -114,7 +126,10 @@
       "status_note": "",
       "note": "把预测市场和永续放在一起的小额 IEO，窗口收到 12 月 10 日。",
       "source": "https://coincheckup.com/token-sale/kairos-protocol",
-      "links": {}
+      "links": {},
+      "category": "IEO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "warden",
@@ -137,7 +152,10 @@
       "links": {
         "web": "https://www.wardenandco.com",
         "extra": "https://coincheckup.com/token-sales"
-      }
+      },
+      "category": "IEO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "tideline",
@@ -160,7 +178,10 @@
       "links": {
         "web": "https://www.tidelineprotocol.com",
         "extra": "https://www.coincarp.com/past-ido/"
-      }
+      },
+      "category": "IEO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "petroyuan",
@@ -182,7 +203,10 @@
       "source": "https://www.coincarp.com/currencies/petroyuan/project-info/",
       "links": {
         "web": "https://www.petroyuan.io"
-      }
+      },
+      "category": "IEO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "tcg-go",
@@ -204,7 +228,10 @@
       "source": "https://www.coincarp.com/currencies/tcg-go/project-info/",
       "links": {
         "extra": "https://coincodex.com/ido-list/?status=ended"
-      }
+      },
+      "category": "IDO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "mori",
@@ -228,7 +255,10 @@
         "web": "https://mori.finance",
         "pad": "https://metadao.com/companies/mori-finance",
         "extra": "https://solanacompass.com/news/metadaos-1609sat-raise-closes-79x-oversubscribed-with-79m-committed-as-mori-finance-raise-opens"
-      }
+      },
+      "category": "IDO",
+      "price_text": "",
+      "scale": ""
     },
     {
       "id": "1609sat",
@@ -251,7 +281,211 @@
       "links": {
         "web": "https://www.1609sat.com",
         "extra": "https://solanacompass.com/news/metadaos-1609sat-raise-closes-79x-oversubscribed-with-79m-committed-as-mori-finance-raise-opens"
+      },
+      "category": "IDO",
+      "price_text": "",
+      "scale": ""
+    },
+    {
+      "id": "schrodinger-cats",
+      "name": "Schrödinger Cats",
+      "ticker": null,
+      "status": "ended",
+      "category": "铭文",
+      "sale_type": "铭文",
+      "launchpad": "Ord Dropz",
+      "chain": "Bitcoin",
+      "chain_uncertain": false,
+      "chain_note": "",
+      "start": "2026-12-06",
+      "end": "2026-12-07",
+      "sale_price_usd": null,
+      "price_text": "0 铸造费，另付网络费",
+      "raise_usd": null,
+      "scale": "公开 2,079 / 总量 2,100",
+      "raise_note": "",
+      "status_note": "项目账号写公开版已在比特币上铭刻完。官网静态页计数器抓取时仍是 0，多半要脚本才动。结束日没有对到区块，待核。",
+      "note": "比特币上的 PQSB 像素猫。玩小游戏换稀有度，再经 Ord Dropz 铭刻。项目把它写成量子安全，这里不把它当成审计。",
+      "source": "https://www.schrodingercats.xyz/",
+      "links": {
+        "extra": "https://teapaw.org/pqsbcats"
+      },
+      "mark": "CAT"
+    },
+    {
+      "id": "quantomgrid",
+      "name": "QuantomGrid",
+      "ticker": null,
+      "status": "ongoing",
+      "category": "NFT",
+      "sale_type": "NFT",
+      "launchpad": "QuantomGrid",
+      "chain": "Bitcoin",
+      "chain_uncertain": false,
+      "chain_note": "",
+      "start": null,
+      "end": null,
+      "sale_price_usd": null,
+      "price_text": "GTD 免费，只付网络费",
+      "raise_usd": null,
+      "scale": "总量 10,000",
+      "raise_note": "白名单和公开轮的一口价写在 Mint 页，会变，这里不抄。",
+      "status_note": "首页仍在收白名单。项目账号另写公开 mint 已开、约 5,000 已烧毁。两边不一致，没有逐笔上链核对。",
+      "note": "1 万个 16×16 像素角色。项目写成刻在比特币上的 NFT，放进 PQSB 金库。金库页写明这是实验，Espresso 的代码未审计。",
+      "source": "https://quantomgrid.com/",
+      "links": {
+        "extra": "https://quantomgrid.com/vault"
+      },
+      "mark": "QG"
+    },
+    {
+      "id": "quantomgrid-inscribe",
+      "name": "QuantomGrid 铭刻",
+      "ticker": null,
+      "status": "ongoing",
+      "category": "铭文",
+      "sale_type": "铭文",
+      "launchpad": "QuantomGrid",
+      "chain": "Bitcoin",
+      "chain_uncertain": false,
+      "chain_note": "",
+      "start": "2026-12-06",
+      "end": null,
+      "sale_price_usd": null,
+      "price_text": "1,000 sats（项目账号所写）",
+      "raise_usd": null,
+      "scale": "",
+      "raise_note": "",
+      "status_note": "费用和「已上线」来自项目账号对 /inscribe 的说明，没有打开那一笔交易复核。",
+      "note": "任意小文件铭刻，揭示交易带 PQSB 标记。和 QuantomGrid 角色合集是同一个站的另一个入口。",
+      "source": "https://quantomgrid.com/",
+      "links": {
+        "web": "https://quantomgrid.com/inscribe"
+      },
+      "mark": "刻"
+    },
+    {
+      "id": "qubit",
+      "name": "qubit",
+      "ticker": "QUBIT",
+      "status": "ongoing",
+      "category": "公平发射",
+      "sale_type": "公平发射",
+      "launchpad": "pump.fun",
+      "chain": "Solana",
+      "chain_uncertain": false,
+      "chain_note": "",
+      "start": null,
+      "end": null,
+      "sale_price_usd": null,
+      "price_text": "",
+      "raise_usd": null,
+      "scale": "",
+      "raise_note": "",
+      "status_note": "没给打新窗口。页面上的枚数是脚本占位，不能当成已发射数量。官网有实时市值，这里不抄。",
+      "note": "在 pump.fun 上发币。项目写每枚币默认做四次后量子签名，平台不另收费。比较表说对照的是 2026 年 12 月的公开文档。",
+      "source": "https://www.qubit.solar/",
+      "links": {}
+    },
+    {
+      "id": "pqc-market",
+      "name": "pqc.market",
+      "ticker": null,
+      "status": "ongoing",
+      "category": "公平发射",
+      "sale_type": "公平发射",
+      "launchpad": "pump.fun",
+      "chain": "Solana",
+      "chain_uncertain": false,
+      "chain_note": "",
+      "start": null,
+      "end": null,
+      "sale_price_usd": null,
+      "price_text": "",
+      "raise_usd": null,
+      "scale": "",
+      "raise_note": "",
+      "status_note": "首页几乎是空壳，细节在文档。有没有人正在打，没有逐笔核对。",
+      "note": "pump.fun 发射台。文档写用 WOTS 和 Merkle 做来源证明，服务器不持有铸币私钥。没有窗口，也没有写审计。",
+      "source": "https://pqc.market/docs",
+      "links": {
+        "web": "https://pqc.market/launch"
+      },
+      "mark": "PQC"
+    },
+    {
+      "id": "pqs-money",
+      "name": "pqs.money",
+      "ticker": "PQS",
+      "status": "upcoming",
+      "category": "公平发射",
+      "sale_type": "公平发射",
+      "launchpad": "StonkFun",
+      "chain": "Solana",
+      "chain_uncertain": false,
+      "chain_note": "",
+      "start": null,
+      "end": null,
+      "sale_price_usd": null,
+      "price_text": "",
+      "raise_usd": null,
+      "scale": "",
+      "raise_note": "",
+      "status_note": "文档写交易构建还没启用，所以还不能当成已经开打。",
+      "note": "想做 StonkFun / Raydium LaunchLab 上的来源证明层。文档写明没有外部审计，也不替代 Solana 自己的签名。",
+      "source": "https://pqs.money/docs",
+      "links": {
+        "web": "https://pqs.money/launch",
+        "extra": "https://pqs.money/"
       }
+    },
+    {
+      "id": "quantagent",
+      "name": "QuantAgent",
+      "ticker": "QAGENT",
+      "status": "ongoing",
+      "category": "公平发射",
+      "sale_type": "公平发射",
+      "launchpad": "Flap",
+      "chain": "BNB Chain",
+      "chain_uncertain": true,
+      "chain_note": "链和「跑在 Flap、PancakeSwap」来自项目页。页上的合约没有在区块浏览器里点开。",
+      "start": null,
+      "end": null,
+      "sale_price_usd": null,
+      "price_text": "发射费 0.005 BNB，另加 0.002 BNB",
+      "raise_usd": null,
+      "scale": "",
+      "raise_note": "这是项目页写的发射费，不是代币现价，也没有换成美元。",
+      "status_note": "",
+      "note": "在 BNB Chain 上给代理发币。项目写每次发射带 ML-DSA 和 SLH-DSA 两个签名，同时写明钱包和池子仍是 ECDSA。不写审计结论。",
+      "source": "https://quantagentpad.fun/",
+      "links": {},
+      "mark": "QA"
+    },
+    {
+      "id": "quantumpepe",
+      "name": "QuantumPepe",
+      "ticker": null,
+      "status": "ongoing",
+      "category": "概念链",
+      "sale_type": "概念链",
+      "launchpad": "pump.fun",
+      "chain": "Solana",
+      "chain_uncertain": false,
+      "chain_note": "",
+      "start": null,
+      "end": null,
+      "sale_price_usd": null,
+      "price_text": "",
+      "raise_usd": null,
+      "scale": "",
+      "raise_note": "",
+      "status_note": "代币已经在 pump.fun 上，页面没有打新起止日期。这里收的是还能往金库里存的玩法，不填现价。",
+      "note": "不是新公链。普通迷因币，卖点是把币存进哈希一次性签名金库。页面写明未审计，Solana 本身仍用 Ed25519。",
+      "source": "https://www.quantumpepe.tech/",
+      "links": {},
+      "mark": "QP"
     }
   ]
 }

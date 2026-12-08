@@ -9,6 +9,33 @@
     ongoing: "s-ongoing",
     ended: "s-ended"
   };
+  const CATEGORIES = ["IDO", "IEO", "ICO", "铭文", "NFT", "公平发射", "概念链"];
+  const CATEGORY_CLASS = {
+    IDO: "c-sale",
+    IEO: "c-sale",
+    ICO: "c-sale",
+    "铭文": "c-insc",
+    NFT: "c-nft",
+    "公平发射": "c-fair",
+    "概念链": "c-chain"
+  };
+  const SALE = { IDO: true, IEO: true, ICO: true };
+
+  function categoryOf(item) {
+    return item.category || item.sale_type || "未分类";
+  }
+  function isSale(item) {
+    return !!SALE[categoryOf(item)];
+  }
+  function tickerText(item) {
+    if (item.ticker) return item.ticker;
+    const cat = categoryOf(item);
+    if (cat === "铭文" || cat === "NFT") return "无代币代号";
+    return "代号未标明";
+  }
+  function shownText(value) {
+    return typeof value === "string" && value.trim() ? value.trim() : "";
+  }
 
   function el(tag, cls, text) {
     const node = document.createElement(tag);
@@ -97,18 +124,19 @@
     const top = el("div", "card-top");
     const mark = el("div", "logo");
     mark.setAttribute("aria-hidden", "true");
-    const letters = String(item.ticker || item.name || "·").replace(/[^A-Za-z0-9]/g, "").slice(0, 4) || "·";
+    const letters = String(item.mark || item.ticker || item.name || "·").replace(/[^A-Za-z0-9\u4e00-\u9fff]/g, "").slice(0, 3) || "·";
     mark.append(el("span", "", letters));
     const titles = el("div");
     titles.append(el("h3", "", item.name));
-    const ticker = item.ticker ? item.ticker : "代号未标明";
     const pad = item.launchpad || "平台未标明";
-    titles.append(el("p", "meta", ticker + " · " + pad + " · " + (item.sale_type || "打新")));
+    titles.append(el("p", "meta", tickerText(item) + " · " + pad));
     top.append(mark, titles);
 
     const badges = el("div", "badges");
     const status = item.status;
+    const cat = categoryOf(item);
     badges.append(el("span", "tag " + (STATUS_CLASS[status] || "type"), STATUS_LABEL[status] || "状态未标明"));
+    badges.append(el("span", "tag " + (CATEGORY_CLASS[cat] || "type"), cat));
     if (item.chain_uncertain || item.status_note) badges.append(el("span", "tag s-unsure", "有字段待核"));
 
     const facts = el("div", "launch-facts");
@@ -123,8 +151,12 @@
     }
     windowBox.append(el("span", "", "窗口"));
     facts.append(windowBox);
-    facts.append(fact("发售价 · 非现价", formatUsd(item.sale_price_usd)));
-    facts.append(fact("募集 · 日历标注", formatRaise(item.raise_usd)));
+    const priceLabel = isSale(item) ? "发售价 · 非现价" : "参与价 · 非现价";
+    const priceValue = shownText(item.price_text) || formatUsd(item.sale_price_usd);
+    facts.append(fact(priceLabel, priceValue));
+    const scaleLabel = isSale(item) ? "募集 · 日历标注" : "规模";
+    const scaleValue = shownText(item.scale) || formatRaise(item.raise_usd);
+    facts.append(fact(scaleLabel, scaleValue));
     facts.append(fact("链", chainText(item)));
 
     card.append(top, badges, el("p", "blurb", item.note || "来源页没有一句话说明。"), facts);
@@ -178,54 +210,89 @@
       meta.textContent = bits.join(" · ");
     }
 
-    let current = "全部";
+    let currentStatus = "全部";
+    let currentKind = "全部";
     function visible() {
-      if (mode === "history" || current === "全部") return pool;
-      const key = current === "即将开始" ? "upcoming" : "ongoing";
-      return pool.filter(function (item) { return item.status === key; });
+      return pool.filter(function (item) { return passesStatus(item) && passesKind(item); });
     }
     function draw() {
+      paintChips(filters, "status", currentStatus);
+      paintChips(kinds, "kind", currentKind);
       const list = sortItems(visible(), mode);
       grid.replaceChildren();
       if (!list.length) {
-        grid.append(el("p", "empty", mode === "history"
-          ? "历史页里还没有已结束的条目。"
-          : "这一栏现在没有即将开始或进行中的打新。"));
+        const narrowed = currentStatus !== "全部" || currentKind !== "全部";
+        grid.append(el("p", "empty", narrowed
+          ? "这个筛选下没有条目。"
+          : (mode === "history"
+            ? "历史页里还没有已结束的条目。"
+            : "这一栏现在没有即将开始或进行中的打新。")));
         return;
       }
       list.forEach(function (item) { grid.append(renderCard(item)); });
     }
-
-    if (filters && mode === "live") {
-      filters.replaceChildren();
-      filters.hidden = false;
-      ["全部", "即将开始", "进行中"].forEach(function (label) {
-        const count = label === "全部"
-          ? pool.length
-          : pool.filter(function (item) {
-            return item.status === (label === "即将开始" ? "upcoming" : "ongoing");
-          }).length;
-        const button = el("button", "chip", label + " " + count);
+    function passesStatus(item) {
+      if (mode !== "live" || currentStatus === "全部") return true;
+      const key = currentStatus === "即将开始" ? "upcoming" : "ongoing";
+      return item.status === key;
+    }
+    function passesKind(item) {
+      return currentKind === "全部" || categoryOf(item) === currentKind;
+    }
+    function countWhere(group, label) {
+      return pool.filter(function (item) {
+        const statusOk = group === "status"
+          ? (label === "全部" || item.status === (label === "即将开始" ? "upcoming" : "ongoing"))
+          : passesStatus(item);
+        const kindOk = group === "kind"
+          ? (label === "全部" || categoryOf(item) === label)
+          : passesKind(item);
+        return statusOk && kindOk;
+      }).length;
+    }
+    function fillChips(container, labels, group) {
+      container.replaceChildren();
+      container.hidden = false;
+      labels.forEach(function (label) {
+        const button = el("button", "chip", label);
         button.type = "button";
+        button.dataset.label = label;
+        button.dataset.group = group;
         button.addEventListener("click", function () {
-          current = label;
-          filters.querySelectorAll("button").forEach(function (btn) {
-            const on = btn === button;
-            btn.classList.toggle("active", on);
-            btn.setAttribute("aria-pressed", on ? "true" : "false");
-          });
+          if (group === "status") currentStatus = label;
+          else currentKind = label;
           draw();
         });
-        button.setAttribute("aria-pressed", "false");
-        filters.append(button);
+        container.append(button);
       });
-      const first = filters.querySelector("button");
-      if (first) {
-        first.classList.add("active");
-        first.setAttribute("aria-pressed", "true");
-      }
+    }
+    function paintChips(container, group, active) {
+      if (!container) return;
+      container.querySelectorAll("button").forEach(function (btn) {
+        const label = btn.dataset.label;
+        const on = label === active;
+        btn.classList.toggle("active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+        btn.textContent = label + " " + countWhere(group, label);
+      });
+    }
+
+    if (filters && mode === "live") {
+      fillChips(filters, ["全部", "即将开始", "进行中"], "status");
     } else if (filters) {
       filters.hidden = true;
+    }
+
+    const kinds = section.querySelector("[data-launch-kinds]");
+    if (kinds) {
+      const present = CATEGORIES.filter(function (cat) {
+        return pool.some(function (item) { return categoryOf(item) === cat; });
+      });
+      pool.forEach(function (item) {
+        const cat = categoryOf(item);
+        if (present.indexOf(cat) === -1) present.push(cat);
+      });
+      fillChips(kinds, ["全部"].concat(present), "kind");
     }
     draw();
   }
