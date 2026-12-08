@@ -3,113 +3,863 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="抗量子概念个人追踪看板，非投资建议。公开节点、项目标志、社交入口与可核验行情。"/>
+<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)"/>
 <title>抗量子概念看板</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f6e6b'/%3E%3Cpath d='M8 16.5 14 22l10-12' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"/>
 <style>
-  :root { color-scheme: light dark; --bg:#f6f6f4; --card:#fff; --text:#1a1a1a; --muted:#666; --border:#e5e5e0; --accent:#2563eb; }
+  :root {
+    color-scheme: light;
+    --bg: #f3f0e8;
+    --bg-raise: #fffdf8;
+    --ink: #1c1915;
+    --muted: #6d655c;
+    --line: #e3dbd0;
+    --accent: #0f6e6b;
+    --accent-ink: #ffffff;
+    --quote: #f7f3ea;
+    --up: #0d7a45;
+    --down: #b4332c;
+    --shadow: 0 1px 0 rgba(28, 25, 21, 0.04);
+    --na: #8a8176;
+  }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#121212; --card:#1c1c1c; --text:#f2f2f2; --muted:#aaa; --border:#333; --accent:#6b9fff; }
+    :root {
+      color-scheme: dark;
+      --bg: #12110f;
+      --bg-raise: #1c1b18;
+      --ink: #f4efe6;
+      --muted: #b3aa9e;
+      --line: #34302a;
+      --accent: #7dccc8;
+      --accent-ink: #102221;
+      --quote: #24221e;
+      --up: #5dca8e;
+      --down: #ff8d86;
+      --shadow: none;
+      --na: #9c9488;
+    }
   }
   * { box-sizing: border-box; }
-  body { margin:0; font:15px/1.5 system-ui,sans-serif; background:var(--bg); color:var(--text); }
-  main { max-width:1100px; margin:0 auto; padding:24px 16px 64px; }
-  h1 { font-size:1.5rem; margin:0 0 8px; }
-  .sub { color:var(--muted); margin-bottom:20px; }
-  .note { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 14px; margin-bottom:20px; }
-  h2 { font-size:1.1rem; margin:28px 0 10px; }
-  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; }
-  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); vertical-align:top; }
-  th { font-size:12px; color:var(--muted); font-weight:600; }
-  tr:last-child td { border-bottom:none; }
-  .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:999px; background:var(--border); }
-  a { color:var(--accent); }
-  ul { padding-left:1.2em; }
-  .filters { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
-  button { border:1px solid var(--border); background:var(--card); color:var(--text); border-radius:999px; padding:6px 12px; cursor:pointer; }
-  button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font: 15.5px/1.55 "Avenir Next", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    background:
+      radial-gradient(1200px 420px at 10% -10%, rgba(15, 110, 107, 0.08), transparent 55%),
+      var(--bg);
+    color: var(--ink);
+  }
+  main { max-width: 1120px; margin: 0 auto; padding: 28px 18px 72px; }
+  a { color: var(--accent); }
+  h1, h2, h3, p { margin: 0; }
+  h1 { font-size: clamp(1.7rem, 3vw, 2.15rem); letter-spacing: -0.03em; line-height: 1.2; }
+  h2 { font-size: 1.05rem; letter-spacing: -0.01em; }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent) 14%, var(--bg-raise));
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .lede { margin-top: 10px; max-width: 68ch; color: var(--muted); }
+  .note {
+    margin-top: 18px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--bg-raise);
+    box-shadow: var(--shadow);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .section { margin-top: 28px; }
+  .section h2 { margin-bottom: 12px; }
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .milestone {
+    scroll-snap-align: start;
+    position: relative;
+    min-height: 132px;
+    padding: 14px 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--bg-raise);
+    box-shadow: var(--shadow);
+  }
+  .milestone::before {
+    content: "";
+    display: block;
+    width: 8px;
+    height: 8px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);
+  }
+  .milestone time {
+    display: block;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 0.04em;
+  }
+  .milestone strong { display: block; margin: 4px 0 6px; font-size: 15px; }
+  .milestone p { color: var(--muted); font-size: 13.5px; }
+  .pill {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: color-mix(in srgb, #c48a1a 18%, var(--bg-raise));
+    color: #8a5a10;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  @media (prefers-color-scheme: dark) {
+    .pill { color: #f0c36a; }
+  }
+  .sticky {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    margin: 12px -18px 14px;
+    padding: 12px 18px 10px;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid transparent;
+    box-shadow: 0 10px 16px -16px rgba(28, 25, 21, 0.45);
+  }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .filter-row + .filter-row { margin-top: 8px; }
+  .filter-label { font-size: 12px; color: var(--muted); min-width: 2.5em; }
+  button.chip, button.refresh {
+    border: 1px solid var(--line);
+    background: var(--bg-raise);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font: inherit;
+    font-size: 13.5px;
+    cursor: pointer;
+  }
+  button.chip.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  button.chip:focus-visible, button.refresh:focus-visible, .icon-btn:focus-visible, a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .status-line {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    align-items: center;
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--bg-raise);
+    box-shadow: var(--shadow);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .card { transition: border-color .16s ease, transform .16s ease; }
+    .card:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+  }
+  .card-top { display: flex; gap: 12px; align-items: center; }
+  .logo, .mini-logo {
+    display: grid;
+    place-items: center;
+    flex: none;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--line);
+  }
+  .logo { width: 48px; height: 48px; border-radius: 14px; }
+  .mini-logo { width: 28px; height: 28px; border-radius: 8px; }
+  .logo img, .mini-logo img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
+  .logo span, .mini-logo span {
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 0.02em;
+    color: #14332f;
+  }
+  .mini-logo span { font-size: 9px; }
+  .card h3 { font-size: 1.02rem; letter-spacing: -0.02em; line-height: 1.3; }
+  .meta { color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    background: var(--quote);
+  }
+  .tag.type { color: var(--muted); }
+  .tag.n-纯叙事 { background: color-mix(in srgb, #c48a1a 18%, var(--bg-raise)); color: #8a5a10; }
+  .tag.n-半真 { background: color-mix(in srgb, #2f6fad 16%, var(--bg-raise)); color: #1d4f86; }
+  .tag.n-真技术 { background: color-mix(in srgb, #0d7a45 16%, var(--bg-raise)); color: #0d7a45; }
+  .tag.n-机构动作 { background: color-mix(in srgb, #6d4db3 16%, var(--bg-raise)); color: #5b3f99; }
+  .tag.n-路线图 { background: color-mix(in srgb, #0f6e6b 16%, var(--bg-raise)); color: #0f6e6b; }
+  @media (prefers-color-scheme: dark) {
+    .tag.n-纯叙事 { color: #f0c36a; }
+    .tag.n-半真 { color: #9ec4ef; }
+    .tag.n-真技术 { color: #7ddeaf; }
+    .tag.n-机构动作 { color: #d2c0f5; }
+    .tag.n-路线图 { color: #8fe0dc; }
+  }
+  .blurb { color: var(--ink); font-size: 14.5px; }
+  .quote, .na-box {
+    border-radius: 12px;
+    background: var(--quote);
+    padding: 10px 12px;
+  }
+  .quote {
+    display: grid;
+    grid-template-columns: 1.25fr .8fr .95fr;
+    gap: 8px;
+  }
+  .quote b, .leg-price b {
+    display: block;
+    font-size: 1.02rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+  .quote span, .leg-price span, .quote-note, .na-box small {
+    display: block;
+    color: var(--muted);
+    font-size: 11.5px;
+  }
+  .up { color: var(--up); }
+  .down { color: var(--down); }
+  .flat { color: var(--muted); }
+  .na-box strong { font-size: 14px; font-weight: 700; color: var(--na); }
+  .legs { display: flex; flex-direction: column; gap: 8px; }
+  .leg {
+    display: grid;
+    grid-template-columns: 28px 1fr auto;
+    gap: 8px;
+    align-items: center;
+    padding: 8px;
+    border-radius: 12px;
+    background: var(--quote);
+  }
+  .leg-name { font-weight: 700; font-size: 13.5px; }
+  .leg-price { text-align: right; font-variant-numeric: tabular-nums; }
+  .leg-price b { font-size: 14px; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+  .icon-btn {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    background: transparent;
+    text-decoration: none;
+  }
+  .icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .icon-btn svg { width: 16px; height: 16px; }
+  .leg .links { margin-top: 4px; }
+  .empty {
+    padding: 28px 8px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .read { margin: 8px 0 0; padding-left: 1.15em; color: var(--muted); }
+  .read li + li { margin-top: 6px; }
+  footer.colophon {
+    margin-top: 22px;
+    color: var(--muted);
+    font-size: 12.5px;
+  }
+  @media (max-width: 720px) {
+    main { padding: 20px 14px 56px; }
+    .sticky { margin-left: -14px; margin-right: -14px; padding-left: 14px; padding-right: 14px; }
+    .grid { grid-template-columns: 1fr; }
+    .quote { grid-template-columns: 1fr 1fr; }
+    .quote .cap { grid-column: 1 / -1; }
+    .timeline {
+      grid-template-columns: none;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(220px, 78%);
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 8px;
+    }
+  }
 </style>
 </head>
 <body>
 <main>
-  <h1>抗量子概念看板</h1>
-  <p class="sub">最后扫描：2026-12-08 16:05（香港时间）· 个人追踪笔记，非投资建议</p>
-  <div class="note">标签说明：纯叙事＝蹭热度；半真＝可选签名/实验；真技术＝默认或开发网级；机构动作＝交易所/大厂；路线图＝公开时间表。NSA 等声明写明「不构成即时且广泛的威胁」。</div>
+  <header>
+    <p class="eyebrow">个人追踪笔记，非投资建议</p>
+    <h1>抗量子概念看板</h1>
+    <p class="lede">笔记日期 2026-12-08（香港时间）。公开节点、项目近况、标志与社交入口放在一起；有公开市场的标的显示价格，没有的不填数字。</p>
+    <div class="note">标签说明：纯叙事＝蹭热度；半真＝可选签名/实验；真技术＝默认或开发网级；机构动作＝交易所/大厂；路线图＝公开时间表。NSA 等声明写明「不构成即时且广泛的威胁」。</div>
+  </header>
 
-  <h2>公开节点</h2>
-  <ul>
-    <li>Zcash Bonsai 测试网：约 2026-12-09</li>
-    <li>ETH pq-devnet-2：目标 2026-12-08（待确认）</li>
-    <li>BNB Chain PQ 测试网：约 2027-01</li>
-    <li>Bitcoin BIP 草案：目标 2027-01 月底前</li>
-    <li>Chrome / Edge：2027-03-15 起不再信任 ECDSA P-256 CA</li>
-    <li>Solana：约 2027-03-31</li>
-  </ul>
+  <section class="section" aria-labelledby="timeline-title">
+    <h2 id="timeline-title">公开节点</h2>
+    <div class="timeline">
+      <article class="milestone">
+        <time datetime="2026-12-08">2026-12-08</time>
+        <strong>ETH pq-devnet-2</strong>
+        <p>leanXMSS 开发网目标窗口。</p>
+        <span class="pill">待确认</span>
+      </article>
+      <article class="milestone">
+        <time datetime="2026-12-09">2026-12-09</time>
+        <strong>Zcash Bonsai 测试网</strong>
+        <p>约本日公开测试网。</p>
+      </article>
+      <article class="milestone">
+        <time datetime="2027-01">2027-01</time>
+        <strong>BNB Chain PQ 测试网</strong>
+        <p>约 2027 年 1 月。</p>
+      </article>
+      <article class="milestone">
+        <time datetime="2027-01-31">2027-01 月底前</time>
+        <strong>Bitcoin BIP 草案</strong>
+        <p>后量子输出草案的公开目标窗口。</p>
+      </article>
+      <article class="milestone">
+        <time datetime="2027-03-15">2027-03-15</time>
+        <strong>Chrome / Edge</strong>
+        <p>起不再信任 ECDSA P-256 CA。</p>
+      </article>
+      <article class="milestone">
+        <time datetime="2027-03-31">2027-03-31</time>
+        <strong>Solana</strong>
+        <p>约本日的公开时间表节点。</p>
+      </article>
+    </div>
+  </section>
 
-  <h2>项目与标的</h2>
-  <div class="filters" id="filters"></div>
-  <table>
-    <thead><tr><th>名称</th><th>类型</th><th>性质</th><th>市场</th><th>近况</th><th>日期</th></tr></thead>
-    <tbody id="tbody"></tbody>
-  </table>
+  <section class="section" aria-labelledby="board-title">
+    <h2 id="board-title">项目与标的</h2>
+    <div class="sticky">
+      <div class="filter-row" id="type-filters" role="toolbar" aria-label="按类型筛选"></div>
+      <div class="filter-row" id="nature-filters" role="toolbar" aria-label="按性质筛选"></div>
+      <div class="status-line">
+        <span id="count"></span>
+        <span id="market-status">行情读取中…</span>
+        <button class="refresh" type="button" id="refresh">刷新行情</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
 
-  <h2>怎么读</h2>
-  <ul>
-    <li>真技术与机构动作优先于纯叙事；涨幅不等于落地。</li>
-    <li>勿填私钥/助记词；警惕假审计与同名站。</li>
-    <li>股票栏是相关概念，不等于币圈主网已抗量子。</li>
-  </ul>
+  <section class="section" aria-labelledby="read-title">
+    <h2 id="read-title">怎么读</h2>
+    <ul class="read">
+      <li>真技术与机构动作优先于纯叙事；涨幅不等于落地。</li>
+      <li>勿填私钥/助记词；警惕假审计与同名站。</li>
+      <li>股票栏是相关概念，不等于币圈主网已抗量子。</li>
+    </ul>
+  </section>
+  <footer class="colophon">加密行情来自 CoinGecko 公开接口。美股价格与当日涨跌来自 Yahoo Finance chart，市值来自 Nasdaq quote summary，抓取时点为 2026-12-07 美股收盘；浏览器通常无法跨域直连这两处，因此页面默认显示该快照。个人追踪笔记，非投资建议。</footer>
 </main>
+<noscript><p style="max-width:1120px;margin:0 auto;padding:0 18px 32px;">需要启用 JavaScript 才能加载项目卡片与行情。上方公开节点与免责声明不依赖脚本。</p></noscript>
 <script>
-const rows = [
-  ["Bitcoin PQ (SHRINCS+P-521)","加密","真技术","Bitcoin","自愿后量子输出；BIP 草案目标约 2027/1 月底","2026-12-08","https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"],
-  ["Ethereum pq-devnet-2","加密","真技术","Ethereum","leanXMSS 开发网目标窗口","2026-12-08","https://notes.ethereum.org/@ethpandaops/pq-devnet-2"],
-  ["Zcash Bonsai","加密","真技术","Zcash","约 12/9 公开测试网","2026-12-08","https://z.cash"],
-  ["QRL","加密","真技术","QRL","默认 XMSS","2026-12-08","https://www.theqrl.org"],
-  ["Tidecoin","加密","真技术","Tidecoin","默认 Falcon；流动性薄","2026-12-08","https://tidecoin.org"],
-  ["Abelian","加密","真技术","Abelian","默认抗量子小链","2026-12-08","https://www.abelian.info"],
-  ["Nervos CKB","加密","半真","CKB","可选 SPHINCS+ 锁脚本","2026-12-07","https://www.nervos.org"],
-  ["Algorand","加密","半真","ALGO","可选 Falcon","2026-12-07","https://algorand.co"],
-  ["Starknet / STRK","加密","路线图","Starknet","抗量子 L1 计划约 2027 Q1","2026-12-07","https://www.starknet.io"],
-  ["Quantus / QTC","加密","纯叙事","QTC","概念币；需自核流动性","2026-12-07",""],
-  ["QANplatform / QANX","加密","纯叙事","QANX","量子叙事代币","2026-12-07","https://qanplatform.com"],
-  ["QNTM (EQC-20)","玩法","纯叙事","ETH 铭文","已挖完；索引器记账","2026-12-08","https://eqc20.com"],
-  ["Espresso / PQSB","玩法","半真","Bitcoin","主网实验性 PQ 交易标签","2026-12-08",""],
-  ["Schrödinger Cats","玩法","半真","BTC 铭文","PQSB 题材打新","2026-12-08",""],
-  ["QuantomGrid","玩法","半真","BTC 铭文","格子选号 mint","2026-12-08","https://quantomgrid.com"],
-  ["QuantumPepe","玩法","半真","Solana","meme + 哈希金库","2026-12-08",""],
-  ["qubit.solar","玩法","半真","Solana","发币附 PQ 签名封印","2026-12-08","https://qubit.solar"],
-  ["pqs.money","玩法","半真","Solana","来源证明发射台","2026-12-08","https://pqs.money"],
-  ["pqc.market","玩法","半真","Solana","PQ 题材发射站点","2026-12-08","https://pqc.market"],
-  ["QuantAgent (Flap)","玩法","半真","BSC","发币带 PQ 签名叙事","2026-12-08","https://quantagentpad.fun"],
-  ["币安冷钱包迁移","加密","机构动作","交易所","迁未暴露公钥地址 + 基金","2026-12-08","https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a"],
-  ["OKX 后量子基金","加密","机构动作","交易所","共建基金表态","2026-12-08",""],
-  ["Coinbase Code Red","加密","机构动作","交易所","内部动员报道","2026-12-08",""],
-  ["BTQ Technologies","股票","真技术","NASDAQ:BTQ","Bitcoin Quantum 审计；约 2027 Q1","2026-12-07","https://seekingalpha.com/news/4679906-btq-technologies-completes-security-audit-of-bitcoin-quantum-targets-q1-2027-mainnet-launch"],
-  ["Cloudflare (NET)","股票","路线图","NYSE:NET","全面 PQC 目标提前到 2027","2026-12-03","https://blog.cloudflare.com/project-quantum-leap/"],
-  ["IBM","股票","路线图","NYSE:IBM","企业 PQC 迁移活动","2026-12-07","https://newsroom.ibm.com/2026-12-07-ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography"],
-  ["IonQ / Rigetti / D-Wave","股票","纯叙事","美股","量子计算硬件 ≠ PQC","2026-12-08",""],
+const ICONS = {
+  web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 6 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-6-3.8-9s1.3-6.2 3.8-9z"/></svg>',
+  x: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.7 10.3 21.4 3h-1.6l-5.8 6.4L9.2 3H3.5l7 10.1L3.5 21h1.6l6.2-6.8L14.8 21h5.7l-7.3-10.7Zm-2.2 2.4-.7-1-5.7-8h2.4l4.6 6.5.7 1 6 8.4h-2.4l-4.9-6.9z"/></svg>',
+  discord: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.6 5.2A16 16 0 0 0 14.8 4l-.4.8a13 13 0 0 1 3.4 1.3 14 14 0 0 0-11.6 0A13 13 0 0 1 9.6 4.8L9.2 4a16 16 0 0 0-3.8 1.2C3.1 8.6 2.5 12 2.7 15.3A16.4 16.4 0 0 0 7.8 18l.6-.9a10.6 10.6 0 0 1-1.7-.8l.4-.3c3.3 1.5 6.9 1.5 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l.6.9a16.4 16.4 0 0 0 5.1-2.7c.3-3.8-.5-7.1-2.1-10.1zM9.2 13.7c-.8 0-1.5-.8-1.5-1.7s.7-1.7 1.5-1.7 1.5.8 1.5 1.7-.7 1.7-1.5 1.7zm5.6 0c-.8 0-1.5-.8-1.5-1.7s.7-1.7 1.5-1.7 1.5.8 1.5 1.7-.7 1.7-1.5 1.7z"/></svg>',
+  telegram: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.7 4.3 3.4 11c-1.2.5-1.2 1.1-.2 1.4l4.4 1.4 1.7 5.2c.2.6.1.8.7.8.4 0 .6-.2.8-.4l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.2-.5-1.7-1.4-1.4zM9.3 14.2l8.6-5.4c.4-.3.8-.1.5.2l-7.3 6.6-.3 3.2-1.5-4.6z"/></svg>',
+  github: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.9 9.6.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7 1 .7 2v2.9c0 .3.2.6.7.5 4-1.3 6.9-5.1 6.9-9.6C22 6.6 17.5 2 12 2z"/></svg>',
+  docs: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14 3.5V8h5M8.5 12.5h7M8.5 16h5"/></svg>',
+  source: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4.5h11a2 2 0 0 1 2 2V20l-3.2-1.8L11.5 20l-3.3-1.8L5 20z"/><path d="M8 9h7M8 12.5h5"/></svg>'
+};
+const LINK_LABEL = { web: "官网", x: "X", discord: "Discord", telegram: "Telegram", github: "GitHub", docs: "文档", source: "来源" };
+
+// Price and day change: Yahoo Finance chart. Market cap: Nasdaq quote summary.
+// Both hosts omit Access-Control-Allow-Origin, so the browser cannot refresh them.
+// Captured at the 2026-12-07 US cash close. Do not replace these with guessed numbers.
+const STOCK_SNAPSHOT = {
+  asOf: "2026-12-07T21:00:00Z",
+  label: "2026-12-07 美股收盘",
+  quotes: {
+    IBM:  { price: 268.08, changePct: -0.935, marketCap: 253178961243 },
+    NET:  { price: 362.30, changePct: -5.654, marketCap: 131601636036 },
+    BTQ:  { price: 2.45,   changePct: -1.606, marketCap: 380973646 },
+    IONQ: { price: 31.21,  changePct: 0.710,  marketCap: 14696500198 },
+    RGTI: { price: 10.88,  changePct: 1.920,  marketCap: 3787752349 },
+    QBTS: { price: 9.86,   changePct: 3.680,  marketCap: 3780175577 },
+    COIN: { price: 98.55,  changePct: 7.917,  marketCap: 25978586574 }
+  }
+};
+
+const PROJECTS = [
+  { id: "btc-pq", name: "Bitcoin PQ", mark: "BTC", type: "加密", nature: "真技术", market: "Bitcoin", blurb: "自愿后量子输出；BIP 草案目标约 2027/1 月底", date: "2026-12-08",
+    logo: "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+    quote: { kind: "crypto", cg: "bitcoin", symbol: "BTC", proxy: true },
+    links: { web: "https://bitcoin.org/", x: "https://x.com/bitcoincoreorg", github: "https://github.com/bitcoin/bitcoin", docs: "https://github.com/bitcoin/bips", source: "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186" } },
+  { id: "eth-pq", name: "Ethereum pq-devnet-2", mark: "ETH", type: "加密", nature: "真技术", market: "Ethereum", blurb: "leanXMSS 开发网目标窗口", date: "2026-12-08",
+    logo: "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+    quote: { kind: "crypto", cg: "ethereum", symbol: "ETH", proxy: true },
+    links: { web: "https://ethereum.org/", x: "https://x.com/ethereum", github: "https://github.com/ethereum/go-ethereum", docs: "https://notes.ethereum.org/@ethpandaops/pq-devnet-2" } },
+  { id: "zcash", name: "Zcash Bonsai", mark: "ZEC", type: "加密", nature: "真技术", market: "Zcash", blurb: "约 12/9 公开测试网", date: "2026-12-08",
+    logo: "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+    quote: { kind: "crypto", cg: "zcash", symbol: "ZEC", proxy: true },
+    links: { web: "https://z.cash/", x: "https://x.com/zcash", discord: "https://discord.com/invite/zcash", github: "https://github.com/zcash/zcash" } },
+  { id: "qrl", name: "QRL", mark: "QRL", type: "加密", nature: "真技术", market: "QRL", blurb: "默认 XMSS", date: "2026-12-08",
+    logo: "https://coin-images.coingecko.com/coins/images/700/large/qrl-logo.png?1763796842",
+    quote: { kind: "crypto", cg: "quantum-resistant-ledger", symbol: "QRL", proxy: false },
+    links: { web: "https://www.theqrl.org/", x: "https://x.com/QRLedger", discord: "https://discord.com/invite/XxJtvMuy6m", telegram: "https://t.me/QRLedgerOfficial", github: "https://github.com/theQRL/QRL" } },
+  { id: "tdc", name: "Tidecoin", mark: "TDC", type: "加密", nature: "真技术", market: "Tidecoin", blurb: "默认 Falcon；流动性薄", date: "2026-12-08",
+    logo: "https://coin-images.coingecko.com/coins/images/50537/large/TDC_logo_200x200.png?1745404765",
+    quote: { kind: "crypto", cg: "tidecoin", symbol: "TDC", proxy: false },
+    links: { web: "https://tidecoin.org/", x: "https://x.com/tidecoin", telegram: "https://t.me/TidecoinTDC", github: "https://github.com/tidecoin/tidecoin" } },
+  { id: "abel", name: "Abelian", mark: "ABEL", type: "加密", nature: "真技术", market: "Abelian", blurb: "默认抗量子小链", date: "2026-12-08",
+    logo: "https://coin-images.coingecko.com/coins/images/30417/large/Abelian_New_Logo.png?1735791768",
+    quote: { kind: "crypto", cg: "abelian", symbol: "ABEL", proxy: false },
+    links: { web: "https://pqabelian.io/", x: "https://x.com/PQabelian", discord: "https://discord.com/invite/Rrb33mC3Kc", telegram: "https://t.me/pqabelian", github: "https://github.com/pqabelian" } },
+  { id: "ckb", name: "Nervos CKB", mark: "CKB", type: "加密", nature: "半真", market: "CKB", blurb: "可选 SPHINCS+ 锁脚本", date: "2026-12-07",
+    logo: "https://www.nervos.org/favicon.svg",
+    quote: { kind: "crypto", cg: "nervos-network", symbol: "CKB", proxy: false },
+    links: { web: "https://www.nervos.org/", x: "https://x.com/NervosNetwork", discord: "https://discord.com/invite/FKh8Zzvwqa", telegram: "https://t.me/NervosNetwork", github: "https://github.com/nervosnetwork/ckb", docs: "https://docs.nervos.org/" } },
+  { id: "algo", name: "Algorand", mark: "ALGO", type: "加密", nature: "半真", market: "ALGO", blurb: "可选 Falcon", date: "2026-12-07",
+    logo: "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
+    quote: { kind: "crypto", cg: "algorand", symbol: "ALGO", proxy: false },
+    links: { web: "https://algorand.co/", x: "https://x.com/Algorand", telegram: "https://t.me/algorand", github: "https://github.com/algorand/go-algorand", docs: "https://dev.algorand.co/" } },
+  { id: "strk", name: "Starknet / STRK", mark: "STRK", type: "加密", nature: "路线图", market: "Starknet", blurb: "抗量子 L1 计划约 2027 Q1", date: "2026-12-07",
+    logo: "https://www.starknet.io/wp-content/uploads/2024/05/SN-Symbol-Flat-colour.png",
+    quote: { kind: "crypto", cg: "starknet", symbol: "STRK", proxy: false },
+    links: { web: "https://www.starknet.io/", x: "https://x.com/Starknet", discord: "https://discord.com/invite/starknet-community", telegram: "https://t.me/starknet_ecosystem", github: "https://github.com/starknet-io", docs: "https://docs.starknet.io/" } },
+  { id: "qtc", name: "Quantus / QTC", mark: "QTC", type: "加密", nature: "纯叙事", market: "QTC", blurb: "概念币；需自核流动性", date: "2026-12-07",
+    logo: "https://coin-images.coingecko.com/coins/images/102171910/large/Token_Icon.png?1791345433",
+    quote: { kind: "crypto", cg: "quantus", symbol: "QTC", proxy: false },
+    links: { web: "https://www.quantus.com/", x: "https://x.com/QuantusNetwork", telegram: "https://t.me/QuantusNetwork", github: "https://github.com/Quantus-Network" } },
+  { id: "qanx", name: "QANplatform / QANX", mark: "QANX", type: "加密", nature: "纯叙事", market: "QANX", blurb: "量子叙事代币", date: "2026-12-07",
+    logo: "https://coin-images.coingecko.com/coins/images/15977/large/qanx.png?1696515591",
+    quote: { kind: "crypto", cg: "qanplatform", symbol: "QANX", proxy: false },
+    links: { web: "https://qanplatform.com/", x: "https://x.com/QANplatform", discord: "https://discord.com/invite/PYBxQsudTE", telegram: "https://t.me/QANplatform", github: "https://github.com/QANplatform", docs: "https://learn.qanplatform.com/" } },
+  { id: "qntm", name: "QNTM (EQC-20)", mark: "EQC", type: "玩法", nature: "纯叙事", market: "ETH 铭文", blurb: "已挖完；索引器记账", date: "2026-12-08",
+    quote: null,
+    links: { web: "https://eqc20.com/", github: "https://github.com/EQC20/eqc20-cli" } },
+  { id: "pqsb", name: "Espresso / PQSB", mark: "PQ", type: "玩法", nature: "半真", market: "Bitcoin", blurb: "主网实验性 PQ 交易标签", date: "2026-12-08",
+    logo: "https://cdn.prod.website-files.com/644e8164d74e6103940fd73a/64aee96c59aef0bfa779d691_Favicon.png",
+    quote: null,
+    links: { web: "https://www.espressosys.com/", x: "https://x.com/EspressoSys", github: "https://github.com/EspressoSystems/PQSB" } },
+  { id: "cats", name: "Schrödinger Cats", mark: "CAT", type: "玩法", nature: "半真", market: "BTC 铭文", blurb: "PQSB 题材打新", date: "2026-12-08",
+    logo: "https://schrodingercats.xyz/icon.png",
+    quote: null,
+    links: { web: "https://schrodingercats.xyz/", x: "https://x.com/pqsbcats" } },
+  { id: "grid", name: "QuantomGrid", mark: "QG", type: "玩法", nature: "半真", market: "BTC 铭文", blurb: "格子选号 mint", date: "2026-12-08",
+    logo: "https://quantomgrid.com/assets/favicon.png?v=aa0a2284c26d",
+    quote: null,
+    links: { web: "https://quantomgrid.com/", x: "https://x.com/quantumgrid21" } },
+  { id: "qpepe", name: "QuantumPepe", mark: "QP", type: "玩法", nature: "半真", market: "Solana", blurb: "meme + 哈希金库", date: "2026-12-08",
+    logo: "https://www.quantumpepe.tech/assets/favicon.png?v=4",
+    quote: null,
+    links: { web: "https://www.quantumpepe.tech/" } },
+  { id: "qubit", name: "qubit.solar", mark: "QB", type: "玩法", nature: "半真", market: "Solana", blurb: "发币附 PQ 签名封印", date: "2026-12-08",
+    logo: "https://www.qubit.solar/qubit.svg",
+    quote: null,
+    links: { web: "https://www.qubit.solar/", x: "https://x.com/qubitlaunch" } },
+  { id: "pqs", name: "pqs.money", mark: "PQS", type: "玩法", nature: "半真", market: "Solana", blurb: "来源证明发射台", date: "2026-12-08",
+    logo: "https://pqs.money/favicon.png",
+    quote: null,
+    links: { web: "https://pqs.money/", x: "https://x.com/pqsmoney", docs: "https://pqs.money/docs" } },
+  { id: "pqc", name: "pqc.market", mark: "PQC", type: "玩法", nature: "半真", market: "Solana", blurb: "PQ 题材发射站点", date: "2026-12-08",
+    logo: "https://pqc.market/icon.png",
+    quote: null,
+    links: { web: "https://pqc.market/", x: "https://x.com/pqcmarket", github: "https://github.com/pqcmarket" } },
+  { id: "qagent", name: "QuantAgent (Flap)", mark: "QA", type: "玩法", nature: "半真", market: "BSC", blurb: "发币带 PQ 签名叙事", date: "2026-12-08",
+    logo: "https://quantagentpad.fun/icon.svg",
+    quote: null,
+    links: { web: "https://quantagentpad.fun/", x: "https://x.com/quantagentpad" } },
+  { id: "binance", name: "币安冷钱包迁移", mark: "币安", type: "加密", nature: "机构动作", market: "交易所", blurb: "迁未暴露公钥地址 + 基金", date: "2026-12-08",
+    logo: "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
+    quote: { kind: "crypto", cg: "binancecoin", symbol: "BNB", proxy: true },
+    links: { web: "https://www.binance.com/", x: "https://x.com/binance", source: "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a" } },
+  { id: "okx", name: "OKX 后量子基金", mark: "OKX", type: "加密", nature: "机构动作", market: "交易所", blurb: "共建基金表态", date: "2026-12-08",
+    logo: "https://coin-images.coingecko.com/coins/images/4463/large/WeChat_Image_20220118095654.png?1696505053",
+    quote: { kind: "crypto", cg: "okb", symbol: "OKB", proxy: true },
+    links: { web: "https://www.okx.com/", x: "https://x.com/okx", telegram: "https://t.me/OKXOfficial_English" } },
+  { id: "coinbase", name: "Coinbase Code Red", mark: "CB", type: "加密", nature: "机构动作", market: "交易所", blurb: "内部动员报道", date: "2026-12-08",
+    logo: "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128",
+    quote: { kind: "stock", symbol: "COIN", proxy: true },
+    links: { web: "https://www.coinbase.com/", x: "https://x.com/coinbase" } },
+  { id: "btq", name: "BTQ Technologies", mark: "BTQ", type: "股票", nature: "真技术", market: "NASDAQ:BTQ", blurb: "Bitcoin Quantum 审计；约 2027 Q1", date: "2026-12-07",
+    logo: "https://www.btq.com/favicon.svg",
+    quote: { kind: "stock", symbol: "BTQ", proxy: false },
+    links: { web: "https://www.btq.com/", source: "https://seekingalpha.com/news/4679906-btq-technologies-completes-security-audit-of-bitcoin-quantum-targets-q1-2027-mainnet-launch" } },
+  { id: "net", name: "Cloudflare (NET)", mark: "NET", type: "股票", nature: "路线图", market: "NYSE:NET", blurb: "全面 PQC 目标提前到 2027", date: "2026-12-03",
+    logo: "https://github.com/cloudflare.png",
+    quote: { kind: "stock", symbol: "NET", proxy: false },
+    links: { web: "https://www.cloudflare.com/", x: "https://x.com/cloudflare", github: "https://github.com/cloudflare", docs: "https://blog.cloudflare.com/project-quantum-leap/" } },
+  { id: "ibm", name: "IBM", mark: "IBM", type: "股票", nature: "路线图", market: "NYSE:IBM", blurb: "企业 PQC 迁移活动", date: "2026-12-07",
+    logo: "https://www.ibm.com/content/dam/adobe-cms/default-images/icon-192x192.png",
+    quote: { kind: "stock", symbol: "IBM", proxy: false },
+    links: { web: "https://www.ibm.com/", x: "https://x.com/IBM", github: "https://github.com/IBM", source: "https://newsroom.ibm.com/2026-12-07-ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography" } },
+  { id: "qhw", name: "IonQ / Rigetti / D-Wave", mark: "Q", type: "股票", nature: "纯叙事", market: "美股", blurb: "量子计算硬件 ≠ PQC", date: "2026-12-08",
+    legs: [
+      { symbol: "IONQ", name: "IonQ", mark: "IONQ", logo: "https://cdn.prod.website-files.com/68836cf9cff21bf9efa61419/6913455a4f8786731fabbd39_IonQ%20Favicon.png", links: { web: "https://ionq.com/" } },
+      { symbol: "RGTI", name: "Rigetti", mark: "RGTI", logo: "https://www.rigetti.com/apple-touch-icon.png", links: { web: "https://www.rigetti.com/", x: "https://x.com/rigetti", github: "https://github.com/rigetti" } },
+      { symbol: "QBTS", name: "D-Wave", mark: "QBTS", logo: "https://www.dwavequantum.com/favicon.ico", links: { web: "https://www.dwavequantum.com/", x: "https://x.com/dwavequantum", github: "https://github.com/dwavesystems" } }
+    ] }
 ];
-let filter = "全部";
-const filters = ["全部","加密","玩法","股票"];
-const box = document.getElementById("filters");
-filters.forEach(f => {
-  const b = document.createElement("button");
-  b.textContent = f;
-  b.className = f===filter ? "active" : "";
-  b.onclick = () => { filter = f; render(); };
-  box.appendChild(b);
-});
-function render(){
-  [...box.children].forEach((b,i)=>{ b.className = filters[i]===filter?"active":""; });
-  const tb = document.getElementById("tbody");
-  tb.innerHTML = "";
-  rows.filter(r => filter==="全部" || r[1]===filter).forEach(r => {
-    const tr = document.createElement("tr");
-    const name = r[6] ? `<a href="${r[6]}" target="_blank" rel="noopener">${r[0]}</a>` : r[0];
-    tr.innerHTML = `<td>${name}</td><td>${r[1]}</td><td><span class="tag">${r[2]}</span></td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td>`;
-    tb.appendChild(tr);
+
+const state = {
+  type: "全部",
+  nature: "全部",
+  crypto: {},
+  cryptoStatus: "loading",
+  cryptoAt: null,
+  stockMode: "snapshot",
+  stocks: structuredClone(STOCK_SNAPSHOT.quotes)
+};
+
+const TYPE_FILTERS = ["全部", "加密", "玩法", "股票"];
+const NATURE_FILTERS = ["全部", "纯叙事", "半真", "真技术", "机构动作", "路线图"];
+
+function el(tag, cls, text) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text != null) node.textContent = text;
+  return node;
+}
+function formatPrice(n) {
+  if (n == null || !Number.isFinite(n)) return "—";
+  const abs = Math.abs(n);
+  const digits = abs >= 1 ? 2 : abs >= 0.01 ? 4 : abs >= 0.0001 ? 6 : 8;
+  const min = abs >= 1000 ? 0 : digits;
+  return "$" + n.toLocaleString("en-US", { minimumFractionDigits: min, maximumFractionDigits: digits });
+}
+function formatCap(n) {
+  if (n == null || !Number.isFinite(n)) return "—";
+  const abs = Math.abs(n);
+  if (abs >= 1e12) return "$" + (n / 1e12).toFixed(2) + "T";
+  if (abs >= 1e9) return "$" + (n / 1e9).toFixed(2) + "B";
+  if (abs >= 1e6) return "$" + (n / 1e6).toFixed(2) + "M";
+  if (abs >= 1e3) return "$" + (n / 1e3).toFixed(1) + "K";
+  return "$" + n.toFixed(0);
+}
+function formatChange(n) {
+  if (n == null || !Number.isFinite(n)) return "—";
+  const sign = n > 0 ? "+" : "";
+  return sign + n.toFixed(2) + "%";
+}
+function changeClass(n) {
+  if (n == null || !Number.isFinite(n) || Math.abs(n) < 0.005) return "flat";
+  return n > 0 ? "up" : "down";
+}
+function hkTime(date) {
+  const parts = new Intl.DateTimeFormat("zh-CN", {
+    timeZone: "Asia/Hong_Kong",
+    month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  }).formatToParts(date);
+  const get = type => parts.find(p => p.type === type).value;
+  return get("month") + "月" + get("day") + "日 " + get("hour") + ":" + get("minute");
+}
+function makeLogo(url, mark, mini) {
+  const box = el("div", mini ? "mini-logo" : "logo");
+  box.setAttribute("aria-hidden", "true");
+  const fallback = () => {
+    box.replaceChildren(el("span", "", mark || "·"));
+  };
+  if (!url) { fallback(); return box; }
+  const img = document.createElement("img");
+  img.alt = "";
+  img.src = url;
+  img.addEventListener("error", fallback, { once: true });
+  box.append(img);
+  return box;
+}
+function makeLinks(links, name) {
+  const row = el("div", "links");
+  if (!links) return row;
+  for (const key of ["web", "x", "discord", "telegram", "github", "docs", "source"]) {
+    const href = links[key];
+    if (!href) continue;
+    const a = document.createElement("a");
+    a.className = "icon-btn";
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.setAttribute("aria-label", name + " · " + LINK_LABEL[key]);
+    a.title = LINK_LABEL[key];
+    a.innerHTML = ICONS[key];
+    row.append(a);
+  }
+  return row;
+}
+function quoteBits(symbol) {
+  const row = state.stocks[symbol];
+  if (!row) return null;
+  return row;
+}
+function renderQuote(project) {
+  if (project.legs) {
+    const wrap = el("div", "legs");
+    for (const leg of project.legs) {
+      const row = el("div", "leg");
+      row.append(makeLogo(leg.logo, leg.mark, true));
+      const name = el("div");
+      name.append(el("div", "leg-name", leg.name));
+      name.append(makeLinks(leg.links, leg.name));
+      const px = quoteBits(leg.symbol);
+      const price = el("div", "leg-price");
+      price.append(el("b", "", px ? formatPrice(px.price) : "—"));
+      const ch = el("span", changeClass(px && px.changePct), px ? formatChange(px.changePct) + " · " + formatCap(px.marketCap) : "无可靠行情");
+      price.append(ch);
+      row.append(name, price);
+      wrap.append(row);
+    }
+    const note = el("p", "quote-note", state.stockMode === "live"
+      ? "价格已尝试直连更新 · 市值仍为 " + STOCK_SNAPSHOT.label + " 快照"
+      : "快照 · " + STOCK_SNAPSHOT.label + " · 浏览器无法直连美股行情源");
+    wrap.append(note);
+    return wrap;
+  }
+  if (!project.quote) {
+    const box = el("div", "na-box");
+    box.append(el("strong", "", "无可靠行情"));
+    box.append(el("small", "", "无公开可核验的代币或股票市场，不填数字"));
+    return box;
+  }
+  const q = project.quote;
+  const box = el("div", "quote");
+  let price = null, change = null, cap = null, pending = false, failed = false;
+  if (q.kind === "stock") {
+    const row = quoteBits(q.symbol);
+    if (row) { price = row.price; change = row.changePct; cap = row.marketCap; }
+  } else if (state.cryptoStatus === "loading") {
+    pending = true;
+  } else if (state.cryptoStatus === "error" || !state.crypto[q.cg]) {
+    failed = true;
+  } else {
+    const row = state.crypto[q.cg];
+    price = row.price; change = row.changePct; cap = row.marketCap;
+  }
+  const priceCell = el("div");
+  const changeCell = el("div");
+  const capCell = el("div", "cap");
+  if (pending) {
+    priceCell.append(el("b", "", "读取中…"), el("span", "", q.proxy ? "关联 · " + q.symbol : q.symbol));
+    changeCell.append(el("b", "flat", "—"), el("span", "", "24h"));
+    capCell.append(el("b", "", "—"), el("span", "", "市值"));
+  } else if (failed || price == null) {
+    priceCell.append(el("b", "", "行情暂不可用"), el("span", "", "未填推测价格"));
+    changeCell.append(el("b", "flat", "—"), el("span", "", q.kind === "stock" ? "当日" : "24h"));
+    capCell.append(el("b", "", "—"), el("span", "", "市值"));
+  } else {
+    const label = (q.proxy ? "关联 · " : "") + q.symbol + (q.kind === "stock" && state.stockMode !== "live" ? " · 快照" : "");
+    priceCell.append(el("b", "", formatPrice(price)), el("span", "", label));
+    changeCell.append(el("b", changeClass(change), formatChange(change)), el("span", "", q.kind === "stock" ? "当日" : "24h"));
+    capCell.append(el("b", "", formatCap(cap)), el("span", "", "市值"));
+  }
+  box.append(priceCell, changeCell, capCell);
+  return box;
+}
+function visibleProjects() {
+  return PROJECTS.filter(p => (state.type === "全部" || p.type === state.type) && (state.nature === "全部" || p.nature === state.nature));
+}
+function renderCards() {
+  const grid = document.getElementById("grid");
+  const list = visibleProjects();
+  document.getElementById("count").textContent = "显示 " + list.length + " / " + PROJECTS.length;
+  grid.replaceChildren();
+  if (!list.length) {
+    grid.append(el("p", "empty", "没有符合筛选的项目。"));
+    return;
+  }
+  for (const project of list) {
+    const card = el("article", "card");
+    const top = el("div", "card-top");
+    if (project.legs) {
+      const stack = el("div", "card-top");
+      stack.style.gap = "4px";
+      for (const leg of project.legs) stack.append(makeLogo(leg.logo, leg.mark, true));
+      top.append(stack);
+    } else {
+      top.append(makeLogo(project.logo, project.mark, false));
+    }
+    const titles = el("div");
+    titles.append(el("h3", "", project.name));
+    titles.append(el("p", "meta", project.market + " · " + project.date));
+    top.append(titles);
+    const badges = el("div", "badges");
+    badges.append(el("span", "tag type", project.type));
+    badges.append(el("span", "tag n-" + project.nature, project.nature));
+    card.append(top, badges, el("p", "blurb", project.blurb), renderQuote(project));
+    if (!project.legs) card.append(makeLinks(project.links, project.name));
+    grid.append(card);
+  }
+}
+function renderStatus() {
+  const node = document.getElementById("market-status");
+  const stock = "美股 " + STOCK_SNAPSHOT.label + (state.stockMode === "live" ? "（价格已直连更新）" : " 快照");
+  if (state.cryptoStatus === "loading") node.textContent = "加密行情读取中… · " + stock;
+  else if (state.cryptoStatus === "live") node.textContent = "加密行情 " + hkTime(state.cryptoAt) + " 香港时间 · CoinGecko · " + stock;
+  else node.textContent = "加密行情暂不可用，未显示推测价格 · " + stock;
+}
+function syncChips() {
+  document.querySelectorAll("#type-filters button").forEach(b => {
+    const on = b.dataset.value === state.type;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-pressed", String(on));
+  });
+  document.querySelectorAll("#nature-filters button").forEach(b => {
+    const on = b.dataset.value === state.nature;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-pressed", String(on));
   });
 }
-render();
+function buildFilters() {
+  const typeBox = document.getElementById("type-filters");
+  const natureBox = document.getElementById("nature-filters");
+  typeBox.append(el("span", "filter-label", "类型"));
+  natureBox.append(el("span", "filter-label", "性质"));
+  for (const value of TYPE_FILTERS) {
+    const count = value === "全部" ? PROJECTS.length : PROJECTS.filter(p => p.type === value).length;
+    const b = el("button", "chip", value + " " + count);
+    b.type = "button";
+    b.dataset.value = value;
+    b.addEventListener("click", () => {
+      state.type = state.type === value && value !== "全部" ? "全部" : value;
+      syncChips();
+      renderCards();
+    });
+    typeBox.append(b);
+  }
+  for (const value of NATURE_FILTERS) {
+    const count = value === "全部" ? PROJECTS.length : PROJECTS.filter(p => p.nature === value).length;
+    const b = el("button", "chip", value + " " + count);
+    b.type = "button";
+    b.dataset.value = value;
+    b.addEventListener("click", () => {
+      state.nature = state.nature === value && value !== "全部" ? "全部" : value;
+      syncChips();
+      renderCards();
+    });
+    natureBox.append(b);
+  }
+  syncChips();
+}
+function cacheKey() { return "aqb-cg-v1"; }
+function readCache() {
+  try {
+    const raw = sessionStorage.getItem(cacheKey());
+    if (!raw) return null;
+    const data = JSON.parse(raw);
+    if (!data || Date.now() - data.at > 3 * 60 * 1000) return null;
+    return data;
+  } catch (e) { return null; }
+}
+function writeCache(map) {
+  try {
+    sessionStorage.setItem(cacheKey(), JSON.stringify({ at: Date.now(), map }));
+  } catch (e) { /* private mode */ }
+}
+async function loadCrypto(force) {
+  const cached = force ? null : readCache();
+  if (cached) {
+    state.crypto = cached.map;
+    state.cryptoStatus = "live";
+    state.cryptoAt = new Date(cached.at);
+    renderStatus();
+    renderCards();
+    return;
+  }
+  const ids = [...new Set(PROJECTS.map(p => p.quote && p.quote.kind === "crypto" ? p.quote.cg : null).filter(Boolean))];
+  const url = "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=" + ids.join(",") + "&sparkline=false&price_change_percentage=24h";
+  state.cryptoStatus = "loading";
+  renderStatus();
+  let lastError = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(url, { cache: "no-store" });
+      if (res.status === 429 && attempt === 0) {
+        await new Promise(r => setTimeout(r, 4000));
+        continue;
+      }
+      if (!res.ok) throw new Error("CoinGecko " + res.status);
+      const rows = await res.json();
+      const map = {};
+      for (const row of rows) {
+        map[row.id] = {
+          price: row.current_price,
+          changePct: row.price_change_percentage_24h,
+          marketCap: row.market_cap
+        };
+      }
+      state.crypto = map;
+      state.cryptoStatus = "live";
+      state.cryptoAt = new Date();
+      writeCache(map);
+      renderStatus();
+      renderCards();
+      return;
+    } catch (err) {
+      lastError = err;
+      if (attempt === 0) await new Promise(r => setTimeout(r, 1500));
+    }
+  }
+  console.warn(lastError);
+  state.cryptoStatus = "error";
+  renderStatus();
+  renderCards();
+}
+async function tryLiveStocks() {
+  const symbols = Object.keys(STOCK_SNAPSHOT.quotes);
+  try {
+    const rows = await Promise.all(symbols.map(async symbol => {
+      const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + symbol + "?interval=1d&range=5d", { cache: "no-store" });
+      if (!res.ok) throw new Error(String(res.status));
+      const data = await res.json();
+      const meta = data.chart.result[0].meta;
+      return [symbol, meta];
+    }));
+    for (const [symbol, meta] of rows) {
+      const prev = state.stocks[symbol] || {};
+      state.stocks[symbol] = {
+        price: meta.regularMarketPrice,
+        changePct: meta.regularMarketChangePercent,
+        marketCap: prev.marketCap
+      };
+    }
+    state.stockMode = "live";
+    renderStatus();
+    renderCards();
+  } catch (e) {
+    state.stockMode = "snapshot";
+  }
+}
+document.getElementById("refresh").addEventListener("click", () => loadCrypto(true));
+buildFilters();
+renderCards();
+renderStatus();
+loadCrypto(false);
+tryLiveStocks();
 </script>
 </body>
 </html>
