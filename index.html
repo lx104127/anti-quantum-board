@@ -441,10 +441,11 @@
     color: var(--muted);
     font-size: 11.5px;
   }
-  .tag.s-upcoming { background: color-mix(in srgb, #c48a1a 18%, var(--bg-raise)); color: #8a5a10; }
-  .tag.s-ongoing { background: color-mix(in srgb, #0d7a45 16%, var(--bg-raise)); color: #0d7a45; }
-  .tag.s-ended { color: var(--muted); }
-  .tag.s-unsure { background: color-mix(in srgb, #2f6fad 16%, var(--bg-raise)); color: #1d4f86; }
+  .tag.s-upcoming, .tag.c-insc { background: color-mix(in srgb, #c48a1a 18%, var(--bg-raise)); color: #8a5a10; }
+  .tag.s-ongoing, .tag.c-fair { background: color-mix(in srgb, #0d7a45 16%, var(--bg-raise)); color: #0d7a45; }
+  .tag.s-ended, .tag.c-sale { color: var(--muted); }
+  .tag.s-unsure, .tag.c-nft { background: color-mix(in srgb, #2f6fad 16%, var(--bg-raise)); color: #1d4f86; }
+  .tag.c-chain { background: color-mix(in srgb, var(--accent) 16%, var(--bg-raise)); color: var(--accent); }
   a.chip-link {
     display: inline-flex;
     align-items: center;
@@ -458,11 +459,12 @@
   }
   a.chip-link:hover { border-color: var(--accent); }
   .more-link { margin: 12px 0 0; font-size: 14px; font-weight: 700; }
-  [data-launch-filters] { margin-bottom: 12px; }
+  [data-launch-filters], [data-launch-kinds] { margin-bottom: 12px; }
   @media (prefers-color-scheme: dark) {
-    .tag.s-upcoming { color: #f0c36a; }
-    .tag.s-ongoing { color: #7ddeaf; }
-    .tag.s-unsure { color: #9ec4ef; }
+    .tag.s-upcoming, .tag.c-insc { color: #f0c36a; }
+    .tag.s-ongoing, .tag.c-fair { color: #7ddeaf; }
+    .tag.s-unsure, .tag.c-nft { color: #9ec4ef; }
+    .tag.c-chain { color: var(--accent); }
   }
   footer.colophon {
     margin-top: 22px;
@@ -552,10 +554,11 @@
 
   <section class="section" id="launches" data-launch-mode="live" aria-labelledby="launches-title">
     <h2 id="launches-title">小项目打新</h2>
-    <p class="section-lead">即将开始和进行中的小额 IDO / IEO / launchpad。大额轮次不收。结束之后从这里拿掉，改到<a href="./launches-history.html">打新历史</a>，避免查不到。</p>
-    <div class="note" data-launch-disclaimer>公开日历摘录，非投资建议。写出来的是发售价和来源标注的募集目标或上限，不是二级市场现价，也不证明已经募满。标成待核的链或状态，页面没有改成更确定的说法。打新可以归零；假网站和假合约很多，不要填写私钥或助记词。</div>
+    <p class="section-lead">即将开始和进行中的小额 IDO / IEO，以及打着抗量子叙事的铭文、NFT、公平发射和概念链。大额轮次不收。结束之后从这里拿掉，改到<a href="./launches-history.html">打新历史</a>，避免查不到。</p>
+    <div class="note" data-launch-disclaimer>公开页面摘录，非投资建议。IDO / IEO 写的是发售价和日历上的募集目标或上限，不是二级现价，也不证明已经募满。铭文、NFT、公平发射和概念链没有统一售价的，标成未标明，或只引用项目页原文，不换算成美元现价。标成待核的字段没有改成更确定的说法。这些玩法可以归零；假网站和假合约很多，自称抗量子也不等于审计过。不要填写私钥或助记词。</div>
     <p class="xscan-meta" data-launch-meta>读取打新日历…</p>
     <div class="filter-row" data-launch-filters role="toolbar" aria-label="按状态筛选"></div>
+    <div class="filter-row" data-launch-kinds role="toolbar" aria-label="按类型筛选"></div>
     <div class="grid" data-launch-grid></div>
     <p class="more-link"><a href="./launches-history.html">已结束的打新，留在历史页</a></p>
   </section>
@@ -580,10 +583,10 @@
       <li>真技术与机构动作优先于纯叙事；涨幅不等于落地。</li>
       <li>勿填私钥/助记词；警惕假审计与同名站。</li>
       <li>股票栏是相关概念，不等于币圈主网已抗量子。</li>
-      <li>打新栏是日历摘录。发售价不是现价；结束的条目在历史页。</li>
+      <li>打新栏混有代币销售、铭文、NFT 和公平发射。发售价不是现价；结束的条目在历史页。</li>
     </ul>
   </section>
-  <footer class="colophon">X 扫描读取本站 data/x-scan.json，由 Lumo 每小时重写；规则过滤后的可疑链接不展示。小项目打新读取 data/launches.json，只摘公开日历，发售价不是现价。加密行情来自 CoinGecko 公开接口。美股价格与当日涨跌来自 Yahoo Finance chart，市值来自 Nasdaq quote summary，抓取时点为 2026-12-07 美股收盘；浏览器通常无法跨域直连这两处，因此页面默认显示该快照。个人追踪笔记，非投资建议。</footer>
+  <footer class="colophon">X 扫描读取本站 data/x-scan.json，由 Lumo 每小时重写；规则过滤后的可疑链接不展示。小项目打新读取 data/launches.json，含 IDO / IEO 和抗量子叙事的铭文、NFT、公平发射，发售价不是现价。加密行情来自 CoinGecko 公开接口。美股价格与当日涨跌来自 Yahoo Finance chart，市值来自 Nasdaq quote summary，抓取时点为 2026-12-07 美股收盘；浏览器通常无法跨域直连这两处，因此页面默认显示该快照。个人追踪笔记，非投资建议。</footer>
 </main>
 <noscript><p style="max-width:1120px;margin:0 auto;padding:0 18px 32px;">需要启用 JavaScript 才能加载 X 扫描、打新卡片、项目卡片与行情。上方公开节点、打新免责声明和页面链接不依赖脚本。</p></noscript>
 <script src="./js/launches.js"></script>

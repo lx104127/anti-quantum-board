@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta name="description" content="小项目打新历史归档。已结束的 IDO / IEO 留在这里，发售价不是现价，非投资建议。"/>
+<meta name="description" content="小项目打新历史归档。已结束的 IDO / IEO、铭文、NFT 和公平发射留在这里，发售价不是现价，非投资建议。"/>
 <meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)"/>
 <meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)"/>
 <title>打新历史 · 抗量子概念看板</title>
@@ -152,8 +152,31 @@
     font-weight: 700;
     background: var(--quote);
   }
-  .tag.s-ended { color: var(--muted); }
-  .tag.s-unsure { background: color-mix(in srgb, #2f6fad 16%, var(--bg-raise)); color: #1d4f86; }
+  .tag.s-ended, .tag.c-sale { color: var(--muted); }
+  .tag.s-unsure, .tag.c-nft { background: color-mix(in srgb, #2f6fad 16%, var(--bg-raise)); color: #1d4f86; }
+  .tag.c-insc { background: color-mix(in srgb, #c48a1a 18%, var(--bg-raise)); color: #8a5a10; }
+  .tag.c-fair { background: color-mix(in srgb, #0d7a45 16%, var(--bg-raise)); color: #0d7a45; }
+  .tag.c-chain { background: color-mix(in srgb, var(--accent) 16%, var(--bg-raise)); color: var(--accent); }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  button.chip {
+    border: 1px solid var(--line);
+    background: var(--bg-raise);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font: inherit;
+    font-size: 13.5px;
+    cursor: pointer;
+  }
+  button.chip.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  button.chip:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
   .blurb { color: var(--ink); font-size: 14.5px; }
   .quote-note { margin: 0; color: var(--muted); font-size: 12.5px; }
   .xscan-meta { margin: 10px 0 12px; color: var(--muted); font-size: 13px; }
@@ -198,7 +221,10 @@
   .empty { padding: 28px 8px; color: var(--muted); text-align: center; }
   footer.colophon { margin-top: 22px; color: var(--muted); font-size: 12.5px; }
   @media (prefers-color-scheme: dark) {
-    .tag.s-unsure { color: #9ec4ef; }
+    .tag.s-unsure, .tag.c-nft { color: #9ec4ef; }
+    .tag.c-insc { color: #f0c36a; }
+    .tag.c-fair { color: #7ddeaf; }
+    .tag.c-chain { color: var(--accent); }
   }
   @media (max-width: 720px) {
     main { padding: 20px 14px 56px; }
@@ -211,7 +237,7 @@
   <header>
     <p class="eyebrow">个人追踪笔记，非投资建议</p>
     <h1>打新历史</h1>
-    <p class="lede">已经结束的小项目打新。窗口过了就从看板拿下来，留在这里还能对上名称、档期和来源。数字仍是当时日历上的发售价和募集标注，不是现价。</p>
+    <p class="lede">已经结束的小项目打新，包括代币销售、铭文、NFT 和公平发射。窗口过了就从看板拿下来，留在这里还能对上名称、类型和来源。数字仍是当时页面上的标注，不是现价。</p>
     <nav class="site-nav" aria-label="页面">
       <a href="./index.html">看板</a>
       <a href="./index.html#launches">打新</a>
@@ -221,14 +247,15 @@
 
   <section class="section" id="launches" data-launch-mode="history" aria-labelledby="launches-title">
     <h2 id="launches-title">已结束</h2>
-    <p class="section-lead">从公开日历归档。大额轮次不收。链或档期对不上的，卡片上会写待核。</p>
-    <div class="note" data-launch-disclaimer>公开日历摘录，非投资建议。写出来的是发售价和来源标注的募集目标或上限，不是二级市场现价，也不证明已经募满。标成待核的链或状态，页面没有改成更确定的说法。打新可以归零；假网站和假合约很多，不要填写私钥或助记词。</div>
+    <p class="section-lead">从公开页面归档。大额轮次不收。链、档期或售罄时间对不上的，卡片上会写待核。</p>
+    <div class="note" data-launch-disclaimer>公开页面摘录，非投资建议。IDO / IEO 写的是发售价和日历上的募集目标或上限，不是二级现价，也不证明已经募满。铭文、NFT、公平发射和概念链没有统一售价的，标成未标明，或只引用项目页原文，不换算成美元现价。标成待核的字段没有改成更确定的说法。这些玩法可以归零；假网站和假合约很多，自称抗量子也不等于审计过。不要填写私钥或助记词。</div>
     <p class="xscan-meta" data-launch-meta>读取打新日历…</p>
+    <div class="filter-row" data-launch-kinds role="toolbar" aria-label="按类型筛选"></div>
     <div class="grid" data-launch-grid></div>
     <p class="more-link"><a href="./index.html#launches">回看板上看进行中的打新</a></p>
   </section>
 
-  <footer class="colophon">条目来自 data/launches.json 里 status 为 ended 的记录。发售价不是现价。个人追踪笔记，非投资建议。</footer>
+  <footer class="colophon">条目来自 data/launches.json 里 status 为 ended 的记录，类型和看板用同一套。发售价不是现价。个人追踪笔记，非投资建议。</footer>
 </main>
 <noscript><p style="max-width:1120px;margin:0 auto;padding:0 18px 32px;">需要启用 JavaScript 才能列出历史卡片。上方说明和回到看板的链接不依赖脚本。</p></noscript>
 <script src="./js/launches.js"></script>

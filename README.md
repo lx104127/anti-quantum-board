@@ -14,6 +14,6 @@ Lumo 可能会每日更新项目笔记，并每小时重写 `data/x-scan.json`�
 
 ## 小项目打新
 
-首页「小项目打新」只放即将开始和进行中的小额 IDO / IEO / launchpad。已经结束的留在 `launches-history.html`，从看板拿掉之后还能翻到。两边都读 `data/launches.json`（`status` 为 `upcoming`、`ongoing` 或 `ended`）。
+首页「小项目打新」放即将开始和进行中的小额 IDO / IEO，以及打着抗量子叙事的铭文、NFT、公平发射和概念链。已经结束的留在 `launches-history.html`。两边都读 `data/launches.json`（`status` 为 `upcoming`、`ongoing` 或 `ended`，`category` 区分类型），看板和历史页都能按类型筛选。
 
-发售价和募集额是公开日历上的标注，不是二级市场现价，也不表示已经募满。链或档期对不上的字段标成待核，不补猜测数字。这一栏不是投资建议。
+IDO / IEO 的发售价和募集额是公开日历上的标注，不是二级市场现价。铭文和 mint 没有统一售价的就写未标明，或只引用项目页原文，不换算成美元。对不上的字段标成待核。自称抗量子也不等于审计过。这一栏不是投资建议。
