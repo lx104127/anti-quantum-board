@@ -393,6 +393,77 @@
   }
   .read { margin: 8px 0 0; padding-left: 1.15em; color: var(--muted); }
   .read li + li { margin-top: 6px; }
+  .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .site-nav a {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    background: var(--bg-raise);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+  .site-nav a[aria-current="page"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .site-nav a:hover { border-color: var(--accent); }
+  .launch-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .fact {
+    min-width: 0;
+    border-radius: 12px;
+    background: var(--quote);
+    padding: 8px 10px;
+  }
+  .fact b, .fact time {
+    display: block;
+    font-size: 14px;
+    font-weight: 750;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+    overflow-wrap: anywhere;
+  }
+  .fact span {
+    display: block;
+    color: var(--muted);
+    font-size: 11.5px;
+  }
+  .tag.s-upcoming { background: color-mix(in srgb, #c48a1a 18%, var(--bg-raise)); color: #8a5a10; }
+  .tag.s-ongoing { background: color-mix(in srgb, #0d7a45 16%, var(--bg-raise)); color: #0d7a45; }
+  .tag.s-ended { color: var(--muted); }
+  .tag.s-unsure { background: color-mix(in srgb, #2f6fad 16%, var(--bg-raise)); color: #1d4f86; }
+  a.chip-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 4px 10px;
+    color: var(--accent);
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  a.chip-link:hover { border-color: var(--accent); }
+  .more-link { margin: 12px 0 0; font-size: 14px; font-weight: 700; }
+  [data-launch-filters] { margin-bottom: 12px; }
+  @media (prefers-color-scheme: dark) {
+    .tag.s-upcoming { color: #f0c36a; }
+    .tag.s-ongoing { color: #7ddeaf; }
+    .tag.s-unsure { color: #9ec4ef; }
+  }
   footer.colophon {
     margin-top: 22px;
     color: var(--muted);
@@ -421,6 +492,11 @@
     <p class="eyebrow">个人追踪笔记，非投资建议</p>
     <h1>抗量子概念看板</h1>
     <p class="lede">笔记日期 2026-12-08（香港时间）。公开节点、项目近况、标志与社交入口放在一起；有公开市场的标的显示价格，没有的不填数字。</p>
+    <nav class="site-nav" aria-label="页面">
+      <a href="./index.html" aria-current="page">看板</a>
+      <a href="./index.html#launches">打新</a>
+      <a href="./launches-history.html">打新历史</a>
+    </nav>
     <div class="note">标签说明：纯叙事＝蹭热度；半真＝可选签名/实验；真技术＝默认或开发网级；机构动作＝交易所/大厂；路线图＝公开时间表。NSA 等声明写明「不构成即时且广泛的威胁」。</div>
   </header>
 
@@ -474,6 +550,16 @@
     </details>
   </section>
 
+  <section class="section" id="launches" data-launch-mode="live" aria-labelledby="launches-title">
+    <h2 id="launches-title">小项目打新</h2>
+    <p class="section-lead">即将开始和进行中的小额 IDO / IEO / launchpad。大额轮次不收。结束之后从这里拿掉，改到<a href="./launches-history.html">打新历史</a>，避免查不到。</p>
+    <div class="note" data-launch-disclaimer>公开日历摘录，非投资建议。写出来的是发售价和来源标注的募集目标或上限，不是二级市场现价，也不证明已经募满。标成待核的链或状态，页面没有改成更确定的说法。打新可以归零；假网站和假合约很多，不要填写私钥或助记词。</div>
+    <p class="xscan-meta" data-launch-meta>读取打新日历…</p>
+    <div class="filter-row" data-launch-filters role="toolbar" aria-label="按状态筛选"></div>
+    <div class="grid" data-launch-grid></div>
+    <p class="more-link"><a href="./launches-history.html">已结束的打新，留在历史页</a></p>
+  </section>
+
   <section class="section" aria-labelledby="board-title">
     <h2 id="board-title">项目与标的</h2>
     <div class="sticky">
@@ -494,11 +580,13 @@
       <li>真技术与机构动作优先于纯叙事；涨幅不等于落地。</li>
       <li>勿填私钥/助记词；警惕假审计与同名站。</li>
       <li>股票栏是相关概念，不等于币圈主网已抗量子。</li>
+      <li>打新栏是日历摘录。发售价不是现价；结束的条目在历史页。</li>
     </ul>
   </section>
-  <footer class="colophon">X 扫描读取本站 data/x-scan.json，由 Lumo 每小时重写；规则过滤后的可疑链接不展示。加密行情来自 CoinGecko 公开接口。美股价格与当日涨跌来自 Yahoo Finance chart，市值来自 Nasdaq quote summary，抓取时点为 2026-12-07 美股收盘；浏览器通常无法跨域直连这两处，因此页面默认显示该快照。个人追踪笔记，非投资建议。</footer>
+  <footer class="colophon">X 扫描读取本站 data/x-scan.json，由 Lumo 每小时重写；规则过滤后的可疑链接不展示。小项目打新读取 data/launches.json，只摘公开日历，发售价不是现价。加密行情来自 CoinGecko 公开接口。美股价格与当日涨跌来自 Yahoo Finance chart，市值来自 Nasdaq quote summary，抓取时点为 2026-12-07 美股收盘；浏览器通常无法跨域直连这两处，因此页面默认显示该快照。个人追踪笔记，非投资建议。</footer>
 </main>
-<noscript><p style="max-width:1120px;margin:0 auto;padding:0 18px 32px;">需要启用 JavaScript 才能加载 X 扫描、项目卡片与行情。上方公开节点与免责声明不依赖脚本。</p></noscript>
+<noscript><p style="max-width:1120px;margin:0 auto;padding:0 18px 32px;">需要启用 JavaScript 才能加载 X 扫描、打新卡片、项目卡片与行情。上方公开节点、打新免责声明和页面链接不依赖脚本。</p></noscript>
+<script src="./js/launches.js"></script>
 <script>
 const ICONS = {
   web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 6 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-6-3.8-9s1.3-6.2 3.8-9z"/></svg>',
