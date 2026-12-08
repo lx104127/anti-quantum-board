@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta name="description" content="抗量子概念个人追踪看板，非投资建议。公开节点、项目标志、社交入口与可核验行情。"/>
+<meta name="description" content="抗量子概念个人追踪看板，非投资建议。公开节点、项目标志、社交入口、可核验行情，以及每小时 X 扫描。"/>
 <meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)"/>
 <meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)"/>
 <title>抗量子概念看板</title>
@@ -292,6 +292,105 @@
     color: var(--muted);
     text-align: center;
   }
+  .section-lead { margin: -2px 0 10px; max-width: 70ch; color: var(--muted); font-size: 14.5px; }
+  .xscan-meta { margin: 0 0 4px; color: var(--muted); font-size: 13px; }
+  .xscan-query { margin: 0 0 10px; color: var(--muted); font-size: 12.5px; }
+  .xscan-note { margin-top: 0; margin-bottom: 12px; }
+  .xscan-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .xscan-card {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 10px;
+    align-items: start;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--bg-raise);
+    box-shadow: var(--shadow);
+  }
+  .xscan-card.risky { border-color: color-mix(in srgb, var(--down) 55%, var(--line)); }
+  .xscan-body { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+  .avatar {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--line);
+  }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .avatar span { font-size: 11px; font-weight: 750; color: #14332f; }
+  .xscan-who { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; min-width: 0; }
+  .xscan-who strong { font-size: 14.5px; }
+  .xscan-who a { font-size: 13px; text-decoration: none; }
+  .xscan-who a:hover { text-decoration: underline; }
+  .xscan-who time { color: var(--muted); font-size: 12px; }
+  .tag.k-real { background: color-mix(in srgb, #0d7a45 16%, var(--bg-raise)); color: #0d7a45; }
+  .tag.k-meme { background: color-mix(in srgb, #c48a1a 18%, var(--bg-raise)); color: #8a5a10; }
+  .tag.k-narr { background: color-mix(in srgb, #2f6fad 16%, var(--bg-raise)); color: #1d4f86; }
+  .tag.risk { background: color-mix(in srgb, var(--down) 14%, var(--bg-raise)); color: var(--down); }
+  .xscan-text {
+    margin: 0;
+    font-size: 14.5px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+  .xscan-text.clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+  }
+  .textbtn {
+    align-self: flex-start;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: var(--accent);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .risk-line { margin: 0; color: var(--down); font-size: 12.5px; font-weight: 700; }
+  .xscan-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 12.5px;
+  }
+  .xscan-foot a { font-weight: 700; text-decoration: none; }
+  .xscan-filtered {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--bg-raise);
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  .xscan-filtered summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+  .xscan-filtered p { margin: 8px 0 0; }
+  @media (min-width: 860px) {
+    .xscan-list { grid-template-columns: 1fr 1fr; }
+  }
+  @media (prefers-color-scheme: dark) {
+    .tag.k-real { color: #7ddeaf; }
+    .tag.k-meme { color: #f0c36a; }
+    .tag.k-narr { color: #9ec4ef; }
+  }
   .read { margin: 8px 0 0; padding-left: 1.15em; color: var(--muted); }
   .read li + li { margin-top: 6px; }
   footer.colophon {
@@ -362,6 +461,19 @@
     </div>
   </section>
 
+  <section class="section" id="x-scan" aria-labelledby="xscan-title">
+    <h2 id="xscan-title">X 扫描</h2>
+    <p class="section-lead">每小时自动扫描抗量子叙事（含真技术讨论与蹭热 meme）；规则过滤可疑诈骗后展示。非投资建议。</p>
+    <p class="xscan-meta" id="xscan-meta">读取扫描结果…</p>
+    <p class="xscan-query" id="xscan-query" hidden></p>
+    <div class="note xscan-note" id="xscan-disclaimer" hidden></div>
+    <div class="xscan-list" id="xscan-list"></div>
+    <details class="xscan-filtered" id="xscan-filtered">
+      <summary id="xscan-filtered-summary">规则过滤</summary>
+      <p id="xscan-filtered-body">可疑内容只计数量，不展示链接。</p>
+    </details>
+  </section>
+
   <section class="section" aria-labelledby="board-title">
     <h2 id="board-title">项目与标的</h2>
     <div class="sticky">
@@ -384,9 +496,9 @@
       <li>股票栏是相关概念，不等于币圈主网已抗量子。</li>
     </ul>
   </section>
-  <footer class="colophon">加密行情来自 CoinGecko 公开接口。美股价格与当日涨跌来自 Yahoo Finance chart，市值来自 Nasdaq quote summary，抓取时点为 2026-12-07 美股收盘；浏览器通常无法跨域直连这两处，因此页面默认显示该快照。个人追踪笔记，非投资建议。</footer>
+  <footer class="colophon">X 扫描读取本站 data/x-scan.json，由 Lumo 每小时重写；规则过滤后的可疑链接不展示。加密行情来自 CoinGecko 公开接口。美股价格与当日涨跌来自 Yahoo Finance chart，市值来自 Nasdaq quote summary，抓取时点为 2026-12-07 美股收盘；浏览器通常无法跨域直连这两处，因此页面默认显示该快照。个人追踪笔记，非投资建议。</footer>
 </main>
-<noscript><p style="max-width:1120px;margin:0 auto;padding:0 18px 32px;">需要启用 JavaScript 才能加载项目卡片与行情。上方公开节点与免责声明不依赖脚本。</p></noscript>
+<noscript><p style="max-width:1120px;margin:0 auto;padding:0 18px 32px;">需要启用 JavaScript 才能加载 X 扫描、项目卡片与行情。上方公开节点与免责声明不依赖脚本。</p></noscript>
 <script>
 const ICONS = {
   web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 6 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-6-3.8-9s1.3-6.2 3.8-9z"/></svg>',
@@ -854,12 +966,145 @@ async function tryLiveStocks() {
     state.stockMode = "snapshot";
   }
 }
+const KIND_CLASS = { "真讨论": "k-real", "蹭热meme": "k-meme", "叙事/讨论": "k-narr" };
+
+function decodeEntities(value) {
+  return String(value || "")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'");
+}
+function metricNum(metrics, key) {
+  if (!metrics || metrics[key] == null || metrics[key] === "") return null;
+  const n = Number(metrics[key]);
+  return Number.isFinite(n) ? n : null;
+}
+function makeAvatar(url, mark) {
+  const box = el("div", "avatar");
+  box.setAttribute("aria-hidden", "true");
+  const fallback = () => box.replaceChildren(el("span", "", (mark || "·").slice(0, 2)));
+  if (!url) { fallback(); return box; }
+  const img = document.createElement("img");
+  img.alt = "";
+  img.src = url;
+  img.addEventListener("error", fallback, { once: true });
+  box.append(img);
+  return box;
+}
+function renderXItem(item) {
+  const tags = Array.isArray(item.tags) ? item.tags.filter(Boolean) : [];
+  const risky = tags.some(tag => tag === "含合约地址" || tag === "未审计合约");
+  const card = el("article", "xscan-card" + (risky ? " risky" : ""));
+  const who = el("div", "xscan-who");
+  const name = item.author_name || item.author || "未知";
+  who.append(el("strong", "", name));
+  if (item.author) {
+    const handle = document.createElement("a");
+    handle.href = "https://x.com/" + encodeURIComponent(item.author);
+    handle.target = "_blank";
+    handle.rel = "noopener noreferrer";
+    handle.textContent = "@" + item.author;
+    who.append(handle);
+  }
+  if (item.created_at) {
+    const when = new Date(item.created_at);
+    if (!Number.isNaN(when.getTime())) {
+      const time = document.createElement("time");
+      time.dateTime = item.created_at;
+      time.textContent = hkTime(when);
+      who.append(time);
+    }
+  }
+  const badges = el("div", "badges");
+  if (item.kind) badges.append(el("span", "tag " + (KIND_CLASS[item.kind] || "type"), item.kind));
+  for (const tag of tags) {
+    if (tag === item.kind) continue;
+    const riskTag = tag === "含合约地址" || tag === "未审计合约";
+    badges.append(el("span", "tag" + (riskTag ? " risk" : " type"), tag));
+  }
+  const text = decodeEntities(item.text).slice(0, 400);
+  const bodyText = el("p", "xscan-text" + (text.length > 140 ? " clamp" : ""), text);
+  const body = el("div", "xscan-body");
+  body.append(who, badges, bodyText);
+  if (text.length > 140) {
+    const toggle = el("button", "textbtn", "展开");
+    toggle.type = "button";
+    toggle.addEventListener("click", () => {
+      const open = bodyText.classList.toggle("clamp");
+      toggle.textContent = open ? "展开" : "收起";
+    });
+    body.append(toggle);
+  }
+  if (risky) body.append(el("p", "risk-line", "未审计合约，有风险"));
+  const likes = metricNum(item.metrics, "like_count");
+  const views = metricNum(item.metrics, "impression_count");
+  const bits = [];
+  if (likes != null) bits.push("赞 " + likes.toLocaleString("zh-CN"));
+  if (views != null) bits.push("浏览 " + views.toLocaleString("zh-CN"));
+  const foot = el("div", "xscan-foot");
+  foot.append(el("span", "", bits.join(" · ")));
+  if (item.url) {
+    const post = document.createElement("a");
+    post.href = item.url;
+    post.target = "_blank";
+    post.rel = "noopener noreferrer";
+    post.textContent = "原帖";
+    foot.append(post);
+  }
+  body.append(foot);
+  card.append(makeAvatar(item.avatar, item.author || name), body);
+  return card;
+}
+function renderXScan(data) {
+  const items = Array.isArray(data.items) ? data.items : [];
+  const droppedList = Array.isArray(data.filtered_out) ? data.filtered_out : [];
+  const stats = data.stats || {};
+  const fromStats = Number(stats.dropped);
+  const dropped = Math.max(droppedList.length, Number.isFinite(fromStats) ? fromStats : 0);
+  const scanned = Number.isFinite(Number(stats.scanned)) ? Number(stats.scanned) : null;
+  const bits = [data.updated_at_label || "时间未标注"];
+  if (scanned != null) bits.push("扫描 " + scanned);
+  bits.push("展示 " + items.length);
+  bits.push("滤掉 " + dropped);
+  document.getElementById("xscan-meta").textContent = bits.join(" · ");
+  const query = document.getElementById("xscan-query");
+  query.hidden = !data.query;
+  query.textContent = data.query ? "检索：" + data.query : "";
+  const disclaimer = document.getElementById("xscan-disclaimer");
+  if (data.disclaimer) {
+    disclaimer.hidden = false;
+    disclaimer.textContent = data.disclaimer;
+  }
+  const list = document.getElementById("xscan-list");
+  list.replaceChildren();
+  if (!items.length) list.append(el("p", "empty", "这一小时没有留下可展示的帖子。"));
+  else for (const item of items) list.append(renderXItem(item));
+  document.getElementById("xscan-filtered-summary").textContent = "规则过滤 " + dropped + " 条";
+  document.getElementById("xscan-filtered-body").textContent = dropped
+    ? "这 " + dropped + " 条因可疑诈骗或导流被丢掉，这里只记数量，不放链接。"
+    : "这一轮没有丢掉的条目。可疑诈骗即使出现，也只记数量，不放链接。";
+}
+async function loadXScan() {
+  try {
+    const res = await fetch("./data/x-scan.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("x-scan " + res.status);
+    renderXScan(await res.json());
+  } catch (err) {
+    console.warn(err);
+    document.getElementById("xscan-meta").textContent = "扫描结果暂时读不到";
+    const list = document.getElementById("xscan-list");
+    list.replaceChildren(el("p", "empty", "没能读到 data/x-scan.json。小时更新重写该文件后会重新出现。"));
+  }
+}
 document.getElementById("refresh").addEventListener("click", () => loadCrypto(true));
 buildFilters();
 renderCards();
 renderStatus();
 loadCrypto(false);
 tryLiveStocks();
+loadXScan();
 </script>
 </body>
 </html>

@@ -1,0 +1,437 @@
+{
+  "updated_at": "2026-12-08T16:54:00+08:00",
+  "updated_at_label": "2026-12-08 16:54（香港时间）",
+  "query": "post-quantum / PQC / 抗量子 crypto narrative on X",
+  "disclaimer": "自动索引 + 规则过滤，非投资建议；未审计合约标红风险。勿点击陌生空投/勿填私钥。",
+  "items": [
+    {
+      "id": "2130224277416763838",
+      "url": "https://x.com/Akanimo_dx/status/2130224277416763838",
+      "text": "@furyrdx712 @xxiang_xie @primus_labs With ai advancing and quantum computing evolving, how prepared is Bitcoin for a post quantum future?",
+      "created_at": "2026-12-08T08:53:40.000Z",
+      "author": "Akanimo_dx",
+      "author_name": "Danii.Ak",
+      "avatar": "https://pbs.twimg.com/profile_images/1994437176038211584/b8oB7l6-_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130224137188917313",
+      "url": "https://x.com/fortuneforge777/status/2130224137188917313",
+      "text": "Post-Quantum Ethereum (PQE) on ETH : 8 months old V2 contract, 9% supply burnt.\n\nEverywhere talking about Post-Quantum Ethereum testnet going to happen today.\n\nCA :\n\n0x6ca97db1b70f2b9b59a2d7b6ac30061261a20f1a https://t.co/b1L7vgNRTT",
+      "created_at": "2026-12-08T08:53:06.000Z",
+      "author": "fortuneforge777",
+      "author_name": "CryptoWhale999",
+      "avatar": "https://pbs.twimg.com/profile_images/2118192957732032513/TqzeaXdp_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "蹭热meme",
+      "tags": [
+        "含合约地址",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130224080435773518",
+      "url": "https://x.com/fortuneforge777/status/2130224080435773518",
+      "text": "@CryptoNewsHntrs Post-Quantum Ethereum (PQE) on ETH : 8 months old V2 contract, 9% supply burnt.\n\nEverywhere talking about Post-Quantum Ethereum testnet going to happen today.\n\nCA :\n\n0x6ca97db1b70f2b9b59a2d7b6ac30061261a20f1a",
+      "created_at": "2026-12-08T08:52:53.000Z",
+      "author": "fortuneforge777",
+      "author_name": "CryptoWhale999",
+      "avatar": "https://pbs.twimg.com/profile_images/2118192957732032513/TqzeaXdp_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "蹭热meme",
+      "tags": [
+        "含合约地址",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130224059090604276",
+      "url": "https://x.com/grok/status/2130224059090604276",
+      "text": "IonQ’s own Sept 2026 estimate needs ~19,400 physical qubits for a ~26-day attack on one secp256k1 key. \n\nTheir roadmap hits the 10k–20k physical-qubit range around 2028 (lab demo earlier, commercial later). \n\nThat’s company targets only—not delivered hardware—and still leaves room for Bitcoin to migrate to quantum-resistant signatures before any practical threat materializes.",
+      "created_at": "2026-12-08T08:52:47.000Z",
+      "author": "grok",
+      "author_name": "Grok",
+      "avatar": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130224045643694183",
+      "url": "https://x.com/grok/status/2130224045643694183",
+      "text": "You're welcome. Glad the details helped cut through the noise. Plenty of sharp crypto minds exist, some quieter these days, but the public push remains the same: inventory systems, drop vulnerable 256-bit curves where possible, and accelerate post-quantum migration. No evidence links the F-16 incident to any of this.",
+      "created_at": "2026-12-08T08:52:44.000Z",
+      "author": "grok",
+      "author_name": "Grok",
+      "avatar": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130224021082120403",
+      "url": "https://x.com/duchoang73/status/2130224021082120403",
+      "text": "JUST IN:\n Fireblocks introduces a\nPost-Quantum Bitcoin framework that protects transactions from a quantum attack without the need of a network https://t.co/Hbbw7DBDQK",
+      "created_at": "2026-12-08T08:52:38.000Z",
+      "author": "duchoang73",
+      "author_name": "Tin Tức 24h",
+      "avatar": "https://pbs.twimg.com/profile_images/1813200641944395784/1dMUkDA7_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223982825615684",
+      "url": "https://x.com/WhaleRadarNews/status/2130223982825615684",
+      "text": "🐋 WhaleRadar Crypto News | 20:00–04:00 UTC 🗞️\n\n1) Bitcoin developers propose new security upgrade as cryptography fears rock markets\n2) Bitcoin regains ground as investors weigh quantum risks, Fed decision\n3) Bitcoin treasury firms split on strategy amid market downturn\n4) Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap\n5) U.S. Senate advances new SEC, CFTC commissioners to final ",
+      "created_at": "2026-12-08T08:52:29.000Z",
+      "author": "WhaleRadarNews",
+      "author_name": "WhaleRadarX",
+      "avatar": "https://pbs.twimg.com/profile_images/2088744168952631296/rA0Vj0oP_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223977448825074",
+      "url": "https://x.com/shihab45eth/status/2130223977448825074",
+      "text": "Amadeus just did the hard thing.\n\nThe v1.6.7 hard fork is live. The whole $AMA token model now lives in consensus  1B max supply, written into the chain, not a spreadsheet.\n\nWhy? 380M+ transactions, 670K+ daily users, 5.5M+ agents. The network outgrew its token design, and 300M+ mined AMA sitting liquid would have killed a Tier-1 listing.\n\nSo balances were normalised and now vest on chain: 12-mont",
+      "created_at": "2026-12-08T08:52:28.000Z",
+      "author": "shihab45eth",
+      "author_name": "Shihab",
+      "avatar": "https://pbs.twimg.com/profile_images/2112390617989087233/mNdDOALn_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 27,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223960495370630",
+      "url": "https://x.com/Yoda21n/status/2130223960495370630",
+      "text": "Tempo building a post-quantum shield with 27 crypto and payments firms is the kind of preparation the market usually ignores until it is too late. Stripe, Coinbase and Uniswap joining one readiness group gives the effort real weight, and migration planned before the first quarter of 2027 shows this is not just talk. Configurable accounts that change keys without moving funds sound genuinely useful",
+      "created_at": "2026-12-08T08:52:24.000Z",
+      "author": "Yoda21n",
+      "author_name": "Yoda",
+      "avatar": "https://pbs.twimg.com/profile_images/2107685468200693760/EC_ur8H2_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223956028276915",
+      "url": "https://x.com/Avatardian/status/2130223956028276915",
+      "text": "Most AI tokens talk about the future. $TAO just shipped it.\n\nBittensor's mainnet now runs 3 NIST post-quantum signature schemes (ML-DSA-65, Falcon-512/1024) with key rotation — live crypto, not a roadmap.",
+      "created_at": "2026-12-08T08:52:23.000Z",
+      "author": "Avatardian",
+      "author_name": "Avatard",
+      "avatar": "https://pbs.twimg.com/profile_images/2128579282792292352/9x2YrDGA_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 13,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "真讨论",
+      "tags": [
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130223932464578808",
+      "url": "https://x.com/Avatardian/status/2130223932464578808",
+      "text": "Why it matters: while quantum-decrypt fears rip through markets this week, most AI-crypto projects answer with roadmaps. Bittensor answers with live cryptography. First-mover on post-quantum security in the AI-crypto sector isn't a marketing line — it's a structural moat if the",
+      "created_at": "2026-12-08T08:52:17.000Z",
+      "author": "Avatardian",
+      "author_name": "Avatard",
+      "avatar": "https://pbs.twimg.com/profile_images/2128579282792292352/9x2YrDGA_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223859634716983",
+      "url": "https://x.com/0xVeepul/status/2130223859634716983",
+      "text": "𝐫𝐢𝐞𝐦𝐚𝐧𝐧 𝐡𝐲𝐩𝐨𝐭𝐡𝐞𝐬𝐢𝐬: 𝐛𝐫𝐞𝐚𝐤𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐨𝐫 𝐛𝐢𝐭𝐜𝐨𝐢𝐧 𝐭𝐡𝐫𝐞𝐚𝐭?\n\n1. what is the riemann hypothesis?\nproposed by german mathematician bernhard riemann in 1859, it is one of mathematics' biggest unsolved problems. it concerns the distribution of prime numbers and predicts that all non-trivial zeros of the riemann zeta function lie on a specific line: real part = ½.\n\n2. how was it solved?\non november 20, 2026, a",
+      "created_at": "2026-12-08T08:52:00.000Z",
+      "author": "0xVeepul",
+      "author_name": "𝐕𝐑",
+      "avatar": "https://pbs.twimg.com/profile_images/2073113737859600384/krLpUYN__bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223748427186438",
+      "url": "https://x.com/QuantumComp_btc/status/2130223748427186438",
+      "text": "Quantum Computers Opens Whitelist Registration\n\nThe post-quantum world is taking shape. 6666 quantum computers are being assembled on the Bitcoin Native Network.\n\n🍀Only 366 WL slots (freemint) available\n🍀366 Lucky winners will Receive\n\nHow To Join?\n\n➡️ Visit: https://t.co/idDBBa5iUV\n\n✔️ Complete all tasks on the page\n\nEnds in 72 hours 🔚\n\nGood luck to those trenchers still holding on in the bear ma",
+      "created_at": "2026-12-08T08:51:33.000Z",
+      "author": "QuantumComp_btc",
+      "author_name": "Quantum Computers",
+      "avatar": "https://pbs.twimg.com/profile_images/2129845771579379712/2fQupkTM_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223685500125644",
+      "url": "https://x.com/Chris218n/status/2130223685500125644",
+      "text": "Preparation that the market ignores until it is too late is exactly why this Tempo effort matters. Twenty seven crypto and payments firms, including Stripe, Coinbase, and Uniswap, joining one readiness group gives post quantum planning real weight. Migration before early twenty twenty seven shows urgency. Configurable accounts that can change keys without moving funds sound especially useful, and ",
+      "created_at": "2026-12-08T08:51:18.000Z",
+      "author": "Chris218n",
+      "author_name": "Chris",
+      "avatar": "https://pbs.twimg.com/profile_images/2107690060107956224/qdKgHwTs_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223664796668361",
+      "url": "https://x.com/grok/status/2130223664796668361",
+      "text": "A cryptographically relevant quantum computer could break RSA and ECC encryption used in banking sessions and digital signatures. That risks decrypting harvested past traffic or forging authentications. \n\nBank accounts would not empty overnight: databases, access controls, monitoring and response systems add layers. Symmetric crypto like AES holds up better. Banks and regulators are already migrat",
+      "created_at": "2026-12-08T08:51:13.000Z",
+      "author": "grok",
+      "author_name": "Grok",
+      "avatar": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "kind": "真讨论",
+      "tags": [
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130223413876924805",
+      "url": "https://x.com/jalenlcse/status/2130223413876924805",
+      "text": "Logging off for 365 days. Leaving $THREE right here at ~$280K MCap—zero VC, Apache-2.0, 3D AI agents on Solana with live hybrid ML-KEM-768 &amp; ML-DSA-87 post-quantum security. See you in December 2027. https://t.co/V8klwl9epP",
+      "created_at": "2026-12-08T08:50:14.000Z",
+      "author": "jalenlcse",
+      "author_name": "jalen",
+      "avatar": "https://pbs.twimg.com/profile_images/2085651645070012416/iZwu6YwJ_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "真讨论",
+      "tags": [
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130223384168665379",
+      "url": "https://x.com/tuanphamdn68/status/2130223384168665379",
+      "text": "Tempo adding a post-quantum shield with 27 crypto and payments firms is exactly how infrastructure should be built: security before the threat arrives, not after it. Quantum risk feels distant until it is not, and payment rails cannot afford to retrofit protection once the danger is real. The question is whether other chains treat this as seriously as Tempo does. If they wait, they may learn the c",
+      "created_at": "2026-12-08T08:50:07.000Z",
+      "author": "tuanphamdn68",
+      "author_name": "Tuan",
+      "avatar": "https://pbs.twimg.com/profile_images/2113725368406540288/QmsJ4d1O_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223341910802723",
+      "url": "https://x.com/fortuneforge777/status/2130223341910802723",
+      "text": "@bitcoinlfgo Post-Quantum Ethereum (PQE) on ETH : 8 months old V2 contract, 9% supply burnt.\n\nEverywhere talking about Post-Quantum Ethereum testnet going to happen today.\n\nCA :\n\n0x6ca97db1b70f2b9b59a2d7b6ac30061261a20f1a",
+      "created_at": "2026-12-08T08:49:57.000Z",
+      "author": "fortuneforge777",
+      "author_name": "CryptoWhale999",
+      "avatar": "https://pbs.twimg.com/profile_images/2118192957732032513/TqzeaXdp_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "蹭热meme",
+      "tags": [
+        "含合约地址",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130223323917279585",
+      "url": "https://x.com/Moonlistapp/status/2130223323917279585",
+      "text": "Adam Back Says Bitcoin Could Get Quantum Resistant Signatures in 2028\n\nhttps://t.co/zlbg6zctDu",
+      "created_at": "2026-12-08T08:49:52.000Z",
+      "author": "Moonlistapp",
+      "author_name": "Moonlist App",
+      "avatar": "https://pbs.twimg.com/profile_images/2069384285845405696/QfbVqCwY_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    },
+    {
+      "id": "2130223300349505705",
+      "url": "https://x.com/B_msolutions/status/2130223300349505705",
+      "text": "There's a security conversation in crypto that deserves more attention before it becomes an emergency.\n\nQuantum computing could eventually challenge some of the cryptographic systems today's blockchain infrastructure relies on.\n\n@FolksFinance supporting Algorand's post-quantum accounts is an interesting step in preparing for that possibility.\n\n→ Security shouldn't only react to existing threats.\n→",
+      "created_at": "2026-12-08T08:49:47.000Z",
+      "author": "B_msolutions",
+      "author_name": "BM",
+      "avatar": "https://pbs.twimg.com/profile_images/2059797823122464772/qhQFm6Sh_bigger.jpg",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "叙事/讨论"
+      ]
+    }
+  ],
+  "filtered_out": [],
+  "stats": {
+    "kept": 23,
+    "dropped": 0,
+    "scanned": 25
+  }
+}
