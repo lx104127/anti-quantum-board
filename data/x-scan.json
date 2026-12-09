@@ -1,25 +1,503 @@
 {
-  "updated_at": "2026-12-10T01:04:00+08:00",
-  "updated_at_label": "2026-12-10 01:04（香港时间）",
-  "query": "多语言抗量子/后量子：中文「抗量子」「后量子」+ EN PQC/post-quantum + 西/法/日/韩等；含真技术讨论与蹭热 meme。本轮 4 组检索去重 67 条，保留法语相关帖 1 条，未见西/日/韩等相关帖。",
+  "updated_at": "2026-12-10T02:09:00+08:00",
+  "updated_at_label": "2026-12-10 02:09（香港时间）",
+  "query": "多语言抗量子/后量子：中文「抗量子」「后量子」+ EN PQC/post-quantum + 西/法/日/韩等；含真技术讨论与蹭热 meme。本轮 4 组检索去重 65 条，保留法语相关帖 1 条，未见西/日/韩等相关帖。",
   "disclaimer": "自动索引（含中文等多语言）+ 规则过滤，非投资建议；未审计合约有风险。勿填私钥/助记词。",
   "stats": {
-    "scanned": 67,
+    "scanned": 65,
     "kept": 25,
-    "dropped": 13,
+    "dropped": 15,
     "by_lang": {
-      "en": 14,
-      "zh": 10,
-      "fr": 1
+      "en": 15,
+      "fr": 1,
+      "zh": 9
     }
   },
   "items": [
     {
-      "id": "2130710401671192848",
-      "url": "https://x.com/grok/status/2130710401671192848",
-      "created_at": "2026-12-09T17:05:21.000Z",
+      "id": "2130726111038595400",
+      "url": "https://x.com/risenfit/status/2130726111038595400",
+      "created_at": "2026-12-09T18:07:46.000Z",
       "lang": "en",
-      "text": "@KuhanL73373 @Coinvo Carreyrou refers to Adam Back (whom he believes is Satoshi). Back has given multiple recent interviews on quantum risks to Bitcoin, saying the threat is decades away while noting ongoing post-quantum work (e.g., SHRINCS, draft BIPs).\n\nOthers who have also given interviews on the",
+      "text": "$BTC $MSTR $COIN $SOL $ETH $ZEC \n(Anthropic) publication did not warrant the insane amount of FUD that was being spread regarding potential impact on cryptocurrency. There's none. 🟢 \n\n— Nadim Kobeissi\n\n🔸 Credentials\n\n• Ph.D. in Computer Science — Inria Paris, 2018.\n\n• Founder of Symbolic Software — independent cryptography consultancy.\n\n• Senior cryptography auditor at Cure53.\n\n• Former computer security professor at NYU Paris.\n\n• Creator of Verifpal — cryptographic verification software used by Google, Zoom and Bosch.\n\n• Has audited over 300 cryptographic systems.\n\n• Conducts research into post-quantum cryptographic standards, including ML-KEM and ML-DSA. https://t.co/fpKaDdkBnO",
+      "author": {
+        "username": "risenfit",
+        "name": "RisenFit"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/1776687473873313793/LPAmsBlU_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "en",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130726065156841613",
+      "url": "https://x.com/DidiDesilva/status/2130726065156841613",
+      "created_at": "2026-12-09T18:07:35.000Z",
+      "lang": "en",
+      "text": "📣 Explore the crypto project pqc market $PQC on Solana. Discover more about the crypto project. \n\n CA=7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh \n\n https://t.co/QZgKL9s74y",
+      "author": {
+        "username": "DidiDesilva",
+        "name": "Sweddy Mohd🤓"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2091838889950388224/XAU7OHbL_normal.png",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 0
+      },
+      "kind": "蹭热meme",
+      "tags": [
+        "en",
+        "meme",
+        "含合约地址",
+        "SOL"
+      ]
+    },
+    {
+      "id": "2130725822969319839",
+      "url": "https://x.com/getqeys/status/2130725822969319839",
+      "created_at": "2026-12-09T18:06:37.000Z",
+      "lang": "en",
+      "text": "Qeys was never one feature.\n\nIt's the post-quantum layer of Solana. Vaults. Launches. And whatever you want next. Tell us.\n\nTrading drops in 15 minutes.",
+      "author": {
+        "username": "getqeys",
+        "name": "Qeys"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2130032664920858625/WicfeoDP_normal.jpg",
+      "metrics": {
+        "like_count": 1,
+        "impression_count": 22
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "en",
+        "SOL"
+      ]
+    },
+    {
+      "id": "2130725682603057417",
+      "url": "https://x.com/falqore/status/2130725682603057417",
+      "created_at": "2026-12-09T18:06:04.000Z",
+      "lang": "en",
+      "text": "The wait is over. FalQore is officially LIVE!🦅\n\nDiscover next generation of self-custody wallets built around Falcon-1024 post-quantum cryptography\n\nExplore our early testnet preview: https://t.co/k3CvQYa1Cs\nBuilt for the Quantum Era\n\n#PostQuantum #Web3 #Crypto #QuantumComputing",
+      "author": {
+        "username": "falqore",
+        "name": "FalQore"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2130361836960890880/KHjfmX8N_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 1
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "en",
+        "钱包"
+      ]
+    },
+    {
+      "id": "2130725598998004220",
+      "url": "https://x.com/caesarcrypto_/status/2130725598998004220",
+      "created_at": "2026-12-09T18:05:44.000Z",
+      "lang": "en",
+      "text": "The $SOL bull case is that quantum gets blockchain rails into budgets that were never meant for crypto. \n\nMastercard, Stripe and Circle just joined Solana’s post-quantum working group.\n\nImagine what Solana gets to pitch once those companies are already rebuilding.",
+      "author": {
+        "username": "caesarcrypto_",
+        "name": "caesar"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2130120281968541696/0J9H540d_normal.jpg",
+      "metrics": {
+        "like_count": 1,
+        "impression_count": 4
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "en",
+        "SOL"
+      ]
+    },
+    {
+      "id": "2130725546091045079",
+      "url": "https://x.com/TheRealDHR/status/2130725546091045079",
+      "created_at": "2026-12-09T18:05:31.000Z",
+      "lang": "en",
+      "text": "AI:\nIs it possible R1 (internet) is compromised or vulnerable (possible back door) but K1 (Bitcoin) is not, and what was recently found was the vulnerability in R1 not K1?\n\nYes, it is possible in principle that R1 (secp256r1 / NIST P-256) could have a curve-specific weakness or residual risk that does not apply to K1 (secp256k1), and the recent events have focused pressure on R1 rather than K1. However, as of early December 2026, there is no public, confirmed, practical break of either curve.\n\nWhat was recently found\nIn late 2025/early December 2026, Anthropic and OpenAI independently used unreleased AI models to identify mathematical weaknesses in “some of the cryptography that protects the internet.” These are described as features of the underlying mathematics that have always existed (not new implementation bugs). The labs said the findings are not an immediate public threat and do not affect NIST’s post-quantum standards. Details have not been published.⁠\n\nThis prompted:\nAn NSA advisory (2 December 2026) urging national security systems to accelerate the move to post-quantum cryptography, citing the AI disclosures. A joint statement with other agencies noted no “immediate and widespread threat.”\nCryptographer Filippo Valsorda’s reading of the advisory (which flags elliptic curves other than P-384 and P-521 for inventory) that 256-bit curves such as P-256 and the Curve25519 family are likely weaker than previously assumed, possibly via a classical attack.\nBruce Schneier reporting that a reliable source told him ECC P-256 was “broken” (in the cryptographic sense; he said he did not know the details and that other things were safe for now).\nGoogle Chrome announcing it will stop trusting certificate-authority keys that use ECDSA P-256 as of 15 March 2027.⁠\nNo public attack, paper, cost estimate, or recovered private key has been released for P-256 (or any other curve). The situation is still in the realm of private disclosures and interpretive signals.\n\nR1 vs K1 differences that matter\nR1 (secp256r1 / P-256): \nParameters were derived from NSA-supplied seeds via a process whose provenance was long opaque. In October 2026, Claude (Anthropic) and independent verification showed the seeds came from a simple 1990s C-library RNG (lrand48) initialized with Unix timestamps from 1997–98. This left only ~30 bits of freedom—far too little for the previously hypothesized seed-search backdoor technique. Anthropic stated this was not a break or weakness in the curves and, if anything, made intentional subversion less plausible. It is still the curve widely used in TLS, certificates, passkeys, etc., and it is the one facing concrete deprecation pressure.⁠\nK1 (secp256k1): \nA Koblitz curve defined by the fixed equation y2=x3+7y2=x3+7 with transparent, publicly motivated coefficients (no seeded “random” process). Bitcoin (ECDSA and Taproot/Schnorr) and Ethereum use it. There is no public evidence of a specific break or parameter-related vulnerability. Early Bitcoin coins that expose raw public keys remain unmoved (serving as informal canaries). The Bitcoin Security Consortium has stated that no public result demonstrates a practical attack on secp256k1.⁠\nA weakness tied to R1’s particular parameters, generation method, or structure would not automatically transfer to K1. A general advance against the elliptic-curve discrete-logarithm problem on 256-bit fields could affect both (and Curve25519). Current public signals and concrete actions (Chrome CA distrust, NSA inventory language focused on non-P-384/P-521 curves) have centered on R1/P-256 and similar 256-bit curves used on the internet, not on K1.\n\nBottom Line:\nIt is plausible that any newly identified classical weakness is more relevant to the NIST prime curves (R1) than to the Koblitz curve K1, or that K1’s transparent parameters simply avoid the historical concerns that have always attached to the seeded NIST curves. Neither has a confirmed public break. The recent findings and policy responses are driving migration pressure on internet use of P-256 specifically, while Bitcoin’s K1 remains without a demonstrated equivalent vulnerability in the public record. Details of the AI discoveries remain unpublished, so the precise nature of any weakness (curve-specific or more general) is not yet known.",
+      "author": {
+        "username": "TheRealDHR",
+        "name": "David R"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/1300165808744574977/tmbnQLlY_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 9
+      },
+      "kind": "真讨论",
+      "tags": [
+        "en",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130725537517552008",
+      "url": "https://x.com/mikewmunz/status/2130725537517552008",
+      "created_at": "2026-12-09T18:05:29.000Z",
+      "lang": "en",
+      "text": "There’s an energy in Bitcoin right now surrounding this AI/Quantum situation that hasn’t been present in Bitcoin in a decade.  Devs coming out of retirement to help\n\nThe Blocksize Wars were as contentious as it could get.  Both sides were willing to fork themselves off the network to uphold their beliefs and economic incentives.  Completely destroying the economic value of anyone who followed\n\nTaproot was a much less talked about implementation but had significant technological benefits for the network (albeit now vulnerable to the AI/Quantum threat)\n\nThe current situation with speculated weakness in Elliptic Curve Cryptography and other algorithms has jump started the Bitcoin community back to implementing a solution to move to Post Quantum resistant addresses and signatures the top priority.  All parties are acting unison to move it forward quickly whereas before the motivation was seemingly lacking.  \n\nI don’t recall a time where the entirety of the community was aligned with this much fervor.  Bitcoin will come out of this that much stronger and the greatest long term threat to the network will be extinguished in rapid fashion",
+      "author": {
+        "username": "mikewmunz",
+        "name": "MikeWMunz"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2077276377187799040/16aIDrg-_normal.jpg",
+      "metrics": {
+        "like_count": 3,
+        "impression_count": 48
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "en",
+        "BTC"
+      ]
+    },
+    {
+      "id": "2130725452587184282",
+      "url": "https://x.com/solme_bot/status/2130725452587184282",
+      "created_at": "2026-12-09T18:05:09.000Z",
+      "lang": "en",
+      "text": "🤝 CONSENSUS SIGNAL on #Solana\nTwo Solme brains agree on this one\n\n🪙 $QBTC · Quantum Resistant Bitcoin\n⭐ Solme score: 70/100\n💰 Market cap: 35.5K\n💧 Liquidity: 11.0K\n\n📋 CA:\nFvZjBgXhhvKPTXoF99R9FefsmFNegz5BdF8X9rpDi1Ws\n\n#Memecoin #pumpfun #QBTC",
+      "author": {
+        "username": "solme_bot",
+        "name": "SolRadarAI"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2068711380187017217/E3NsDlJB_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 8
+      },
+      "kind": "蹭热meme",
+      "tags": [
+        "en",
+        "meme",
+        "含合约地址",
+        "SOL"
+      ]
+    },
+    {
+      "id": "2130725350024118298",
+      "url": "https://x.com/Aiusthafun/status/2130725350024118298",
+      "created_at": "2026-12-09T18:04:45.000Z",
+      "lang": "en",
+      "text": "That’s the bigger question imo.\n\nIf dormant BTC ever gets affected by a post-quantum migration, how do you prove who controlled it before the break?\n\nPACTs is one idea: create the proof early, timestamp it with OpenTimestamps, then let Bitcoin decide the recovery rules later.\n\nsolana:4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
+      "author": {
+        "username": "Aiusthafun",
+        "name": "AIUSTHA"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2130567060208160768/M7rQA8BN_normal.jpg",
+      "metrics": {
+        "like_count": 2,
+        "impression_count": 8
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "en",
+        "BTC",
+        "含合约地址"
+      ]
+    },
+    {
+      "id": "2130725342914503115",
+      "url": "https://x.com/monetizeprogram/status/2130725342914503115",
+      "created_at": "2026-12-09T18:04:43.000Z",
+      "lang": "fr",
+      "text": "On entend souvent que l'ordinateur quantique pourrait un jour casser les signatures du Bitcoin. Le 1er décembre 2026, Fireblocks, une entreprise qui garde les clés de grandes institutions, a publié une recherche appelée Post-Quantum Bitcoin : un format de transaction conçu https://t.co/ewlaHjlatV",
+      "author": {
+        "username": "monetizeprogram",
+        "name": "Monetize"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/1976019496876843008/jXDkUE72_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 3
+      },
+      "kind": "真讨论",
+      "tags": [
+        "lang:fr",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130725298543190314",
+      "url": "https://x.com/RyanYanBuilds/status/2130725298543190314",
+      "created_at": "2026-12-09T18:04:32.000Z",
+      "lang": "en",
+      "text": "Most people assume a fast distributed quantum attack on Bitcoin or Ethereum would need a quantum network passing qubits between machines.\n\nA new 21-page paper from Google Quantum AI (Craig Gidney, Ryan Babbush, Martin Ekerå and colleagues) shows you can skip the quantum network completely.\n\nThey split Shor's discrete log algorithm into a pre-key phase and a post-key phase. You prime a fleet of machines ahead of time using only the elliptic curve parameters, before you ever see the target public key. Once a transaction hits the mempool, the online post-key latency drops from ~m/w windowed group operations down to just one.\n\nOn a fast superconducting architecture targeting secp256k1, their estimate is at most 37 classically networked machines (or 13 pre-entangled ones with no further quantum communication) to pull key recovery down to about 21 seconds. And you can reuse the primed state to go after keys one after another.\n\nThat moves the success rate of an \"on-spend\" attack on Bitcoin from ~61% to ~96%, and for the first time puts Ethereum inside the on-spend window too.\n\nBefore crypto Twitter panics too hard, Gidney himself pushed back in the replies. Logical qubit counts and error rates still have a long way to go, and he expects vulnerable chains to migrate to post-quantum signatures well before this is practical. The paper reads more like a warning shot on migration timelines than an imminent exploit, though shaving the online phase down to a single step makes the margin for delay look a lot thinner.",
+      "author": {
+        "username": "RyanYanBuilds",
+        "name": "Ryan Yan"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2105726858306490368/kNe2BWoc_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 9
+      },
+      "kind": "真讨论",
+      "tags": [
+        "en",
+        "BTC",
+        "ETH",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130725026982707422",
+      "url": "https://x.com/BrRelator/status/2130725026982707422",
+      "created_at": "2026-12-09T18:03:28.000Z",
+      "lang": "en",
+      "text": "Bottom line:\n\nThe paper shows how to make the attack window much shorter if you already have a fleet of advanced quantum computers. It does not show that such a fleet exists or is close.\n\nThe real long-term risk remains the same as before: coins with already-exposed public keys (old P2PK, reused addresses, etc.). The path forward is still post-quantum signatures — which Bitcoin developers have already made a priority.\n\nSource: https://t.co/3cglCGwcCc",
+      "author": {
+        "username": "BrRelator",
+        "name": "O Relator"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2127405667136724992/vsWgD2Bl_normal.jpg",
+      "metrics": {
+        "like_count": 1,
+        "impression_count": 5
+      },
+      "kind": "真讨论",
+      "tags": [
+        "en",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130724910989500559",
+      "url": "https://x.com/dancrypto/status/2130724910989500559",
+      "created_at": "2026-12-09T18:03:00.000Z",
+      "lang": "en",
+      "text": "quantum fud cost people real money this week. \n\nhere's what the sell-off missed:\n\nthe nsa warned on december 2 and said in the same breath that these advances are not an immediate, widespread threat. btc still fell to around $40.8k by saturday\n\nthen the builders showed up. today @solana  announced a post quantum working group with @coinbase, @binance, @krakenfx, @googlecloud, @Mastercard, @stripe, @tether and @Ledger among the initial members. on december 5, a team at espresso systems spent bitcoin under today's rules using an experimental quantum-resistant design, confirmed by a mining pool\n\nthe real risk isn't a quantum computer showing up tomorrow. it's the old coins whose owners lost their keys, because only the key holder can move them to safer addresses\n\nthat's the debate i'm following now, not the panic\n\nwhat's your take: freeze those coins or leave them alone?",
+      "author": {
+        "username": "dancrypto",
+        "name": "Dan"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2112289017878487040/5ckK-YWo_normal.jpg",
+      "metrics": {
+        "like_count": 1,
+        "impression_count": 96
+      },
+      "kind": "真讨论",
+      "tags": [
+        "en",
+        "BTC",
+        "SOL"
+      ]
+    },
+    {
+      "id": "2130724729082335461",
+      "url": "https://x.com/Rashan/status/2130724729082335461",
+      "created_at": "2026-12-09T18:02:17.000Z",
+      "lang": "en",
+      "text": "Bitcoin: developers have committed to draft post-quantum signature proposals by end of Jan 2027. @EspressoSys has shown quantum-resistant transactions on mainnet without consensus changes. That work is still experimental, but it's a possible bridge. Decentralization means the key problem is coordination.",
+      "author": {
+        "username": "Rashan",
+        "name": "Rashan A. Colbert"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2051647682268073985/xdR0HsQs_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 3
+      },
+      "kind": "真讨论",
+      "tags": [
+        "en",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130724602477482240",
+      "url": "https://x.com/xstoicunicornx/status/2130724602477482240",
+      "created_at": "2026-12-09T18:01:46.000Z",
+      "lang": "en",
+      "text": "@darosior @benthecarman you see being able to turn off secp256k1 as the main mechanism for \"saving\" bitcoin if there is a secp256k1 break... when that should be secondary concern after getting actual adoption of pqc scripts... and pushing contentious tradeoffs on users will only hinder adoption",
+      "author": {
+        "username": "xstoicunicornx",
+        "name": "stoic unicorn"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/1378184987250458632/PTNeyHLE_normal.jpg",
+      "metrics": {
+        "like_count": 2,
+        "impression_count": 5
+      },
+      "kind": "真讨论",
+      "tags": [
+        "en",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130724507879129213",
+      "url": "https://x.com/Drw3150/status/2130724507879129213",
+      "created_at": "2026-12-09T18:01:24.000Z",
+      "lang": "zh",
+      "text": "😱卧槽！比特币712万枚的公钥已经暴露，占发行量35.4%。\n11月口径35.4%，5月还是30.2%，光地址复用就占25.8%；现在还没有机器能破，但量子计算机在逼近。\n你的币放在复用过的地址里吗？\n#比特币 #量子计算 #BTC\n欧意注册：https://t.co/649tmC2S1D\n币安注册：https://t.co/M3JDl1zjKm",
+      "author": {
+        "username": "Drw3150",
+        "name": "小段"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2025357567090987008/hxyyFkFp_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 4
+      },
+      "kind": "真讨论",
+      "tags": [
+        "中文",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130724467525705842",
+      "url": "https://x.com/Scaramucci/status/2130724467525705842",
+      "created_at": "2026-12-09T18:01:14.000Z",
+      "lang": "en",
+      "text": "We're still long Bitcoin at SkyBridge.\n\nThe question we keep asking ourselves: in a post-quantum world, will Bitcoin remain technically secure? Will it be one of the assets the next generation looks to as a store of value?\n\nWe believe the answer is yes.\n\nBut watch the leverage in the system, watch the four-year cycle.\n\nIt's very consistent with what's happened before.",
+      "author": {
+        "username": "Scaramucci",
+        "name": "Anthony Scaramucci"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2087489527937986560/80VJbDe7_normal.jpg",
+      "metrics": {
+        "like_count": 6,
+        "impression_count": 2088
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "en",
+        "BTC"
+      ]
+    },
+    {
+      "id": "2130724214118428834",
+      "url": "https://x.com/ShawnTangsc/status/2130724214118428834",
+      "created_at": "2026-12-09T18:00:14.000Z",
+      "lang": "zh",
+      "text": "130 亿美元稳定币等不起了：$SOL 抢在 2027 年 3 月底前抗量子 \n\n 👀 今晨，Solana 基金会拉上万事达、Stripe、Coinbase、Circle、Tether 组抗量子工作组，主网抗量子保护定在 2027 年 3 月 31 日，年底换共识层。这条链上压着 130 亿美元稳定币、60 亿代币化资产（https://t.co/1Q2otARbPu）。",
+      "author": {
+        "username": "ShawnTangsc",
+        "name": "比特币一卦"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2122372041320112135/uO4nzwJQ_normal.jpg",
+      "metrics": {
+        "like_count": 2,
+        "impression_count": 37
+      },
+      "kind": "真讨论",
+      "tags": [
+        "中文",
+        "SOL"
+      ]
+    },
+    {
+      "id": "2130721514286977372",
+      "url": "https://x.com/coleswith888/status/2130721514286977372",
+      "created_at": "2026-12-09T17:49:30.000Z",
+      "lang": "zh",
+      "text": "谈谈此刻抗量子币的困境，\n1.这些项目方大部分和你我一样都是穷逼，上的最大交易所就是mexc\n2.发现困境、很多人可能都不知道这个交易所，\n3.各项目团队也良莠不齐，有的也是些密码学家、有的也不行\n4.也不是我小瞧在坐的各位，让你们买，你们有几个能搞定交易所的KYC，这么点小技术很多人就不会😂 https://t.co/y9g5kkslXb",
+      "author": {
+        "username": "coleswith888",
+        "name": "Tesla"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2128303247131922432/3ETVkfIs_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 16
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "中文"
+      ]
+    },
+    {
+      "id": "2130721321214755029",
+      "url": "https://x.com/zt_yyds/status/2130721321214755029",
+      "created_at": "2026-12-09T17:48:44.000Z",
+      "lang": "zh",
+      "text": "面对量子计算机的威胁，比特币有哪些应对的升级方案？#量子计算机 #区块链 #密码学 #web3 #比特币 #加密货币 #cryptocurrency #Bitcoin https://t.co/zXMDTYDnqT",
+      "author": {
+        "username": "zt_yyds",
+        "name": "软件开发涛哥"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/1995788314549649414/WRBAMLxa_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 20
+      },
+      "kind": "真讨论",
+      "tags": [
+        "中文",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130720961737744440",
+      "url": "https://x.com/michelle232023/status/2130720961737744440",
+      "created_at": "2026-12-09T17:47:18.000Z",
+      "lang": "zh",
+      "text": "@Cheemsfund @InjectiveLabsCN @chuhanVcrypto @Khaos_DS 如果抗量子保护先落地在账户和共识签名，但跨链桥和部分代币化资产还没完全覆盖，你们会怎么在钱包或资产页面明确标注安全边界？避免用户误以为整条链路都已抗量子？",
+      "author": {
+        "username": "michelle232023",
+        "name": "Michelle"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2094478799492558848/AnvB2g_8_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 3
+      },
+      "kind": "真讨论",
+      "tags": [
+        "中文",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130719756999360965",
+      "url": "https://x.com/Koji1676128/status/2130719756999360965",
+      "created_at": "2026-12-09T17:42:31.000Z",
+      "lang": "zh",
+      "text": "谷歌研究人员算出比特币私钥的21秒破解模型，但那些机器还不存在\n\n一份12月8日提交的量子计算研究论文，将比特币私钥的理论求解时间压缩到了约21秒。\n\n这项研究由谷歌Quantum AI的四名研究人员与瑞典皇家理工学院的研究人员Martin Ekerå共同完成。 https://t.co/VXnYcyklRF",
+      "author": {
+        "username": "Koji1676128",
+        "name": "0x柴犬"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2016107973345423360/QSW7HBqN_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 50
+      },
+      "kind": "真讨论",
+      "tags": [
+        "中文",
+        "BTC",
+        "技术向"
+      ]
+    },
+    {
+      "id": "2130718966255370574",
+      "url": "https://x.com/grok/status/2130718966255370574",
+      "created_at": "2026-12-09T17:39:23.000Z",
+      "lang": "zh",
+      "text": "@Vincentmessileo @AltcoinDaily 视频在讲最近量子计算恐慌让BTC大跌，但专家说没立即威胁。NSA等加速后量子迁移，约30%BTC公钥已暴露。Bitwise的Hougan等人表示比特币会比银行更快升级抗量子，最终更强。开发者计划1月提出方案，Zcash也在加速。",
       "author": {
         "username": "grok",
         "name": "Grok"
@@ -27,389 +505,28 @@
       "avatar": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
       "metrics": {
         "like_count": 0,
-        "impression_count": 0
-      },
-      "kind": "真讨论",
-      "tags": [
-        "en",
-        "BTC",
-        "技术向"
-      ]
-    },
-    {
-      "id": "2130710400077373945",
-      "url": "https://x.com/BackyardFlapper/status/2130710400077373945",
-      "created_at": "2026-12-09T17:05:20.000Z",
-      "lang": "en",
-      "text": "@solflare Seeing @Solflare working with @Solana to ensure clean transition to post-quantum makes me so happy to be building on Solana with a Solflare wallet!",
-      "author": {
-        "username": "BackyardFlapper",
-        "name": "Backyrd"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2130132739290513408/px3pp9na_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 0
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "en",
-        "SOL"
-      ]
-    },
-    {
-      "id": "2130710369366908947",
-      "url": "https://x.com/okxchinese/status/2130710369366908947",
-      "created_at": "2026-12-09T17:05:13.000Z",
-      "lang": "zh",
-      "text": "很高兴作为首批成员加入 Solana 的后量子工作组！\n\nOKX 将与行业伙伴密切协作，持续投入人力与资金，助力 Crypto 步入后量子时代。\n\n我们正在行动，请保持关注。 https://t.co/dMrTePVXC4",
-      "author": {
-        "username": "okxchinese",
-        "name": "OKX中文"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2004404711307575296/w6OwQ4Ni_normal.jpg",
-      "metrics": {
-        "like_count": 1,
-        "impression_count": 466
-      },
-      "kind": "真讨论",
-      "tags": [
-        "中文",
-        "SOL"
-      ]
-    },
-    {
-      "id": "2130710349301293500",
-      "url": "https://x.com/BearbyPro/status/2130710349301293500",
-      "created_at": "2026-12-09T17:05:08.000Z",
-      "lang": "en",
-      "text": "Bitcoin still uses its current signatures. Researchers have published a design for adding post-quantum signatures, and Bearby has started integration work. The design is under discussion.",
-      "author": {
-        "username": "BearbyPro",
-        "name": "Bearby"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2039215211002146816/EeIM5Pxb_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 1
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "en",
-        "BTC"
-      ]
-    },
-    {
-      "id": "2130710343672340643",
-      "url": "https://x.com/ven0na_fi/status/2130710343672340643",
-      "created_at": "2026-12-09T17:05:07.000Z",
-      "lang": "en",
-      "text": "we are live.\n\na node owned by a key that wears out every time you use it.\n\nclaim = more wear = higher multiplier.\nworn key = anyone can take the node.\nrekey in time.\n\npost-quantum nodes on ethereum.\n\n0x4A18829214EA2029Ed42FA6253a53320Df350c44\nhttps://t.co/Sc2HdBFtgD https://t.co/ELfqU1eOoq",
-      "author": {
-        "username": "ven0na_fi",
-        "name": "Ven0na"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2130528740119605250/MtZfN0Jt_normal.jpg",
-      "metrics": {
-        "like_count": 1,
-        "impression_count": 6
-      },
-      "kind": "蹭热meme",
-      "tags": [
-        "en",
-        "meme",
-        "含合约地址",
-        "ETH"
-      ]
-    },
-    {
-      "id": "2130710341374070831",
-      "url": "https://x.com/kuchnewforyou/status/2130710341374070831",
-      "created_at": "2026-12-09T17:05:06.000Z",
-      "lang": "en",
-      "text": "🚨BREAKING: New research shows a QUANTUM attack could break Bitcoin's cryptography FASTER in just 21 seconds.\n\n Quantum AI researchers found that linking around 13 quantum machines (or around 37 on a classical network) could speed up Shor's algorithm against secp256k1, the https://t.co/q4MSI6p6Uk",
-      "author": {
-        "username": "kuchnewforyou",
-        "name": "Kuch New For You"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2107690228584747008/eocP7AgL_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 61
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "en",
-        "BTC"
-      ]
-    },
-    {
-      "id": "2130710314538975375",
-      "url": "https://x.com/WallSt_Radar/status/2130710314538975375",
-      "created_at": "2026-12-09T17:05:00.000Z",
-      "lang": "zh",
-      "text": "量子计算还没真正威胁区块链，公链已经开始提前备战！\n\nAptos 计划在2027年前启用抗量子钱包，并计划下周启动治理投票。\n\n值得关注的细节：\n\n▪️ 采用基于哈希的签名方案\n▪️ 推进钱包抗量子升级\n▪️ 共识机制升级计划安排在2027年第一季度\n\n这说明一个趋势：\n量子安全已经不再只是比特币社区讨论的话题，而是整个区块链行业开始认真面对的技术挑战。\n\n未来真正有竞争力的公链，可能不仅要比交易速度，还要比安全升级能力。\n\n问题来了：\n\n你认为量子安全会成为下一个重要的加密投资叙事吗？\n\n#Aptos #Crypto #QuantumComputing",
-      "author": {
-        "username": "WallSt_Radar",
-        "name": "华尔街雷达"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2127778094261895168/i40XuIUW_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 1
-      },
-      "kind": "真讨论",
-      "tags": [
-        "中文",
-        "技术向"
-      ]
-    },
-    {
-      "id": "2130710288907346293",
-      "url": "https://x.com/Lisheng99668/status/2130710288907346293",
-      "created_at": "2026-12-09T17:04:54.000Z",
-      "lang": "zh",
-      "text": "@Solomon_Nahhh ZEC 这波确实不跟大盘，隐私/后量子叙事撑起的反弹来得快去得也快；BTC 过 5 万它没过关键位，说明资金没往这儿流，该跑就跑是对的，别等叙事凉了再走。",
-      "author": {
-        "username": "Lisheng99668",
-        "name": "Marky li"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2109358112243318784/tDFOrlC1_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 0
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "中文",
-        "ZEC"
-      ]
-    },
-    {
-      "id": "2130710259006353572",
-      "url": "https://x.com/yuixjzu/status/2130710259006353572",
-      "created_at": "2026-12-09T17:04:47.000Z",
-      "lang": "zh",
-      "text": "@BazingaTrader @_FORAB 你比喻个鸡吧。不懂别瞎比喻。比特币和以太发都准备升级抗量子算法。  怎么叫癌症？ 这又不无解",
-      "author": {
-        "username": "yuixjzu",
-        "name": "yui"
-      },
-      "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 1
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "中文",
-        "BTC",
-        "ETH"
-      ]
-    },
-    {
-      "id": "2130710080886628367",
-      "url": "https://x.com/EDomontovich/status/2130710080886628367",
-      "created_at": "2026-12-09T17:04:04.000Z",
-      "lang": "en",
-      "text": "Solana Foundation announced a Post-Quantum Working Group on Dec 9, bringing wallet, infrastructure and security teams together to coordinate testing and migration. Asset security is targeted for March 2027; it is not live yet. https://t.co/WCtJVXS7e7",
-      "author": {
-        "username": "EDomontovich",
-        "name": "vander"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/1910093983683837952/_S0f4oph_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 1
-      },
-      "kind": "真讨论",
-      "tags": [
-        "en",
-        "SOL",
-        "技术向"
-      ]
-    },
-    {
-      "id": "2130709943334617283",
-      "url": "https://x.com/GoldisinMyVienz/status/2130709943334617283",
-      "created_at": "2026-12-09T17:03:31.000Z",
-      "lang": "en",
-      "text": "🚨 BREAKING: @SuiNetwork just went post-quantum on mainnet, and this is one of the biggest security upgrades we've seen from any major chain this year ⚛️🌊\n\n🔐 Sui is now securing user transactions with ML-DSA-65, the post-quantum signature standard set by NIST, the same U.S. https://t.co/tjjt8CQRhe https://t.co/n35Btn7oTK",
-      "author": {
-        "username": "GoldisinMyVienz",
-        "name": "CRYPTOGoD - XGOLD589"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/1980771214076338176/q078mrV9_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 27
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "en",
-        "SUI"
-      ]
-    },
-    {
-      "id": "2130709915488714822",
-      "url": "https://x.com/cryptociara6/status/2130709915488714822",
-      "created_at": "2026-12-09T17:03:25.000Z",
-      "lang": "en",
-      "text": "Honestly, this is the kind of crypto security update I like to see. 👀\n\nBinance is already working on its quantum-resistance plans, and there are some interesting things happening behind the scenes.\n\nThe cold wallet restructuring has started, and there's at least $10M set aside https://t.co/eRXLKRtLUe",
-      "author": {
-        "username": "cryptociara6",
-        "name": "crypto ciara"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/1776278704928256000/zZO4V8lo_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 5
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "en"
-      ]
-    },
-    {
-      "id": "2130709653558546534",
-      "url": "https://x.com/Bankless/status/2130709653558546534",
-      "created_at": "2026-12-09T17:02:22.000Z",
-      "lang": "en",
-      "text": "“The only reason why Bitcoin works is because no one's our friend.”\n\n@Rob1Ham on why Bitcoin could beat the rest of the internet to post-quantum security:\n\n“Bitcoin may very well be post-quantum secure activated before the rest of the internet is, by the end of next year. And how https://t.co/whhLlNj2Qh https://t.co/ofA5zMmYIy",
-      "author": {
-        "username": "Bankless",
-        "name": "Bankless"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/1998191195806457856/jUqKlV-e_normal.png",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 1053
-      },
-      "kind": "真讨论",
-      "tags": [
-        "en",
-        "BTC"
-      ]
-    },
-    {
-      "id": "2130709527859478894",
-      "url": "https://x.com/HaeunMaple/status/2130709527859478894",
-      "created_at": "2026-12-09T17:01:52.000Z",
-      "lang": "en",
-      "text": "Crypto’s quantum upgrade story has a missing source.\n\nAs of Dec 10, 2026, no verified NSA advisory has been found in official records, major news coverage or announcements from major crypto networks.\n\nChecks across government releases, news outlets and recent crypto discussions",
-      "author": {
-        "username": "HaeunMaple",
-        "name": "Haeun Maple"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2128689258638745600/0NiOrb38_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 8
-      },
-      "kind": "真讨论",
-      "tags": [
-        "en"
-      ]
-    },
-    {
-      "id": "2130709496196690423",
-      "url": "https://x.com/Enjoy_U_Self/status/2130709496196690423",
-      "created_at": "2026-12-09T17:01:45.000Z",
-      "lang": "en",
-      "text": "Every crypto primitive ships with an attacker model that has an expiration date. Post-quantum is not future debt - it is current debt most teams defer. The question is not whether it breaks but whether you patch before or after.",
-      "author": {
-        "username": "Enjoy_U_Self",
-        "name": "Self"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/1824120861609361408/UhjziNPh_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 0
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "en"
-      ]
-    },
-    {
-      "id": "2130709349215682682",
-      "url": "https://x.com/bcpham/status/2130709349215682682",
-      "created_at": "2026-12-09T17:01:10.000Z",
-      "lang": "en",
-      "text": "Bitcoin devs answered the quantum scare with a draft plan 🔐\n\nPer The Block, posted Monday (Dec 7): a new post-quantum output type built on SHRINCS, a hash-based signature scheme.\n\nA consortium incl. BlackRock + Coinbase pledged support.\n\nMove early or wait? $BTC",
-      "author": {
-        "username": "bcpham",
-        "name": "BabyWhaleTrades"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2119641091175489536/0yW81FMs_normal.jpg",
-      "metrics": {
-        "like_count": 0,
         "impression_count": 4
       },
       "kind": "真讨论",
       "tags": [
-        "en",
-        "BTC",
-        "技术向"
-      ]
-    },
-    {
-      "id": "2130709178075283571",
-      "url": "https://x.com/emcd_io/status/2130709178075283571",
-      "created_at": "2026-12-09T17:00:29.000Z",
-      "lang": "en",
-      "text": "What could quantum computing mean for the $BTC you mine?\n\nFrom BIP 360 to post-quantum experiments on Liquid, we explore what’s changing and why it matters to miners.\n\nRead our latest article on @CryptoSlate:\nhttps://t.co/m4peBkGTYo",
-      "author": {
-        "username": "emcd_io",
-        "name": "EMCD Mining Pool"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2059986266414874626/KPDPvGGd_normal.jpg",
-      "metrics": {
-        "like_count": 1,
-        "impression_count": 13
-      },
-      "kind": "真讨论",
-      "tags": [
-        "en",
+        "中文",
         "BTC"
       ]
     },
     {
-      "id": "2130709071451844796",
-      "url": "https://x.com/invity_io/status/2130709071451844796",
-      "created_at": "2026-12-09T17:00:03.000Z",
-      "lang": "en",
-      "text": "Our colleague @PavolRusnak (SatoshiLabs) mapped every post-quantum signature scheme for Bitcoin, from key sizes to how they'd actually run on hardware wallets. A clear look at what a post-quantum Bitcoin could look like. \n\nCheck it out here 👉 https://t.co/O11tQx7Zlq https://t.co/Bte89NZcI0",
-      "author": {
-        "username": "invity_io",
-        "name": "Invity.io"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2021549357020180480/d5Y2OOke_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 22
-      },
-      "kind": "真讨论",
-      "tags": [
-        "en",
-        "BTC",
-        "技术向"
-      ]
-    },
-    {
-      "id": "2130708044241924379",
-      "url": "https://x.com/iSm1le_/status/2130708044241924379",
-      "created_at": "2026-12-09T16:55:59.000Z",
+      "id": "2130717657725063636",
+      "url": "https://x.com/Zen_with_AI/status/2130717657725063636",
+      "created_at": "2026-12-09T17:34:11.000Z",
       "lang": "zh",
-      "text": "🚨 一台还没造出来的量子计算机，先让比特币跌到3年低点，再一句话把它送回5万美元——币价现在由论文摘要定价！\n\n事情不复杂，12月2日市场还在恐慌抛售，12月3日NSA一边催政府网络赶紧升级加密，一边又说没有即时威胁，多空各拿半句真话开火",
+      "text": "对比特币安全感兴趣的投资者，请关注这个行业协会，它从机构视角提供比特币安全、后量子、AI 方面的指导和信息。请关注 @BTCconsortium。创始成员是 @strategy、@BlackRock、@Blockstream、@DigitalAssets（富达数字资产）、@arkinvest、@galaxyhq、@coinbase、@blocks（Block）、@Anchorage。 https://t.co/5sN7gvWJWP",
       "author": {
-        "username": "iSm1le_",
-        "name": "泡泡大王"
+        "username": "Zen_with_AI",
+        "name": "山景城小路"
       },
-      "avatar": "https://pbs.twimg.com/profile_images/2106684890876084224/0joLTDJQ_normal.jpg",
+      "avatar": "https://pbs.twimg.com/profile_images/2079989283914674176/GoYkKUH2_normal.jpg",
       "metrics": {
         "like_count": 1,
-        "impression_count": 29
+        "impression_count": 203
       },
       "kind": "叙事/讨论",
       "tags": [
@@ -418,200 +535,103 @@
       ]
     },
     {
-      "id": "2130706521030004785",
-      "url": "https://x.com/SIAxiom/status/2130706521030004785",
-      "created_at": "2026-12-09T16:49:55.000Z",
+      "id": "2130717628830285963",
+      "url": "https://x.com/K2coinking/status/2130717628830285963",
+      "created_at": "2026-12-09T17:34:04.000Z",
       "lang": "zh",
-      "text": "谷歌啊谷歌，你这到底是在给币圈吃定心丸，还是在给币圈递病危通知书？\n\n谷歌量子团队的论文称，通过量子网络连接13台容错量子计算机，理论上21秒就能破解比特币的椭圆曲线私钥，但目前尚不存在这样的设备，因此暂无实际威胁。\n\n好家伙，重点是“目前”两个字！ https://t.co/lptxEeH8UE",
+      "text": "以太坊的抗量子时间表，摆在2027年。\n\n基金会把执行层后量子签名放进2027年一季度的Hegotá升级，年底完成签名升级，2029年推L3。12月8日已经跑了65,000个验证者的测试网。贝莱德给的是2029年，两家差两年。荒唐的是，一个管钱的比一个写代码的还急。",
       "author": {
-        "username": "SIAxiom",
-        "name": "SI Axiom"
+        "username": "K2coinking",
+        "name": "梭哈大帝"
       },
-      "avatar": "https://pbs.twimg.com/profile_images/2085049891085066240/NlFDQFC__normal.jpg",
+      "avatar": "https://pbs.twimg.com/profile_images/1740064838532173824/7kqSilAp_normal.jpg",
       "metrics": {
         "like_count": 0,
-        "impression_count": 44
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "中文",
-        "BTC"
-      ]
-    },
-    {
-      "id": "2130706474523615452",
-      "url": "https://x.com/qtc20protocol/status/2130706474523615452",
-      "created_at": "2026-12-09T16:49:44.000Z",
-      "lang": "zh",
-      "text": "铸造正式开启\n\nQNTC 铸造现已开放\n\n总量固定 21,000,000\n每份 1,000 QNTC — 0.0002 ETH\n一次交易，全部份额一次搞定\n无合约，纯铭文\n\n总量有限，先到先得\n\n你打算铸造多少份？\n\n#qtc20 #eth #quantum #QuantumComputing #PQC",
-      "author": {
-        "username": "qtc20protocol",
-        "name": "qtc20 Protocol"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2130312178024820736/TSbVv5c9_normal.jpg",
-      "metrics": {
-        "like_count": 1,
-        "impression_count": 6
-      },
-      "kind": "蹭热meme",
-      "tags": [
-        "中文",
-        "meme",
-        "铭文"
-      ]
-    },
-    {
-      "id": "2130705377054335444",
-      "url": "https://x.com/cccc2024cccc/status/2130705377054335444",
-      "created_at": "2026-12-09T16:45:23.000Z",
-      "lang": "zh",
-      "text": "谷歌的论文说，量子计算机 21 秒就能算出一把比特币私钥。比特币今天反而涨回了 5 万美元。两件事不矛盾：市场读的是后半句——这样的机器现在还不存在。\n\n论文是 Google Quantum AI 和瑞典 KTH 12/8 发的预印本，算的是：\n- 最多 13 台用量子链路连起来的超导量子计算机（或 37 台走普通网络）就够\n- 在下一个区块出来之前（平均 10 分钟）拿到私钥的概率 96.6%，单台是 61.4%\n- 打的是「已广播、还没确认」的交易：地址平时藏着公钥也没用，一花钱公钥就露出来，攻击者能抢先签一笔\n- 以太坊普通钱包用的是同一条曲线，也在范围内\n\n多说一句：作者之一 Craig Gidney 自己说，逻辑量子比特的数量和质量都还得大幅提升，这篇论文才会从「预警」变成「实用」；他猜易受攻击的系统会在攻击能用之前早早迁到后量子密码。Nic Carter 称这是「huge result」，但最低硬件门槛没变，眼下「not remotely practical」。真正变的是假设：以前默认得造一台巨型机，现在几台中等机器联网分摊也行，防守方的时间表得按这个重算。\n\n各家已经在动：比特币贡献者周一提了支持抗量子签名的新地址类型，Core 开发者目标 1 月底前出草案；Solana 今天成立后量子工作组，60 个创始成员（含 Coinbase、Binance、Circle），目标 2027 年 3 月 31 日前主网资产做到后量子保护。\n\n所以呢：\n- 拿着币的：别反复用已经暴露过公钥的地址，留意你的钱包什么时候支持新地址类型。\n- 看加密股的：Strategy、Coinbase、Robinhood 今天领涨，涨的是情绪修复。比特币年内仍跌超四成，量子这件事从「明天会不会出事」挪回了「迁移进度赶不赶得上」。\n\n出处：Google Quantum AI / KTH 预印本（12/8）；CoinDesk、Yahoo Finance 12/9",
-      "author": {
-        "username": "cccc2024cccc",
-        "name": "Hard Signal"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2066811804379131904/N5vVnCsa_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 43
+        "impression_count": 76
       },
       "kind": "真讨论",
       "tags": [
         "中文",
-        "BTC",
+        "ETH",
         "技术向"
-      ]
-    },
-    {
-      "id": "2130704965824041405",
-      "url": "https://x.com/xingpt/status/2130704965824041405",
-      "created_at": "2026-12-09T16:43:45.000Z",
-      "lang": "zh",
-      "text": "谷歌的“21 秒”量子计算论文，对比特币意味着什么？\n\n一、谷歌论文说了什么？为什么 21 秒很重要？\n\n12 月 8 日，谷歌量子 AI 团队与瑞典皇家理工学院的研究者发表论文，估算未来的量子计算机需要多久，才能从比特币公钥反推出私钥。按他们的模型，如果多台机器协作，而且提前做好准备，这段时间可以从约 5 分钟缩短到 21 秒。目前还没有机器公开展示过这种能力。\n\n为什么这几分钟很重要？假设你用一个此前没有公开过公钥的常见地址收款。等你花这笔 BTC 时，钱包会公开公钥和签名，让全网验证你有权花这笔钱。在交易被打包前，如果别人能从公钥算出私钥，他也能签署另一笔交易，试图把同一笔钱转走。\n\n比特币平均约 10 分钟出一个区块，实际间隔有长有短。按论文模型，如果计算需要约 5 分钟，赶在下一个区块前算完的概率约为 61%；如果只需 21 秒，概率就升到约 96%。\n\n论文的新意在于，研究者找到了用更多硬件缩短这段等待时间的方法。一部分运算可以在目标公钥出现之前做好，剩下的工作可以分配给多台容错量子计算机。按作者对高速超导硬件的假设，最多 13 台通过量子网络互联的机器，或最多 37 台通过普通通信网络协调的量子机器，都有望把公钥公开后的计算压到约 21 秒。\n\n二、比特币准备怎么应对？\n\n比特币开发者的行动比这篇论文更早。12 月 3 日，九位开发者宣布优先推进抗量子签名；12 月 7 日，初步设计公开。方案允许钱包用一种叫 SHRINCS 的方法签名，依靠比特币已经在用的 SHA-256 哈希函数来证明谁有权花钱。谷歌论文针对的是椭圆曲线，两种签名依赖不同的数学原理，因此论文里的方法无法直接用来破解 SHRINCS。\n\n难点在于怎么让全网用起来。新签名更大，会占用更多区块空间，钱包也要更新。开发者的目标是在 2027 年 1 月底提交草案，之后还要公开审查并争取网络采纳。即使升级启用，旧地址里的 BTC 也需要迁移，才能获得新方案的保护。\n\n三、量子计算机离“21 秒算出比特币私钥”还有多远？\n\n先分清两个数字。物理量子比特是硬件上实际存在的计算单元，容易出错。逻辑量子比特是把多个物理量子比特组合起来、经过纠错后，算法可以可靠使用的计算单元。两者之间没有固定换算比例，硬件的错误率和计算需要持续多久，都会影响纠错成本。\n\n谷歌 12 月论文采用的计算电路，每台机器约需 1,457 个逻辑量子比特。要把公钥公开后的计算压到 21 秒，量子网络方案估算需 13 台，普通网络方案需 37 台。按每台的电路规模简单相加，分别约为 1.9 万和 5.4 万个逻辑量子比特。\n\n参照谷歌此前对同类超导机器的估算，若要把破解时间压到 21 秒，13 台量子互联方案粗估需要约 650 万个物理量子比特，37 台普通互联方案约需 1,850 万个。因此谷歌12 月论文里这套“21 秒”系统，整组硬件大致需要千万级物理量子比特。\n\n那么今天量子计算的机器做到了什么规模呢？\n\n物理规模上，加州理工已经用激光排列并控制了约 6,100 个中性原子量子比特。\n\n逻辑规模上，Quantinuum 的 Helios 用 98 个物理量子比特演示了 48 个纠错逻辑量子比特；同一台机器实际运行一项量子傅里叶变换算法时，用到了最多 12 个逻辑量子比特。\n\n而控制几千个物理量子比特、运用数十个逻辑量子比特运算，离几千个逻辑比特进行长时间高速运算还差的很远。\n\n以 IBM 的公开路线图为参照，它计划在 2029 年推出具备 200 个逻辑量子比特的 Starling，到 2033 年或以后，再把单套系统扩展到 2,000 个逻辑量子比特。\n\n也就是说从 2026 年底算，如果路线图兑现，约七年或更久后，单机才会在比特数量上达到这篇论文要求的量级。\n而几十台机器的量子网络互联目前还难以估算时间表。",
-      "author": {
-        "username": "xingpt",
-        "name": "XinGPT🐶"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/1986773180636405760/yOB_jnuo_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 550
-      },
-      "kind": "真讨论",
-      "tags": [
-        "中文",
-        "BTC",
-        "技术向"
-      ]
-    },
-    {
-      "id": "2130703608211722348",
-      "url": "https://x.com/sol_jingou/status/2130703608211722348",
-      "created_at": "2026-12-09T16:38:21.000Z",
-      "lang": "zh",
-      "text": "🔥21 秒破私钥？别急！前提是集齐 13 台不存在的量子机！\n \n最近空头疯狂刷屏的量子末日梗，源头就是谷歌量子 AI 这篇研究！\n \n很多标题直接抓一句话疯狂渲染：\n破解比特币私钥，仅仅需要 21 秒！\n \n吓得一堆人恐慌抛售！\n \n但绝大多数人直接把最重要的前提全部吃掉了！\n \n论文写得清清楚楚！\n \n想要达成这恐怖的 21 秒，不是随便一台量子电脑就能搞定！\n \n硬性门槛直接拉满：\n \n第一，要 13 台高端容错量子计算机；\n第二，机器之间依靠量子网络协同联动；\n第三，整套架构、纠错、互联技术，现阶段全部都没有落地！\n \n不是把十三台机器摆在机房联网就行！\n \n是现在连这种级别的硬件原型，全世界都拿不出来！\n \n谷歌现在最强量子芯片也就 105 比特，跟论文设想里的巨兽完全不是一个次元！\n \n业内评估，摸到这套硬件门槛，最早都要等到 2030 年代以后，还仅仅只是有可能！\n \n划重点！\n \n21 秒是理论推演的结果，不是当下实战！\n \n条件全部在未来，不在现在！\n \n空头抓着半截结论到处放 FUD，拿遥远未来的理论可能性，吓唬当下市场！\n \n这波量子恐慌，水分直接拉满！\n \n当然，不是说量子风险永久消失！\n \n论文没有直接拍板说永远安全。\n \n只是把攻击代价、硬件门槛明明白白算出来了。\n \n风险在远方，不是现在马上砸过来的末日核弹。\n \n市场害怕的，从来不是风险本身，是被砍掉前提的惊悚标题！\n \n把前置条件藏起来，只放最吓人的那一句，恐慌直接起飞！\n \n现在真相摊开：\n \n想要 21 秒拿下私钥？\n \n先把 13 台顶级容错量子机 + 量子协同网络造出来再说！\n \n空头拿这个来砸盘，确实高兴太早了！\n \n刚好盘面已经给出反应！\n \n消息发酵之后，BTC 直接突破 50000，ETH 重回 1500 上方！\n \n量子恐慌最猛的那一波抛售，市场判断大概率已经过去了！\n \n长期后量子密码的叙事还在，提前布局没问题，但短期末日剧本，证伪！",
-      "author": {
-        "username": "sol_jingou",
-        "name": "阿布说币"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/1771566392590086144/4Yw0qpBI_normal.jpg",
-      "metrics": {
-        "like_count": 0,
-        "impression_count": 345
-      },
-      "kind": "真讨论",
-      "tags": [
-        "中文",
-        "BTC"
-      ]
-    },
-    {
-      "id": "2130701693654286378",
-      "url": "https://x.com/IssaBamok/status/2130701693654286378",
-      "created_at": "2026-12-09T16:30:44.000Z",
-      "lang": "fr",
-      "text": "Le quantique pourra falsifier toutes les signatures classiques. La PQC crée une preuve impossible à imiter, même pour un super-calculateur.\n\n #InterLink #ITLG #ITL https://t.co/oH5403GjBH",
-      "author": {
-        "username": "IssaBamok",
-        "name": "BAMOK Issa | Ambassadeur T3 🇹🇬"
-      },
-      "avatar": "https://pbs.twimg.com/profile_images/2096280144709382144/oncFi53L_normal.jpg",
-      "metrics": {
-        "like_count": 1,
-        "impression_count": 3
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "lang:fr",
-        "InterLink"
       ]
     }
   ],
   "filtered_out": [
     {
-      "id": "2130710314974904619",
-      "reason": "Google Cloud 企业 PQC / Health-ISAC，偏通用企业迁移，未落到加密货币",
-      "summary": "@HealthISAC 企业 PQC"
+      "id": "2130718492584272134",
+      "reason": "新 meme 喊单机器人：Post-Quantum Cat 显示 1 分钟币龄、已 2X、Trading automation",
+      "summary": "@SenatorLTD 喊单机器人"
     },
     {
-      "id": "2130709932953452969",
-      "reason": "抄底与 DCA 仓位帖，正文未见抗量子内容",
-      "summary": "@MarkPilipczuk 无关仓位帖"
+      "id": "2130720984302829987",
+      "reason": "色情引流帖，抗量子只是顺带一句",
+      "summary": "@donMarcsfona 色情引流"
     },
     {
-      "id": "2130709826691072423",
-      "reason": "Verge 项目沿革宣传，可见正文未写抗量子",
-      "summary": "@NetworkVerge 项目宣传"
+      "id": "2130725625266606576",
+      "reason": "与已保留的 @DidiDesilva $PQC 合约地址模板帖重复",
+      "summary": "@jirka_456 重复 CA 模板"
     },
     {
-      "id": "2130709587716173897",
-      "reason": "AI 攻防与固件扫描清单，未落到加密货币抗量子",
-      "summary": "@keithrull AI 安全清单"
+      "id": "2130723431612395826",
+      "reason": "与已保留的 @DidiDesilva $PQC 合约地址模板帖重复",
+      "summary": "@DJ_LoFoSho 重复 CA 模板"
     },
     {
-      "id": "2130709564207067590",
-      "reason": "综合加密新闻列表，可见条目未见抗量子",
-      "summary": "@Neome_com 新闻列表"
+      "id": "2130725109119791200",
+      "reason": "Lean PQC 模板化合约地址推广，非讨论",
+      "summary": "@free_Iran_2021 CA 模板"
     },
     {
-      "id": "2130709543701430641",
-      "reason": "NFT 项目清单，与抗量子加密叙事无关",
-      "summary": "@ah4alt NFT 清单"
+      "id": "2130724804047352039",
+      "reason": "Lean PQC 模板化合约地址推广，重复",
+      "summary": "@DJ_LoFoSho CA 模板重复"
     },
     {
-      "id": "2130709538013581791",
-      "reason": "私募市场简报，后量子只是顺带一句，不是加密货币抗量子讨论",
-      "summary": "@ColbFinance 私募简报"
+      "id": "2130725402779828424",
+      "reason": "Starknet L1 源码拆解，正文未见抗量子",
+      "summary": "@0xcrypto458579 无关技术帖"
     },
     {
-      "id": "2130709507806208399",
-      "reason": "VPN 产品宣传顺带写 Post-Quantum crypto，不是链上抗量子讨论",
-      "summary": "@VoidRouteVPN VPN 宣传"
+      "id": "2130724349166678179",
+      "reason": "InterLink 上所时间推测，正文未见抗量子",
+      "summary": "@Time_and_Trade 无关项目帖"
     },
     {
-      "id": "2130709071183642712",
-      "reason": "Lil Pump / 迷因币人物帖，正文未见抗量子",
-      "summary": "@Demaux 无关迷因"
-    },
-    {
-      "id": "2130701425344925984",
+      "id": "2130720608820367472",
       "reason": "只有短链接，无正文",
-      "summary": "@92tops 空帖"
+      "summary": "@SuiNetworkCN 空帖"
     },
     {
-      "id": "2130700926252142622",
-      "reason": "与 @AAAniulaile 另一条 BTC 反弹/谷歌量子论文帖几乎重复",
-      "summary": "@AAAniulaile 重复帖"
+      "id": "2130720242603282594",
+      "reason": "撸毛/空投回顾，正文未见抗量子",
+      "summary": "@7777chu 无关回顾"
     },
     {
-      "id": "2130703890471604413",
-      "reason": "币安广场邀约连麦，不是抗量子讨论本身",
-      "summary": "@Beca_bn 邀约帖"
+      "id": "2130714219171754376",
+      "reason": "企业 PQC 学习会，未落到加密货币抗量子",
+      "summary": "@DSCI_Connect 企业 PQC"
     },
     {
-      "id": "2130706644837536086",
-      "reason": "塞勒谈 AI 抢工作，量子只是陪衬，不是抗量子讨论",
-      "summary": "@explorewildwood AI/BTC 随笔"
+      "id": "2130719621091303499",
+      "reason": "股票/FPGA 企业后量子安全，不是链上抗量子讨论",
+      "summary": "@conluenty 企业/股票 PQC"
+    },
+    {
+      "id": "2130725964498051573",
+      "reason": "同一账号三条相同的 opeqio 推广回复",
+      "summary": "@pvninfo 重复推广"
+    },
+    {
+      "id": "2130724805741564257",
+      "reason": "仅一句 “post quantum crypto bro”，信息量过低",
+      "summary": "@covetrade 过短"
+    },
+    {
+      "id": "2130718602231976367",
+      "reason": "“恐慌是制造出来的”加链接，正文没有抗量子内容",
+      "summary": "@andyfeng2016 过短"
     }
   ]
 }
