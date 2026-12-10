@@ -564,29 +564,6 @@
       "tags": []
     },
     {
-      "id": "2130846410308452573",
-      "url": "https://x.com/Rinbow_777_777/status/2130846410308452573",
-      "text": "🚨 Bank of Spain: AI and quantum risks could disrupt payments\n\nReuters (Dec. 3): Spain's central bank says a quantum-related disruption to critical financial infrastructure could interrupt payments. NIST published post-quantum transition guidelines on Oct. 27.\n\nSpain's report https://t.co/IRTQ8Oq3Tw",
-      "created_at": "2026-12-10T02:05:48.000Z",
-      "lang": "und",
-      "author": {
-        "username": "Rinbow_777_777",
-        "name": "光",
-        "avatar": "https://pbs.twimg.com/profile_images/2040458887682555904/IO4LBIWT_normal.jpg",
-        "followers": 2556
-      },
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 28
-      },
-      "kind": "叙事/讨论",
-      "tags": []
-    },
-    {
       "id": "2130845766780412296",
       "url": "https://x.com/LarkDavisShorts/status/2130845766780412296",
       "text": "21 seconds. That's how fast Google Quantum AI researchers estimate a fleet of quantum computers could recover a bitcoin private key.\n\nThe paper, written with Sweden's KTH, says at most 13 quantum-networked machines, or 37 on classical networks, could get there on a fast superconducting architecture.\n\nWhy it matters:\n- A single primed machine would need about 292 seconds, per Decrypt\n- Splitting the work lifts the odds of an attack on a coin being spent, before the block confirms, from about 61% to about 96%\n- The authors say it brings that kind of \"on-spend\" attack to Ethereum for the first time\n\nNow the big if. None of these machines exist. The Bitcoin Security Consortium called it \"a theoretical resource estimate\" and said \"nothing changes for Bitcoin today.\"\n\nChosun Biz even credited th",
@@ -611,24 +588,42 @@
         "技术向",
         "lang:en"
       ]
-    }
-  ],
-  "filtered_out": [
+    },
     {
       "id": "2130844219690692841",
       "url": "https://x.com/PiliWaterBaby/status/2130844219690692841",
-      "reason": "索要助记词/私钥",
-      "text_excerpt": "21秒就能算出比特币私钥？？？\n\n谷歌刚发了篇论文，说13台量子计算机联手，理论上真能做到\n前提是每台都得有一千多个纠错后的逻辑量子比特，还得用量子网络连起来，只用普通网络就得37台\n现在已知的量子计算机，连一台达到这个要求的都没有\n\n不过真等这种机器造出来，这21秒就够跟一笔正在等确认的转账抢时间了\n按论文的估算，赶",
-      "lang": "zh"
+      "text": "21秒就能算出比特币私钥？？？\n\n谷歌刚发了篇论文，说13台量子计算机联手，理论上真能做到\n前提是每台都得有一千多个纠错后的逻辑量子比特，还得用量子网络连起来，只用普通网络就得37台\n现在已知的量子计算机，连一台达到这个要求的都没有\n\n不过真等这种机器造出来，这21秒就够跟一笔正在等确认的转账抢时间了\n按论文的估算，赶在原交易确认前算出私钥的概率，能到96%\n\n比特币换抗量子签名这事，真拖不起了",
+      "created_at": "2026-12-10T01:57:05.000Z",
+      "lang": "zh",
+      "author": {
+        "username": "PiliWaterBaby",
+        "name": "霹雳浇娃",
+        "avatar": "https://pbs.twimg.com/profile_images/2123748517785325568/TnRkE4ox_normal.jpg",
+        "followers": 2627
+      },
+      "metrics": {
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 12
+      },
+      "kind": "真讨论",
+      "tags": [
+        "中文",
+        "技术向"
+      ]
     }
   ],
+  "filtered_out": [],
   "stats": {
     "scanned": 69,
     "kept": 25,
-    "dropped": 1,
+    "dropped": 0,
     "by_lang": {
-      "und": 21,
-      "zh": 3,
+      "und": 20,
+      "zh": 4,
       "en": 1
     },
     "newer_than_previous": 69,
