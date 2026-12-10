@@ -1,366 +1,279 @@
 {
   "updated_at": "2026-12-10T10:13:00+08:00",
-  "updated_at_label": "2026-12-10 10:13 香港时间",
-  "query_summary": "Hourly multilang X scan: EN tech (post-quantum/PQC/quantum-resistant + crypto), CN required (抗量子/后量子/量子威胁 + 币/代币/空投), lang:zh boost, and other-lang ride-along (耐量子/양자내성/post-quantique/etc).",
+  "updated_at_label": "2026-12-10 10:13（香港时间）",
+  "query": "多语言抗量子/后量子：中文「抗量子」「后量子」+ EN PQC/post-quantum + 西/法/日/韩/越等；含真技术讨论与蹭热 meme。本轮 4 组检索去重 69 条，保留中文 12 条、其他非英 3 条。",
   "disclaimer": "自动索引（含中文等多语言）+ 规则过滤，非投资建议；未审计合约有风险。勿填私钥/助记词。",
+  "stats": {
+    "scanned": 69,
+    "kept": 25,
+    "dropped": 16,
+    "by_lang": {
+      "en": 10,
+      "zh": 12,
+      "vi": 2,
+      "es": 1
+    }
+  },
   "items": [
     {
       "id": "2130848233945797101",
       "url": "https://x.com/CyberZodiacCoin/status/2130848233945797101",
-      "text": "Jack Mallers Confirms — Phase 2: Threat Becomes Bitcoin’s Upgrade\nQuote from Jack Mallers: AI &amp; quantum risks are overblown; Bitcoin will become quantum-proof money.\n\n1. This matches Phase 2 in our cycle framework: after the Dec 5 low, the ecosystem rolls out post‑quantum https://t.co/T5GyxzSdGc",
       "created_at": "2026-12-10T02:13:02.000Z",
-      "lang": "und",
+      "lang": "en",
+      "text": "Jack Mallers Confirms — Phase 2: Threat Becomes Bitcoin’s Upgrade\nQuote from Jack Mallers: AI & quantum risks are overblown; Bitcoin will become quantum-proof money.\n\n1. This matches Phase 2 in our cycle framework: after the Dec 5 low, the ecosystem rolls out post‑quantum https://t.co/T5GyxzSdGc",
       "author": {
         "username": "CyberZodiacCoin",
-        "name": "CZCC",
-        "avatar": "https://pbs.twimg.com/profile_images/1932515677526503424/fgjrEpK1_normal.jpg",
-        "followers": 6264
+        "name": "CZCC"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/1932515677526503424/fgjrEpK1_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 0
-      },
-      "kind": "叙事/讨论",
-      "tags": []
-    },
-    {
-      "id": "2130848226513428916",
-      "url": "https://x.com/Creativeojisan2/status/2130848226513428916",
-      "text": "FOMC。\n今回の結果はビットコインにとってマイナス材料。\n\n・政策金利を0.25％引き上げ、4.00〜4.25％に。\n・インフレは依然として高い水準。\n・2027年も追加利上げを見込む参加者が大半。\n\n金融引き締めが続くとなれば、リスク資産には厳しい展開。BTCにとっても素直に歓迎できる結果ではない。",
-      "created_at": "2026-12-10T02:13:01.000Z",
-      "lang": "und",
-      "author": {
-        "username": "Creativeojisan2",
-        "name": "クリエイティブおじさん",
-        "avatar": "https://pbs.twimg.com/profile_images/2126337100811489280/s9tjTqlW_normal.jpg",
-        "followers": 83
-      },
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 1
+        "like_count": 0,
+        "impression_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
       "tags": [
-        "中文"
+        "en",
+        "BTC"
       ]
     },
     {
       "id": "2130848207416729955",
       "url": "https://x.com/tianyunzhanshen/status/2130848207416729955",
-      "text": "@SellerOfOptions Bitwise CIO 的这番话，直接扒开了大资金的底牌。人家根本不Care短线的涨跌，只关心量子计算能不能破解底层。只要抗量子升级成功，这波恐慌就是未来超级大牛市的催化剂。\n你眼里的黑天鹅，全是机构眼里的黄金坑！\n#BTC #Bitwise #量子计算 #CryptoMarket #华尔街",
       "created_at": "2026-12-10T02:12:56.000Z",
       "lang": "zh",
+      "text": "@SellerOfOptions Bitwise CIO 的这番话，直接扒开了大资金的底牌。人家根本不Care短线的涨跌，只关心量子计算能不能破解底层。只要抗量子升级成功，这波恐慌就是未来超级大牛市的催化剂。\n你眼里的黑天鹅，全是机构眼里的黄金坑！\n#BTC #Bitwise #量子计算 #CryptoMarket #华尔街",
       "author": {
         "username": "tianyunzhanshen",
-        "name": "天韵🔶BNB🦋",
-        "avatar": "https://pbs.twimg.com/profile_images/2017459256501669888/_7Mjhghh_normal.jpg",
-        "followers": 12683
+        "name": "天韵🔶BNB🦋"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2017459256501669888/_7Mjhghh_normal.jpg",
       "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 1
+        "like_count": 1,
+        "impression_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
       "tags": [
-        "中文"
+        "中文",
+        "BTC"
       ]
     },
     {
       "id": "2130848178752623045",
       "url": "https://x.com/ODG_pump/status/2130848178752623045",
-      "text": "Q-Day is coming for everybody...\n\nBitcoin: 😱 PANIC\n$NOID: 😎 CHILL\n\nQuantum-resistant. Signature-free. Built different.\n\nWhile they worry about 37 quantum computers, we already sipping on the beach. 🏖️\n\n$NOID https://t.co/CLlBz5Xqlf",
       "created_at": "2026-12-10T02:12:49.000Z",
-      "lang": "und",
+      "lang": "en",
+      "text": "Q-Day is coming for everybody...\n\nBitcoin: 😱 PANIC\n$NOID: 😎 CHILL\n\nQuantum-resistant. Signature-free. Built different.\n\nWhile they worry about 37 quantum computers, we already sipping on the beach. 🏖️\n\n$NOID https://t.co/CLlBz5Xqlf",
       "author": {
         "username": "ODG_pump",
-        "name": "Mr ODG",
-        "avatar": "https://pbs.twimg.com/profile_images/2128512958955130880/bv2gGAu8_normal.png",
-        "followers": 641
+        "name": "Mr ODG"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2128512958955130880/bv2gGAu8_normal.png",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 1
+        "like_count": 0,
+        "impression_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "蹭热meme",
       "tags": [
-        "meme"
+        "en",
+        "meme",
+        "BTC"
       ]
     },
     {
       "id": "2130848061727343098",
       "url": "https://x.com/OxD_DGL/status/2130848061727343098",
-      "text": "@Brainrot_Labs Fed hiking into 2027 while Google says cracking BTC needs 13 quantum machines. ETH already in full post-quantum mode. \nBTC holding $50k suggests markets are pricing the prep, not the panic.",
       "created_at": "2026-12-10T02:12:21.000Z",
-      "lang": "und",
+      "lang": "en",
+      "text": "@Brainrot_Labs Fed hiking into 2027 while Google says cracking BTC needs 13 quantum machines. ETH already in full post-quantum mode. \nBTC holding $50k suggests markets are pricing the prep, not the panic.",
       "author": {
         "username": "OxD_DGL",
-        "name": "DGL",
-        "avatar": "https://pbs.twimg.com/profile_images/2082587397884108800/kuOqRTsO_normal.jpg",
-        "followers": 3622
+        "name": "DGL"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2082587397884108800/kuOqRTsO_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 0
+        "like_count": 0,
+        "impression_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
-      "tags": []
+      "tags": [
+        "en",
+        "BTC",
+        "ETH"
+      ]
     },
     {
       "id": "2130847992320233624",
       "url": "https://x.com/Tesla_Optimus_K/status/2130847992320233624",
-      "text": "NSA said rush post-quantum crypto. Nobody said by when.\n\nOn Dec 2 the NSA told everyone to \"immediately accelerate\" the shift to post-quantum cryptography, citing secret AI findings. OpenAI and Anthropic jointly said they'd found weaknesses in some of the crypto that protects the https://t.co/H9lu3jHxVd",
       "created_at": "2026-12-10T02:12:05.000Z",
-      "lang": "und",
+      "lang": "en",
+      "text": "NSA said rush post-quantum crypto. Nobody said by when.\n\nOn Dec 2 the NSA told everyone to \"immediately accelerate\" the shift to post-quantum cryptography, citing secret AI findings. OpenAI and Anthropic jointly said they'd found weaknesses in some of the crypto that protects the https://t.co/H9lu3jHxVd",
       "author": {
         "username": "Tesla_Optimus_K",
-        "name": "Tesla_Optimus",
-        "avatar": "https://pbs.twimg.com/profile_images/1978753480224575488/YJ-NXDtP_normal.jpg",
-        "followers": 6356
+        "name": "Tesla_Optimus"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/1978753480224575488/YJ-NXDtP_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 4
+        "like_count": 0,
+        "impression_count": 4,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
       "tags": [
-        "中文"
+        "en"
       ]
     },
     {
       "id": "2130847857917702297",
       "url": "https://x.com/tokenticker/status/2130847857917702297",
-      "text": "@TheCrypto_News This is the part of the $ETH story that gets overlooked in the price action — Vitalik pushing to harden the block structure and state tree to SHA3-384 is Ethereum getting serious about post-quantum security before it has to. I covered $ETH's December crash and that upgrade angle",
       "created_at": "2026-12-10T02:11:33.000Z",
-      "lang": "und",
+      "lang": "en",
+      "text": "@TheCrypto_News This is the part of the $ETH story that gets overlooked in the price action — Vitalik pushing to harden the block structure and state tree to SHA3-384 is Ethereum getting serious about post-quantum security before it has to. I covered $ETH's December crash and that upgrade angle",
       "author": {
         "username": "tokenticker",
-        "name": "DecodedWealth",
-        "avatar": "https://pbs.twimg.com/profile_images/2115969300095750144/vZmmRDgV_normal.jpg",
-        "followers": 54
+        "name": "DecodedWealth"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2115969300095750144/vZmmRDgV_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 2
+        "like_count": 0,
+        "impression_count": 2,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
-      "tags": []
+      "tags": [
+        "en",
+        "ETH"
+      ]
     },
     {
       "id": "2130847798761496804",
       "url": "https://x.com/chenfuhe072/status/2130847798761496804",
-      "text": "@feifan7686 伯里和芒格的话听听就行，量子计算机真能破钱包还得等好几年呢。以前大佬们唱空的时候多了，比特币不也扛过来了？别被带节奏自己吓自己。",
       "created_at": "2026-12-10T02:11:19.000Z",
       "lang": "zh",
+      "text": "@feifan7686 伯里和芒格的话听听就行，量子计算机真能破钱包还得等好几年呢。以前大佬们唱空的时候多了，比特币不也扛过来了？别被带节奏自己吓自己。",
       "author": {
         "username": "chenfuhe072",
-        "name": "web3盒子（互）",
-        "avatar": "https://pbs.twimg.com/profile_images/2083258763495329792/V5uDzBZq_normal.jpg",
-        "followers": 981
+        "name": "web3盒子（互）"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2083258763495329792/V5uDzBZq_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 1
+        "like_count": 0,
+        "impression_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
       "tags": [
-        "中文"
+        "中文",
+        "BTC"
       ]
     },
     {
       "id": "2130847687587037551",
       "url": "https://x.com/HonestDeveloped/status/2130847687587037551",
-      "text": "HOLY FUCK. 83 of the biggest organizations in crypto just signed a joint letter committing to a post-quantum future.\n\nCoinbase, PayPal, Phantom, MetaMask, Ripple, a16z, Paradigm, Jito, Moonshot and even the Solana Policy Institute are ALL on it.\n\nThey're committing to developing https://t.co/znim4Cz2zl",
       "created_at": "2026-12-10T02:10:52.000Z",
-      "lang": "und",
+      "lang": "en",
+      "text": "HOLY FUCK. 83 of the biggest organizations in crypto just signed a joint letter committing to a post-quantum future.\n\nCoinbase, PayPal, Phantom, MetaMask, Ripple, a16z, Paradigm, Jito, Moonshot and even the Solana Policy Institute are ALL on it.\n\nThey're committing to developing https://t.co/znim4Cz2zl",
       "author": {
         "username": "HonestDeveloped",
-        "name": "Honest Developments Inc.",
-        "avatar": "https://pbs.twimg.com/profile_images/2122111972321689600/HWADbgAW_normal.jpg",
-        "followers": 445
+        "name": "Honest Developments Inc."
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2122111972321689600/HWADbgAW_normal.jpg",
       "metrics": {
-        "likes": 1,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 221
+        "like_count": 1,
+        "impression_count": 221,
+        "reply_count": 1,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
-      "tags": []
-    },
-    {
-      "id": "2130847659699355892",
-      "url": "https://x.com/GOJIPOWER/status/2130847659699355892",
-      "text": "Five things from today, with the number that makes each one checkable.\n\nRates. The December 9 FOMC raised 25bp and the dot plot carries the hiking path into 2027. Bitcoin and Ethereum both rallied intraday and gave it back. The mechanism is boring and real: a higher real-rate",
-      "created_at": "2026-12-10T02:10:45.000Z",
-      "lang": "und",
-      "author": {
-        "username": "GOJIPOWER",
-        "name": "GOJIPOWER",
-        "avatar": "https://pbs.twimg.com/profile_images/1919831628999970816/9sBNn0J8_normal.jpg",
-        "followers": 833
-      },
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 12
-      },
-      "kind": "叙事/讨论",
-      "tags": []
+      "tags": [
+        "en",
+        "SOL"
+      ]
     },
     {
       "id": "2130847557672640752",
       "url": "https://x.com/vantor0x/status/2130847557672640752",
-      "text": "@Jman369420 testing pqc on devnet before anyone even asks is very solana",
       "created_at": "2026-12-10T02:10:21.000Z",
-      "lang": "und",
+      "lang": "en",
+      "text": "@Jman369420 testing pqc on devnet before anyone even asks is very solana",
       "author": {
         "username": "vantor0x",
-        "name": "vantor",
-        "avatar": "https://pbs.twimg.com/profile_images/2128067176246456320/zqpy8nW7_normal.jpg",
-        "followers": 4
+        "name": "vantor"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2128067176246456320/zqpy8nW7_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 1
+        "like_count": 0,
+        "impression_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
-      "kind": "叙事/讨论",
-      "tags": []
-    },
-    {
-      "id": "2130847532947533974",
-      "url": "https://x.com/FromCoffeeToBTC/status/2130847532947533974",
-      "text": "We settled 1,000 sats over one controlled Lightning hop. We also built a green lock into Next Block Rewards so you can see the verified key exchange for a balance check. Here is what we learned and what we are bringing to the app. https://t.co/9Wn2Wxrmso",
-      "created_at": "2026-12-10T02:10:15.000Z",
-      "lang": "und",
-      "author": {
-        "username": "FromCoffeeToBTC",
-        "name": "Michael Martin⚡️🍊💊",
-        "avatar": "https://pbs.twimg.com/profile_images/1876339148950474753/_qJoeWd1_normal.jpg",
-        "followers": 363
-      },
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 1,
-        "bookmarks": 0,
-        "impressions": 5
-      },
-      "kind": "叙事/讨论",
-      "tags": []
+      "kind": "真讨论",
+      "tags": [
+        "en",
+        "技术向",
+        "SOL"
+      ]
     },
     {
       "id": "2130847390131429723",
       "url": "https://x.com/thestonyground/status/2130847390131429723",
-      "text": "@qilinxiongdi 谷歌这篇论文最有意思的是后半句：要 21 秒破解比特币密钥，得 13 台互相连着的量子计算机，而这种机器现在一台都没有。我看短期回调跟量子威胁没啥关系，纯粹是涨太快之后多头先落袋为安。",
       "created_at": "2026-12-10T02:09:41.000Z",
-      "lang": "und",
+      "lang": "zh",
+      "text": "@qilinxiongdi 谷歌这篇论文最有意思的是后半句：要 21 秒破解比特币密钥，得 13 台互相连着的量子计算机，而这种机器现在一台都没有。我看短期回调跟量子威胁没啥关系，纯粹是涨太快之后多头先落袋为安。",
       "author": {
         "username": "thestonyground",
-        "name": "StonyGround",
-        "avatar": "https://pbs.twimg.com/profile_images/698871363251994629/oIlVhnxD_normal.jpg",
-        "followers": 860
+        "name": "StonyGround"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/698871363251994629/oIlVhnxD_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 1
+        "like_count": 0,
+        "impression_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
-      "kind": "真讨论",
+      "kind": "叙事/讨论",
       "tags": [
         "中文",
-        "技术向"
-      ]
-    },
-    {
-      "id": "2130847380543320064",
-      "url": "https://x.com/Jelly20210820/status/2130847380543320064",
-      "text": "https://t.co/IlkWCg8NSh",
-      "created_at": "2026-12-10T02:09:39.000Z",
-      "lang": "und",
-      "author": {
-        "username": "Jelly20210820",
-        "name": "Jelly",
-        "avatar": "https://pbs.twimg.com/profile_images/1609896931538661377/YpXcmiUm_normal.jpg",
-        "followers": 771
-      },
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 42
-      },
-      "kind": "蹭热meme",
-      "tags": [
-        "meme",
-        "中文"
+        "BTC"
       ]
     },
     {
       "id": "2130847250175947057",
       "url": "https://x.com/tianyunzhanshen/status/2130847250175947057",
-      "text": "@SellerOfOptions 说真的，如果到了 2027 年，真的没有出现能破解密码的量子计算机，那现在这波炒作算不算是个笑话？#交易策略 #币圈",
       "created_at": "2026-12-10T02:09:08.000Z",
       "lang": "zh",
+      "text": "@SellerOfOptions 说真的，如果到了 2027 年，真的没有出现能破解密码的量子计算机，那现在这波炒作算不算是个笑话？#交易策略 #币圈",
       "author": {
         "username": "tianyunzhanshen",
-        "name": "天韵🔶BNB🦋",
-        "avatar": "https://pbs.twimg.com/profile_images/2017459256501669888/_7Mjhghh_normal.jpg",
-        "followers": 12683
+        "name": "天韵🔶BNB🦋"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2017459256501669888/_7Mjhghh_normal.jpg",
       "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 3
+        "like_count": 1,
+        "impression_count": 3,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
       "tags": [
@@ -370,263 +283,419 @@
     {
       "id": "2130847198233743825",
       "url": "https://x.com/Shelli9357/status/2130847198233743825",
-      "text": "Trend quantum vẫn chưa hạ nhiệt.\n\nCT đang bàn nhiều về post-quantum Pepe với việc lấy meme ếch kinh điển của crypto gắn với nỗi sợ lượng tử, tạo thành loạt memecoin $QEPE đang chiếm sóng.\n\nTrend nào nóng, Pepe cũng có mặt. https://t.co/gVGHCrMbiZ",
       "created_at": "2026-12-10T02:08:55.000Z",
-      "lang": "und",
+      "lang": "vi",
+      "text": "Trend quantum vẫn chưa hạ nhiệt.\n\nCT đang bàn nhiều về post-quantum Pepe với việc lấy meme ếch kinh điển của crypto gắn với nỗi sợ lượng tử, tạo thành loạt memecoin $QEPE đang chiếm sóng.\n\nTrend nào nóng, Pepe cũng có mặt. https://t.co/gVGHCrMbiZ",
       "author": {
         "username": "Shelli9357",
-        "name": "Shelli",
-        "avatar": "https://pbs.twimg.com/profile_images/2094049827600662528/7vGlji8q_normal.jpg",
-        "followers": 8836
+        "name": "Shelli"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2094049827600662528/7vGlji8q_normal.jpg",
       "metrics": {
-        "likes": 3,
-        "replies": 2,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 40
+        "like_count": 3,
+        "impression_count": 40,
+        "reply_count": 2,
+        "repost_count": 0,
+        "quote_count": 0
       },
-      "kind": "叙事/讨论",
-      "tags": []
+      "kind": "蹭热meme",
+      "tags": [
+        "vi",
+        "lang:vi",
+        "meme"
+      ]
     },
     {
       "id": "2130847064674418785",
       "url": "https://x.com/ETH_Daily/status/2130847064674418785",
-      "text": "🚨 Ethereum Takes a Major Step Toward Quantum-Resistant Security\n\nThe Ethereum Foundation has released the leanSPHINCS post-quantum signature specification, giving wallet and client developers a concrete framework to test ahead of the Hegotá upgrade.\n\nKey highlights:\n&gt; https://t.co/eU1i6Gbq4f",
       "created_at": "2026-12-10T02:08:24.000Z",
-      "lang": "und",
+      "lang": "en",
+      "text": "🚨 Ethereum Takes a Major Step Toward Quantum-Resistant Security\n\nThe Ethereum Foundation has released the leanSPHINCS post-quantum signature specification, giving wallet and client developers a concrete framework to test ahead of the Hegotá upgrade.\n\nKey highlights:\n> https://t.co/eU1i6Gbq4f",
       "author": {
         "username": "ETH_Daily",
-        "name": "Ethereum Daily",
-        "avatar": "https://pbs.twimg.com/profile_images/1765601872327634944/Hjzfq5bg_normal.jpg",
-        "followers": 97418
+        "name": "Ethereum Daily"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/1765601872327634944/Hjzfq5bg_normal.jpg",
       "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 616
+        "like_count": 1,
+        "impression_count": 616,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "真讨论",
       "tags": [
-        "技术向"
-      ]
-    },
-    {
-      "id": "2130847032235708863",
-      "url": "https://x.com/tianyunzhanshen/status/2130847032235708863",
-      "text": "现在的币圈太割裂了：\n散户：量子计算机要来了，快跑啊！\nSolana：兄弟们（Tether/Coinbase），跟我组队抗量子！\nV神：别吵，我在规划以太坊下一个一百年。😂\n\n你以为大家都在同一个赌场里玩，其实人家早就开始修避难所了。\n#BTC #Crypto #韭菜日常 #ETH https://t.co/1tuIBna6ge",
-      "created_at": "2026-12-10T02:08:16.000Z",
-      "lang": "und",
-      "author": {
-        "username": "tianyunzhanshen",
-        "name": "天韵🔶BNB🦋",
-        "avatar": "https://pbs.twimg.com/profile_images/2017459256501669888/_7Mjhghh_normal.jpg",
-        "followers": 12683
-      },
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 11
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "中文"
+        "en",
+        "技术向",
+        "ETH"
       ]
     },
     {
       "id": "2130846991437778984",
       "url": "https://x.com/Cabiiakharl/status/2130846991437778984",
-      "text": "12月10日隔夜重要动态一览\n\n21:00-7:00关键词：Hyperliquid、加息、沃伦、后量子 \n\n 1.美联储如期加息25个基点；  \n\n2.比特币市值重新站上1万亿美元；  \n\n3.Hyperliquid将XPL最大杠杆下调至5倍；  \n\n4.沃伦呼吁沃什公布跟特朗普的通话内容； https://t.co/ojVESWiOA2",
       "created_at": "2026-12-10T02:08:06.000Z",
-      "lang": "und",
+      "lang": "zh",
+      "text": "12月10日隔夜重要动态一览\n\n21:00-7:00关键词：Hyperliquid、加息、沃伦、后量子 \n\n 1.美联储如期加息25个基点；  \n\n2.比特币市值重新站上1万亿美元；  \n\n3.Hyperliquid将XPL最大杠杆下调至5倍；  \n\n4.沃伦呼吁沃什公布跟特朗普的通话内容； https://t.co/ojVESWiOA2",
       "author": {
         "username": "Cabiiakharl",
-        "name": "Kitty的元宝",
-        "avatar": "https://pbs.twimg.com/profile_images/2127226145758380032/Yu3VyRFK_normal.jpg",
-        "followers": 317
+        "name": "Kitty的元宝"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2127226145758380032/Yu3VyRFK_normal.jpg",
       "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 12
+        "like_count": 1,
+        "impression_count": 12,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
       "tags": [
-        "中文"
+        "中文",
+        "BTC"
       ]
     },
     {
       "id": "2130846987348254836",
       "url": "https://x.com/coleswith888/status/2130846987348254836",
-      "text": "后量子签名很难只代表去中心化的项目，比如比特币和以太坊\n对于中心化项目影响很小，举例：\n以太坊全网验证者90万、\nBNB验证者45个，\n如果升级后量子签名，需要扩容区块空间，协调升级90万容易，还是通知45个人设备升级简单\n这就是为什么黑客盗的资产都是比特币和以太坊的原因，中心化的可以随时撤销",
       "created_at": "2026-12-10T02:08:05.000Z",
-      "lang": "und",
+      "lang": "zh",
+      "text": "后量子签名很难只代表去中心化的项目，比如比特币和以太坊\n对于中心化项目影响很小，举例：\n以太坊全网验证者90万、\nBNB验证者45个，\n如果升级后量子签名，需要扩容区块空间，协调升级90万容易，还是通知45个人设备升级简单\n这就是为什么黑客盗的资产都是比特币和以太坊的原因，中心化的可以随时撤销",
       "author": {
         "username": "coleswith888",
-        "name": "Tesla",
-        "avatar": "https://pbs.twimg.com/profile_images/2128303247131922432/3ETVkfIs_normal.jpg",
-        "followers": 251
+        "name": "Tesla"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2128303247131922432/3ETVkfIs_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 13
+        "like_count": 0,
+        "impression_count": 13,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "叙事/讨论",
       "tags": [
-        "中文"
+        "中文",
+        "BTC",
+        "ETH"
       ]
     },
     {
-      "id": "2130846936655900735",
-      "url": "https://x.com/0xRicher8/status/2130846936655900735",
-      "text": "今日主题：美联储加息25基点，ETF连续两天流入，HOLD Act应对分叉，Cboe联手Ondo，加元稳定币上Tempo\n\n1）美联储 12 月 9 日 12 比 0 加息 25 个基点，利率区间升到 4%–4.25%。点阵图里 2027 年底的中值从 9 月的 4.1% 上调到 4.6%，意味着明年还可能继续加。BTC 过去 24 小时在 Coinbase 最高",
-      "created_at": "2026-12-10T02:07:53.000Z",
-      "lang": "und",
-      "author": {
-        "username": "0xRicher8",
-        "name": "0xRicher",
-        "avatar": "https://pbs.twimg.com/profile_images/1663147890045517826/aEXguYAC_normal.jpg",
-        "followers": 627
-      },
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 13
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "中文"
-      ]
-    },
-    {
-      "id": "2130846731785126163",
-      "url": "https://x.com/hellosuoha/status/2130846731785126163",
-      "text": "12.10梭哈晨报：\n\n市场的一致性还是很强的啊，尤其是新闻交易对于币圈还是挺抓马的，这个达子直接插到山底下，这也是我没想到的事情；\n\n1. $BTC 久违的50000，然后又被兄弟们给直接空回49000下方了，多空大战？\n\n2. $ETH 跟着大饼走，表现还可以；\n\n3. $SOL 表现最弱的，基本上涨幅都跌完了； https://t.co/Pl6TdLKSYo",
-      "created_at": "2026-12-10T02:07:04.000Z",
-      "lang": "und",
-      "author": {
-        "username": "hellosuoha",
-        "name": "梭教授说",
-        "avatar": "https://pbs.twimg.com/profile_images/1937899711350104064/3oRnBU5t_normal.jpg",
-        "followers": 186815
-      },
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 607
-      },
-      "kind": "叙事/讨论",
-      "tags": [
-        "中文"
-      ]
-    },
-    {
-      "id": "2130846549286715567",
-      "url": "https://x.com/CryptosR_Us/status/2130846549286715567",
-      "text": "ETF money is coming back into Bitcoin after six weeks of outflows.\n\n$50K is the level to watch. Leverage is building fast, so here's what needs to happen next: https://t.co/cNCEW7C2Ka",
-      "created_at": "2026-12-10T02:06:21.000Z",
-      "lang": "und",
-      "author": {
-        "username": "CryptosR_Us",
-        "name": "CryptosRus",
-        "avatar": "https://pbs.twimg.com/profile_images/2049951567957147648/aPLjYQcQ_normal.jpg",
-        "followers": 299353
-      },
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 1,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 2455
-      },
-      "kind": "叙事/讨论",
-      "tags": []
-    },
-    {
-      "id": "2130845766780412296",
-      "url": "https://x.com/LarkDavisShorts/status/2130845766780412296",
-      "text": "21 seconds. That's how fast Google Quantum AI researchers estimate a fleet of quantum computers could recover a bitcoin private key.\n\nThe paper, written with Sweden's KTH, says at most 13 quantum-networked machines, or 37 on classical networks, could get there on a fast superconducting architecture.\n\nWhy it matters:\n- A single primed machine would need about 292 seconds, per Decrypt\n- Splitting the work lifts the odds of an attack on a coin being spent, before the block confirms, from about 61% to about 96%\n- The authors say it brings that kind of \"on-spend\" attack to Ethereum for the first time\n\nNow the big if. None of these machines exist. The Bitcoin Security Consortium called it \"a theoretical resource estimate\" and said \"nothing changes for Bitcoin today.\"\n\nChosun Biz even credited th",
-      "created_at": "2026-12-10T02:03:14.000Z",
+      "id": "2130846410308452573",
+      "url": "https://x.com/Rinbow_777_777/status/2130846410308452573",
+      "created_at": "2026-12-10T02:05:48.000Z",
       "lang": "en",
+      "text": "🚨 Bank of Spain: AI and quantum risks could disrupt payments\n\nReuters (Dec. 3): Spain's central bank says a quantum-related disruption to critical financial infrastructure could interrupt payments. NIST published post-quantum transition guidelines on Oct. 27.\n\nSpain's report https://t.co/IRTQ8Oq3Tw",
       "author": {
-        "username": "LarkDavisShorts",
-        "name": "The Lark Davis Show",
-        "avatar": "https://pbs.twimg.com/profile_images/2100149856925110273/G9elh4Gb_normal.jpg",
-        "followers": 8300
+        "username": "Rinbow_777_777",
+        "name": "光"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2040458887682555904/IO4LBIWT_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 99
+        "like_count": 0,
+        "impression_count": 28,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
-      "kind": "真讨论",
+      "kind": "叙事/讨论",
       "tags": [
-        "技术向",
-        "lang:en"
+        "en"
       ]
     },
     {
-      "id": "2130844219690692841",
-      "url": "https://x.com/PiliWaterBaby/status/2130844219690692841",
-      "text": "21秒就能算出比特币私钥？？？\n\n谷歌刚发了篇论文，说13台量子计算机联手，理论上真能做到\n前提是每台都得有一千多个纠错后的逻辑量子比特，还得用量子网络连起来，只用普通网络就得37台\n现在已知的量子计算机，连一台达到这个要求的都没有\n\n不过真等这种机器造出来，这21秒就够跟一笔正在等确认的转账抢时间了\n按论文的估算，赶在原交易确认前算出私钥的概率，能到96%\n\n比特币换抗量子签名这事，真拖不起了",
-      "created_at": "2026-12-10T01:57:05.000Z",
-      "lang": "zh",
+      "id": "2130846401676398863",
+      "url": "https://x.com/CoinPostToday/status/2130846401676398863",
+      "created_at": "2026-12-10T02:05:46.000Z",
+      "lang": "en",
+      "text": "🚨INSIGHT: The Ethereum Foundation (@ethereum) is intensifying its efforts to defend the network against potential future quantum computing attacks.\n\nIt is targeting a Q1 2027 mainnet rollout for the Hegotá upgrade as part of its security strategy.\n\nThe initiative reflects https://t.co/o7feZIDYiu",
       "author": {
-        "username": "PiliWaterBaby",
-        "name": "霹雳浇娃",
-        "avatar": "https://pbs.twimg.com/profile_images/2123748517785325568/TnRkE4ox_normal.jpg",
-        "followers": 2627
+        "username": "CoinPostToday",
+        "name": "CoinPost Today"
       },
+      "avatar": "https://pbs.twimg.com/profile_images/2126145462021541888/QzofuT6U_normal.jpg",
       "metrics": {
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "impressions": 12
+        "like_count": 1,
+        "impression_count": 239,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "en",
+        "ETH"
+      ]
+    },
+    {
+      "id": "2130846329802719513",
+      "url": "https://x.com/mayrodz02/status/2130846329802719513",
+      "created_at": "2026-12-10T02:05:28.000Z",
+      "lang": "es",
+      "text": "Si te está llamando la atención la narrativa de seguridad post-cuántica del mundo crypto este 2026, debes saber que no todos los proyectos estan en el mismo saco.\n\n​Preparar la criptografía lleva años, Pero la realidad es que las redes no están en peligro por ahora. Estos son los",
+      "author": {
+        "username": "mayrodz02",
+        "name": "MayRodz"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/1512181710909280267/TbWVO9ir_normal.png",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 2,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "es",
+        "lang:es"
+      ]
+    },
+    {
+      "id": "2130846252166521029",
+      "url": "https://x.com/jingouwang888/status/2130846252166521029",
+      "created_at": "2026-12-10T02:05:10.000Z",
+      "lang": "zh",
+      "text": "说说 ethereum:0xca14007eff0db1f8135f4c25b34de49ab0d42766 \n1、技术叙事在升级（L2 → 抗量子 L1 + 开源代码），商业基本面在降级（TVL 3,250 万、月费 21 万、周活 2.9 万、旗舰协议出走）。 价格 7 日 +74% 由 Upbit 韩元上币与空头回补完成，12/6 见顶后已回撤",
+      "author": {
+        "username": "jingouwang888",
+        "name": "狗哥"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/1933348269335457795/w_6TXVz7_normal.jpg",
+      "metrics": {
+        "like_count": 1,
+        "impression_count": 76,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 1
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "中文",
+        "ETH",
+        "含合约地址"
+      ]
+    },
+    {
+      "id": "2130846023165558910",
+      "url": "https://x.com/Prophyqpx/status/2130846023165558910",
+      "created_at": "2026-12-10T02:04:15.000Z",
+      "lang": "zh",
+      "text": "比特币周六跌到约 40,875 美元，周日反弹约 7%，周一回到约 47,342 美元。\n\n① 导火索：NSA 的后量子警告，周五爆仓超过 45 亿美元\n② 转折：Anthropic 和 OpenAI 出面澄清，周日反弹约 7%\n③ 接下来：11 月 CPI 12 月 10 日公布\n\n你觉得这次反弹能撑过这周吗？",
+      "author": {
+        "username": "Prophyqpx",
+        "name": "Prophy"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2129921070170025984/qxlIFXXi_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "中文",
+        "BTC"
+      ]
+    },
+    {
+      "id": "2130845844840820805",
+      "url": "https://x.com/dyyFree/status/2130845844840820805",
+      "created_at": "2026-12-10T02:03:33.000Z",
+      "lang": "zh",
+      "text": "83 家加密行业企业，开始联手应对量子计算威胁。\n\nCoinbase、PayPal、Ripple、Kraken 等参与其中，承诺支持抗量子技术研究，并制定迁移路线图。\n\n这件事的意义不在于量子计算明天就能破解比特币，而在于行业开始把它当成必须提前解决的基础设施问题。",
+      "author": {
+        "username": "dyyFree",
+        "name": "DY One"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2128034126716715008/UunYkNg5_normal.png",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 7,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "中文",
+        "BTC"
+      ]
+    },
+    {
+      "id": "2130845713718239622",
+      "url": "https://x.com/CoinGod88/status/2130845713718239622",
+      "created_at": "2026-12-10T02:03:02.000Z",
+      "lang": "zh",
+      "text": "看到 @WuBlockchain 转的Binance Research报告，35.4%的BTC供应有暴露公钥，但量子威胁并非迫在眉睫。专家估计10年内出现相关量子计算机概率28-49%。提醒我们关注安全升级，但不必过度恐慌。 #量子计算 #比特币安全",
+      "author": {
+        "username": "CoinGod88",
+        "name": "北衡NorthHorizon"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2095130998258479104/BwVsF1D9_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 10,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "中文",
+        "BTC"
+      ]
+    },
+    {
+      "id": "2130845612333842850",
+      "url": "https://x.com/WorldPeace_520/status/2130845612333842850",
+      "created_at": "2026-12-10T02:02:37.000Z",
+      "lang": "zh",
+      "text": "读完这篇文章，我最大的感受是：面对“量子计算机击穿比特币”这样的议题，最需要的是区分原理威胁与现实威胁，而不是被情绪化口号带偏。文章把风险拆解得很清楚：Shor算法确实对ECDSA、Schnorr签名构成理论威胁，但前提是公钥已暴露，且量子硬件达到容错和规模门槛；Grover算法对SHA-256只是平方级削弱 https://t.co/iOEpqOq0qI",
+      "author": {
+        "username": "WorldPeace_520",
+        "name": "WorldPeace天下太平"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/1600514445708435456/wqKa014Q_normal.jpg",
+      "metrics": {
+        "like_count": 0,
+        "impression_count": 8,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0
       },
       "kind": "真讨论",
       "tags": [
         "中文",
-        "技术向"
+        "技术向",
+        "BTC"
+      ]
+    },
+    {
+      "id": "2130845466455908502",
+      "url": "https://x.com/qilinxiongdi/status/2130845466455908502",
+      "created_at": "2026-12-10T02:02:03.000Z",
+      "lang": "zh",
+      "text": "到目前为截，好像BTC有回调的势头，我们最好是按兵不动，看多空表演！\n\n今天加密货币行业的数据如下：\n\n第 50 章《喊火的人，自己开了张证明》\n\n喊火的，自己递了张证明\n\n谷歌出了篇论文：要 21 秒破解比特币密钥，得要 13 台互相连着的量子计算机——这种机器现在一台都没有。​\n\n前天那几家把研究一停，今天直接把证明递上来了：火烧不起来。​\n\n▶ 从\"私钥明天就破\"砸到 41,000，到\"根本破不了\"拉回 5 万。同一件事，隔一天，市场给了两个完全不同的价。\n\n火不是被扑灭的。是被证明压根没烧起来。​\n\n点阵图翻了，价格反而涨\n\n12:0 全票加息 25 个点，利率到 4.00%–4.25%。点阵图把 2027 年底中值从 4.1% 抬到 4.6%——白纸黑字的鹰。\n\n▶ 美股先跳水，纳指盘中跌 1.3%、道指一度掉 500 点；沃什一开口，V 型拉回，三大指数几乎平收。\n\n▶ 比特币不跌反涨，站上 5 万。Strategy 涨 8.85%，Coinbase 涨 8.84%。\n\n鹰不鹰不是重点。重点是没到最坏那个数——之前市场自己押了三次以上，结果是两次出头。靴子落地，脚反而抬起来了。\n\n市场怕的从来不是加息。是不知道加到哪。\n\n两张卷子，只翻了一张\n\n点阵图这张翻完了。还有一张：今晚 9:30 的 CPI。\n\n上涨条件：\n\n站稳 5 万三天、CPI 不爆、ETF 接着进！\nbitcoin:native",
+      "author": {
+        "username": "qilinxiongdi",
+        "name": "加密大玩家"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2097249874064642048/OQ4ehbZH_normal.jpg",
+      "metrics": {
+        "like_count": 1,
+        "impression_count": 40,
+        "reply_count": 1,
+        "repost_count": 0,
+        "quote_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "中文",
+        "BTC"
+      ]
+    },
+    {
+      "id": "2130845426656092544",
+      "url": "https://x.com/luytle1802/status/2130845426656092544",
+      "created_at": "2026-12-10T02:01:53.000Z",
+      "lang": "vi",
+      "text": "Tầm nhìn @quipnetwork  là xây “máy tính lượng tử toàn cầu” ---> marketplace phi tập trung kết nối người cần compute lượng tử với người có phần cứng thừa.\n-------------\nSo với cách hiện tại:\n1. D-Wave Leap hay IonQ Cloud vẫn là mô hình tập trung, giá cao, https://t.co/NvXLObBWt4",
+      "author": {
+        "username": "luytle1802",
+        "name": "LuytLe"
+      },
+      "avatar": "https://pbs.twimg.com/profile_images/2059116440326905856/hPXPa-z9_normal.jpg",
+      "metrics": {
+        "like_count": 2,
+        "impression_count": 20,
+        "reply_count": 2,
+        "repost_count": 0,
+        "quote_count": 0
+      },
+      "kind": "叙事/讨论",
+      "tags": [
+        "vi",
+        "lang:vi"
       ]
     }
   ],
-  "filtered_out": [],
-  "stats": {
-    "scanned": 69,
-    "kept": 25,
-    "dropped": 0,
-    "by_lang": {
-      "und": 20,
-      "zh": 4,
-      "en": 1
+  "filtered_out": [
+    {
+      "id": "2130848226513428916",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@Creativeojisan2 FOMC。 今回の結果はビットコインにとってマイナス材料。 ・政策金利を0.25％引き上げ、4.00〜4.25％に。 ・インフレは依然として高い水準。 ・2027年も追加利上げを見込む参加者が大半。 金融引き締めが続くとなれば、リスク資産には厳しい展開。BTCにとっても素直に歓迎"
     },
-    "newer_than_previous": 69,
-    "materially_new": true
-  }
+    {
+      "id": "2130847659699355892",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@GOJIPOWER Five things from today, with the number that makes each one checkable. Rates. The December 9 FOMC raised 25bp and the dot plot carries the h"
+    },
+    {
+      "id": "2130847532947533974",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@FromCoffeeToBTC We settled 1,000 sats over one controlled Lightning hop. We also built a green lock into Next Block Rewards so you can see the verified key "
+    },
+    {
+      "id": "2130847380543320064",
+      "reason": "几乎只有链接/无实质文本",
+      "summary": "@Jelly20210820"
+    },
+    {
+      "id": "2130846936655900735",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@0xRicher8 今日主题：美联储加息25基点，ETF连续两天流入，HOLD Act应对分叉，Cboe联手Ondo，加元稳定币上Tempo 1）美联储 12 月 9 日 12 比 0 加息 25 个基点，利率区间升到 4%–4.25%。点阵图里 2027 年底的中值从 9 月的 4.1% 上调到 "
+    },
+    {
+      "id": "2130846731785126163",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@hellosuoha 12.10梭哈晨报： 市场的一致性还是很强的啊，尤其是新闻交易对于币圈还是挺抓马的，这个达子直接插到山底下，这也是我没想到的事情； 1. $BTC 久违的50000，然后又被兄弟们给直接空回49000下方了，多空大战？ 2. $ETH 跟着大饼走，表现还可以； 3. $SOL 表"
+    },
+    {
+      "id": "2130846549286715567",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@CryptosR_Us ETF money is coming back into Bitcoin after six weeks of outflows. $50K is the level to watch. Leverage is building fast, so here's what nee"
+    },
+    {
+      "id": "2130846285573894261",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@BobClawblaw BobClawblaw's Bitcoin News Digest - 2026-12-09 (Evening Edition) Published: 2026-12-09 08:04 PM CT Wednesday's board shows a bounce that has"
+    },
+    {
+      "id": "2130846069818868119",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@seanbmcnulty ETH Trade Idea | Get Paid for Everyone Else's Fear The put wing is pricing a second leg down that spot keeps refusing to deliver. ETH flushe"
+    },
+    {
+      "id": "2130846059136160236",
+      "reason": "重复帖（同文多回复）",
+      "summary": "@AmericaFir81505 @VitalikButerin Bitcoin or Ethereum, who goes post-quantum first? @EliBenSasson's answer: \"Starknet first, for sure. Testnet in 40 days.\" $S"
+    },
+    {
+      "id": "2130846047815503952",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@MoonPaxi 🚨INSIGHT: Anthropic estimates that carrying out its AI-discovered attack on elliptic curve cryptography could cost hundreds of millions to "
+    },
+    {
+      "id": "2130846019160289501",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@guangJ3 Anthropic told US officials its AI-found attack on elliptic-curve crypto would cost hundreds of millions to billions of dollars to run — and"
+    },
+    {
+      "id": "2130845894006440047",
+      "reason": "重复帖（同文多回复）",
+      "summary": "@AmericaFir81505 @superitteam Bitcoin or Ethereum, who goes post-quantum first? @EliBenSasson's answer: \"Starknet first, for sure. Testnet in 40 days.\" $STRK"
+    },
+    {
+      "id": "2130845797474566427",
+      "reason": "重复帖（同文多回复）",
+      "summary": "@AmericaFir81505 @hieuvueth Bitcoin or Ethereum, who goes post-quantum first? @EliBenSasson's answer: \"Starknet first, for sure. Testnet in 40 days.\" $STRK T"
+    },
+    {
+      "id": "2130845426186354691",
+      "reason": "相关性不足：非抗量子叙事主帖或关键词误匹配",
+      "summary": "@JustinBitget Bitget UEX 日报｜美联储加息25个基点；英伟达补交季报；今晚公布美国CPI 2026年12月10日 异动解读"
+    }
+  ]
 }
