@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="加密解谜赏金合集：从简到难整理可解谜领币的项目。非投资建议，切勿导入助记词或私钥。"/>
+<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)"/>
+<title>加密解谜赏金 · 抗量子概念看板</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f6e6b'/%3E%3Cpath d='M8 16.5 14 22l10-12' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"/>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f0e8;
+    --bg-raise: #fffdf8;
+    --ink: #1c1915;
+    --muted: #6d655c;
+    --line: #e3dbd0;
+    --accent: #0f6e6b;
+    --accent-ink: #ffffff;
+    --quote: #f7f3ea;
+    --shadow: 0 1px 0 rgba(28, 25, 21, 0.04);
+    --ok: #0d7a45;
+    --warn: #8a5a10;
+    --bad: #9b3a2f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #12110f;
+      --bg-raise: #1c1b18;
+      --ink: #f4efe6;
+      --muted: #b3aa9e;
+      --line: #34302a;
+      --accent: #7dccc8;
+      --accent-ink: #102221;
+      --quote: #24221e;
+      --shadow: none;
+      --ok: #7ddeaf;
+      --warn: #f0c36a;
+      --bad: #f0a090;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 15.5px/1.55 "Avenir Next", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    background:
+      radial-gradient(1200px 420px at 10% -10%, rgba(15, 110, 107, 0.08), transparent 55%),
+      var(--bg);
+    color: var(--ink);
+  }
+  main { max-width: 1180px; margin: 0 auto; padding: 28px 18px 72px; }
+  a { color: var(--accent); }
+  h1, h2, p { margin: 0; }
+  h1 { font-size: clamp(1.7rem, 3vw, 2.15rem); letter-spacing: -0.03em; line-height: 1.2; }
+  h2 { font-size: 1.05rem; letter-spacing: -0.01em; margin-bottom: 12px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px; margin-bottom: 10px;
+    padding: 4px 10px; border-radius: 999px;
+    background: color-mix(in srgb, var(--accent) 14%, var(--bg-raise));
+    color: var(--accent); font-size: 13px; font-weight: 700;
+  }
+  .lede { margin-top: 10px; max-width: 72ch; color: var(--muted); }
+  .note {
+    margin-top: 18px; padding: 12px 14px; border: 1px solid var(--line);
+    border-radius: 14px; background: var(--bg-raise); box-shadow: var(--shadow);
+    color: var(--muted); font-size: 14px;
+  }
+  .note.warn {
+    border-color: color-mix(in srgb, var(--warn) 40%, var(--line));
+    background: color-mix(in srgb, var(--warn) 10%, var(--bg-raise));
+    color: var(--ink);
+  }
+  .section { margin-top: 28px; }
+  .section-lead { margin: -2px 0 10px; max-width: 72ch; color: var(--muted); font-size: 14.5px; }
+  .site-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .site-nav a {
+    display: inline-flex; align-items: center; text-decoration: none;
+    border: 1px solid var(--line); background: var(--bg-raise); color: var(--ink);
+    border-radius: 999px; padding: 6px 12px; font-size: 13.5px; font-weight: 700;
+  }
+  .site-nav a[aria-current="page"] {
+    background: var(--accent); border-color: var(--accent); color: var(--accent-ink);
+  }
+  .site-nav a:hover { border-color: var(--accent); }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; }
+  button.chip {
+    border: 1px solid var(--line); background: var(--bg-raise); color: var(--ink);
+    border-radius: 999px; padding: 7px 12px; font: inherit; font-size: 13.5px; cursor: pointer;
+  }
+  button.chip.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  button.chip:focus-visible, a:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px;
+  }
+  .table-wrap {
+    overflow-x: auto; border: 1px solid var(--line); border-radius: 16px;
+    background: var(--bg-raise); box-shadow: var(--shadow);
+  }
+  table { width: 100%; border-collapse: collapse; min-width: 980px; }
+  th, td {
+    padding: 10px 12px; border-bottom: 1px solid var(--line);
+    text-align: left; vertical-align: top; font-size: 13.5px;
+  }
+  th {
+    position: sticky; top: 0; background: color-mix(in srgb, var(--quote) 80%, var(--bg-raise));
+    font-size: 12.5px; color: var(--muted); font-weight: 750; white-space: nowrap;
+  }
+  tr:last-child td { border-bottom: 0; }
+  td.num { font-variant-numeric: tabular-nums; text-align: right; width: 2.5rem; }
+  .tag {
+    display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px;
+    font-size: 12px; font-weight: 700; background: var(--quote); white-space: nowrap;
+  }
+  .tag.ok { background: color-mix(in srgb, var(--ok) 16%, var(--bg-raise)); color: var(--ok); }
+  .tag.warn { background: color-mix(in srgb, var(--warn) 18%, var(--bg-raise)); color: var(--warn); }
+  .tag.bad { background: color-mix(in srgb, var(--bad) 16%, var(--bg-raise)); color: var(--bad); }
+  .tag.accent { background: color-mix(in srgb, var(--accent) 16%, var(--bg-raise)); color: var(--accent); }
+  .muted { color: var(--muted); font-size: 12.5px; }
+  ul.risks { margin: 8px 0 0; padding-left: 1.2em; color: var(--ink); }
+  ul.risks li { margin: 6px 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  a.chip-link {
+    display: inline-flex; text-decoration: none; border: 1px solid var(--line);
+    border-radius: 999px; padding: 5px 11px; color: var(--accent); font-size: 13px; font-weight: 700;
+  }
+  a.chip-link:hover { border-color: var(--accent); }
+  footer.colophon { margin-top: 22px; color: var(--muted); font-size: 12.5px; }
+  .meta-line { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+  @media (max-width: 720px) { main { padding: 20px 14px 56px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">个人追踪笔记，非投资建议</p>
+    <h1>加密解谜赏金合集</h1>
+    <p class="lede">从简到难整理「解谜 / 解密可领加密货币」的项目：难度、链、奖金、状态、是否付费与入口。核实日 2026-12-08（香港时间），奖金为快照，不是实时行情。</p>
+    <nav class="site-nav" aria-label="页面">
+      <a href="./index.html">看板</a>
+      <a href="./index.html#launches">打新</a>
+      <a href="./launches-history.html">打新历史</a>
+      <a href="./puzzle-bounties.html" aria-current="page">解谜赏金</a>
+    </nav>
+    <div class="note warn"><strong>风险先看：</strong>非投资建议。许多「猜私钥 / 导入助记词领奖」站点可能是诈骗或蜜罐；切勿向陌生站导入助记词或私钥。已结束项目仅作案例。奖金以作者公布地址在公开节点上的余额为准。</div>
+  </header>
+
+  <section class="section" aria-labelledby="live-title">
+    <h2 id="live-title">从简到难</h2>
+    <p class="section-lead">难度档：A 逻辑/文字 → C 付费入场 → D 质押赛 → E 密码学 → F 纯算力。来源帖：@Naive_BNB 长文。</p>
+    <div class="filter-row" id="status-filters" role="toolbar" aria-label="按状态筛选"></div>
+    <div class="filter-row" id="diff-filters" role="toolbar" aria-label="按难度筛选"></div>
+    <p class="meta-line" id="count-line"></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">序</th>
+            <th scope="col">项目</th>
+            <th scope="col">难度</th>
+            <th scope="col">链/资产</th>
+            <th scope="col">奖金(约)</th>
+            <th scope="col">状态</th>
+            <th scope="col">付费入场</th>
+            <th scope="col">入口</th>
+            <th scope="col">玩法</th>
+            <th scope="col">风险备注</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ended-title">
+    <h2 id="ended-title">已结束案例</h2>
+    <p class="section-lead">来源帖强调的 AI 解谜样板，奖金已空或已被领走。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">项目</th>
+            <th scope="col">难度</th>
+            <th scope="col">链</th>
+            <th scope="col">奖金</th>
+            <th scope="col">状态</th>
+            <th scope="col">入口</th>
+            <th scope="col">一句话</th>
+            <th scope="col">备注</th>
+          </tr>
+        </thead>
+        <tbody id="ended-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="risk-title">
+    <h2 id="risk-title">风险与避坑</h2>
+    <ul class="risks">
+      <li>非投资建议；解谜耗时与电费可能远大于期望奖金。</li>
+      <li>切勿导入助记词/私钥到任何「验证」「自动领奖」网页或扩展。</li>
+      <li>「猜私钥目录」与随机扫盘工具极易变成蜜罐或木马入口。</li>
+      <li>付费入场（NFT、书、质押、线索费）默认可亏光；先确认奖池是否链上托管。</li>
+      <li>有人卖提示/完整解时，优先查链上是否已有人花掉奖金。</li>
+      <li>已结束项目（$RUGME、Freysa）不要再追「第二波」仿盘。</li>
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="idx-title">
+    <h2 id="idx-title">索引与延伸</h2>
+    <div class="links">
+      <a class="chip-link" href="https://writteninbitcoin.com/zh-CN" target="_blank" rel="noopener">Written in Bitcoin（中）</a>
+      <a class="chip-link" href="https://writteninbitcoin.com/en/puzzles" target="_blank" rel="noopener">Written in Bitcoin · Puzzles</a>
+      <a class="chip-link" href="https://privatekeys.pw/puzzles" target="_blank" rel="noopener">privatekeys.pw</a>
+      <a class="chip-link" href="https://gsmg.io/puzzle" target="_blank" rel="noopener">GSMG 起点</a>
+      <a class="chip-link" href="https://x.com/Naive_BNB/status/2129882195414442188" target="_blank" rel="noopener">来源帖 @Naive_BNB</a>
+    </div>
+  </section>
+
+  <footer class="colophon">条目来自公开页面与索引站交叉核实（2026-12-08 香港时间）。个人追踪笔记，非投资建议。</footer>
+</main>
+<script>
+const ROWS = [
+  {order:1,name:"Proof of Solve",diff:"A逻辑",diffLabel:"A · 逻辑/街景",chain:"BTC",prize:"系列小额；#7+#8 约 0.008 BTC 仍待领",status:"可玩",tone:"ok",paid:"多数免费；#8 约 $10 BTC 入场",url:"https://proofofsolve.com/",play:"12 条 Street View 线索拼出 BIP39 种子词，先交对者领奖",risk:"领奖经官网发 passphrase；核验用 GitHub 指纹与链上地址"},
+  {order:2,name:"Move Over Brokers 书中藏钥",diff:"A逻辑",diffLabel:"A · 书中密文",chain:"BTC",prize:"剩约 0.006 BTC（3×0.002）",status:"部分未解",tone:"accent",paid:"需购实体/电子书",url:"https://privatekeys.pw/puzzles/move-over-brokers",play:"书中短语经三次 SHA-256 得私钥；12 钥已解 9、剩 3",risk:"剩余题可能依赖纸质版细节；勿买「卖答案」"},
+  {order:3,name:"Riddle Rush",diff:"D质押赛",diffLabel:"D · 质押数学",chain:"Solana / SOL",prize:"奖池随玩家质押",status:"可玩",tone:"ok",paid:"质押 SOL",url:"https://colosseum.com/arena/projects/riddle-rush",play:"质押 SOL 解数学脑筋急转弯，ZK commit-reveal 分奖池",risk:"更像对赌竞赛，不是纯解密；本金有输光风险"},
+  {order:4,name:"Cryptex (CRX)",diff:"C付费入场",diffLabel:"C · 付费谜题书",chain:"Solana / CRX",prize:"年终抽奖/代币激励（链上奖金未独立核实）",status:"营销向",tone:"warn",paid:"帖称谜题书约 $48–64",url:"https://coinmooner.com/coins/cryptex-crx-1",play:"数独/引文解码玩法，提交解得抽奖券，代币 Q2 2026 口径",risk:"偏营销生态；勿把「领币」当已托管奖金"},
+  {order:5,name:"Sarpoy",diff:"C付费入场",diffLabel:"C · 付费线索池",chain:"Solana / SOL",prize:"各 bot 链上托管奖池（金额因场而异）",status:"可玩",tone:"ok",paid:"逐条付费买线索（费用递增）",url:"https://sarpoy.cryptuon.com/",play:"创建者托管 SOL；解题者付费问线索，先解对拿走整池",risk:"需连钱包；线索费不退；仅与程序 PDA 交互"},
+  {order:6,name:"Gowly 金猫头鹰寻宝",diff:"C付费入场",diffLabel:"C · NFT 寻宝",chain:"Solana → 宣称 BTC",prize:"宣称终局 1 BTC",status:"营销向",tone:"warn",paid:"需 $GOWLY 买 NFT",url:"https://enigmasolcoin.com/",play:"NFT 藏谜 6+1 关，解完宣称领 1 BTC",risk:"官网曾 500；奖金托管与公证口径未在本页链上复核"},
+  {order:7,name:"Phy Challenge",diff:"E密码学",diffLabel:"E · 密码学/图像",chain:"BTC",prize:"0.008 BTC",status:"可玩",tone:"ok",paid:"否",url:"https://bitcointalk.org/index.php?topic=5584952.0",play:"Bitcointalk 技术谜：签名 + 螺旋表情图推导私钥",risk:"需密码学直觉；社区仍在试错（至 2026-12）"},
+  {order:8,name:"bitaps Shamir 挑战",diff:"E密码学",diffLabel:"E · Shamir 分片",chain:"BTC",prize:"约 1.00017 BTC",status:"可玩",tone:"ok",paid:"否",url:"https://writteninbitcoin.com/en/puzzles/bitaps-shamir-challenge",play:"5 片 Shamir 助记备份公开 2 片，挑战用更少片还原",risk:"密码学硬核；勿把「分享」种子发到陌生站"},
+  {order:9,name:"GSMG.IO 洋葱谜题",diff:"A逻辑",diffLabel:"A · 多层加密（极难）",chain:"BTC",prize:"约 1.2566 BTC（减半后）",status:"部分未解",tone:"accent",paid:"否",url:"https://gsmg.io/puzzle",play:"彩格图开局，层层 AES/古典密码，终局 Salphaseion 未公开解开",risk:"早期关已有公开笔记；终局勿信付费「完整解」"},
+  {order:10,name:"Ballet 冷钱包照片赏金",diff:"E密码学",diffLabel:"E · BIP38 实体卡",chain:"BTC",prize:"约 2.00007 BTC",status:"可玩",tone:"ok",paid:"否",url:"https://writteninbitcoin.com/en/puzzles/ballet-bounty",play:"Bobby Lee 公开两张卡各一半秘密（BIP38 密文或口令），破另一半",risk:"BIP38 暴力不现实；缺的一半从未完整曝光"},
+  {order:11,name:"ONFO 视频寻宝",diff:"A逻辑",diffLabel:"A · 系列视频（停滞）",chain:"BTC",prize:"约 1 BTC",status:"部分未解",tone:"accent",paid:"否",url:"https://writteninbitcoin.com/en/puzzles",play:"承诺藏钥于十集教育视频；系列未完，奖金地址仍有币",risk:"内容停更；可能长期无法按原设计解完"},
+  {order:12,name:"Bitcoin Puzzle / 1000 BTC 挑战",diff:"F纯算力",diffLabel:"F · 暴力搜钥",chain:"BTC",prize:"名义约 903 BTC（77 未解）",status:"纯算力",tone:"warn",paid:"电费/算力池",url:"https://btcpuzzle.info/",play:"已知密钥比特范围暴力搜索；非脑力解谜",risk:"期望值为负；有抢跑/替换交易历史；算力军备"}
+];
+const ENDED = [
+  {name:"$RUGME 洋葱谜题",diffLabel:"A · 合约洋葱（历史）",chain:"ETH",prize:"约 102 ETH 已被领走",status:"已结束",tone:"bad",url:"https://www.odaily.news/zh-CN/newsflash/544152",play:"孙宇晨相关 meme 合约内洋葱谜；解出可抽税池约 20%",risk:"已结束案例；@thechandog 称用 Claude Mythos 解开"},
+  {name:"Freysa（Base）",diffLabel:"B · AI 说服（历史）",chain:"Base",prize:"奖池已空",status:"已结束",tone:"bad",url:"https://www.freysa.ai/",play:"说服守卫奖池的 AI 把币转给你",risk:"各 Act 显示 Game Ended / $0；仅作案例"}
+];
+
+const statusOrder = ["全部","可玩","部分未解","纯算力","营销向"];
+const diffOrder = ["全部","A逻辑","C付费入场","D质押赛","E密码学","F纯算力"];
+const diffLabels = {全部:"全部难度",A逻辑:"A · 逻辑/文字",C付费入场:"C · 付费入场",D质押赛:"D · 质押赛",E密码学:"E · 密码学",F纯算力:"F · 纯算力"};
+
+let status = "全部";
+let diff = "全部";
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+}
+
+function tag(status, tone) {
+  return `<span class="tag ${tone}">${esc(status)}</span>`;
+}
+
+function linkCell(url) {
+  try {
+    const u = new URL(url);
+    return `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(u.hostname.replace(/^www\./,""))}</a>`;
+  } catch {
+    return esc(url);
+  }
+}
+
+function renderFilters() {
+  const sf = document.getElementById("status-filters");
+  const df = document.getElementById("diff-filters");
+  sf.innerHTML = statusOrder.map(s => `<button type="button" class="chip${s===status?" active":""}" data-status="${esc(s)}">${esc(s==="全部"?"状态·全部":s)}</button>`).join("");
+  df.innerHTML = diffOrder.map(d => `<button type="button" class="chip${d===diff?" active":""}" data-diff="${esc(d)}">${esc(diffLabels[d])}</button>`).join("");
+  sf.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { status = b.dataset.status; render(); }));
+  df.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { diff = b.dataset.diff; render(); }));
+}
+
+function render() {
+  renderFilters();
+  const filtered = ROWS.filter(r => (status==="全部"||r.status===status) && (diff==="全部"||r.diff===diff));
+  document.getElementById("count-line").textContent = `当前显示 ${filtered.length} / ${ROWS.length} 条。`;
+  document.getElementById("rows").innerHTML = filtered.map(r => `<tr>
+    <td class="num">${r.order}</td>
+    <td><strong>${esc(r.name)}</strong></td>
+    <td>${esc(r.diffLabel)}</td>
+    <td>${esc(r.chain)}</td>
+    <td>${esc(r.prize)}</td>
+    <td>${tag(r.status, r.tone)}</td>
+    <td>${esc(r.paid)}</td>
+    <td>${linkCell(r.url)}</td>
+    <td>${esc(r.play)}</td>
+    <td class="muted">${esc(r.risk)}</td>
+  </tr>`).join("") || `<tr><td colspan="10" class="muted">没有符合筛选的条目。</td></tr>`;
+
+  document.getElementById("ended-rows").innerHTML = ENDED.map(r => `<tr>
+    <td><strong>${esc(r.name)}</strong></td>
+    <td>${esc(r.diffLabel)}</td>
+    <td>${esc(r.chain)}</td>
+    <td>${esc(r.prize)}</td>
+    <td>${tag(r.status, r.tone)}</td>
+    <td>${linkCell(r.url)}</td>
+    <td>${esc(r.play)}</td>
+    <td class="muted">${esc(r.risk)}</td>
+  </tr>`).join("");
+}
+
+render();
+</script>
+</body>
+</html>
